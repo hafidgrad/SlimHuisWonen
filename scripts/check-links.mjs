@@ -15,9 +15,12 @@
  * Gebruik:
  *   npm run build
  *   node scripts/check-links.mjs
+ *     (start zelf een productieserver op een vrije poort en sluit die na het crawlen)
  *
- * Het script start zelf een productieserver (next start) op een vrije poort,
- * crawlt vanaf "/" alle intern bereikbare pagina's en sluit de server weer af.
+ *   npm run build && npm run start   (in een ander venster/achtergrond)
+ *   node scripts/check-links.mjs --base http://localhost:3000
+ *     (crawlt een al draaiende server, start of stopt er zelf geen)
+ *
  * Exit code 1 als er meldingen zijn, 0 als de site schoon is.
  */
 
@@ -175,40 +178,66 @@ async function crawl(baseUrl) {
   return { visited, linkedFrom };
 }
 
-async function main() {
-  const port = await findFreePort();
-  const baseUrl = `http://localhost:${port}`;
-
-  console.log(`Starten productieserver op poort ${port}...`);
-  const server = spawn(
-    "npx",
-    ["next", "start", "-p", String(port)],
-    { cwd: ROOT, stdio: ["ignore", "pipe", "pipe"], shell: process.platform === "win32" }
-  );
-
-  let serverError = "";
-  server.stderr.on("data", (d) => {
-    serverError += d.toString();
-  });
-
-  const stopServer = () => {
-    if (process.platform === "win32") {
-      spawn("taskkill", ["/pid", String(server.pid), "/f", "/t"]);
-    } else {
-      server.kill("SIGTERM");
+function parseArgs(argv) {
+  const args = { base: null };
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === "--base" && argv[i + 1]) {
+      args.base = argv[i + 1].replace(/\/+$/, "");
+      i++;
     }
-  };
+  }
+  return args;
+}
 
-  try {
-    await waitForServer(baseUrl);
-  } catch (err) {
-    console.error("Server kon niet starten:", err.message);
-    console.error(serverError);
-    stopServer();
-    process.exit(1);
+async function main() {
+  const { base } = parseArgs(process.argv.slice(2));
+
+  let baseUrl = base;
+  let stopServer = () => {};
+
+  if (!baseUrl) {
+    const port = await findFreePort();
+    baseUrl = `http://localhost:${port}`;
+
+    console.log(`Starten productieserver op poort ${port}...`);
+    const server = spawn(
+      "npx",
+      ["next", "start", "-p", String(port)],
+      { cwd: ROOT, stdio: ["ignore", "pipe", "pipe"], shell: process.platform === "win32" }
+    );
+
+    let serverError = "";
+    server.stderr.on("data", (d) => {
+      serverError += d.toString();
+    });
+
+    stopServer = () => {
+      if (process.platform === "win32") {
+        spawn("taskkill", ["/pid", String(server.pid), "/f", "/t"]);
+      } else {
+        server.kill("SIGTERM");
+      }
+    };
+
+    try {
+      await waitForServer(baseUrl);
+    } catch (err) {
+      console.error("Server kon niet starten:", err.message);
+      console.error(serverError);
+      stopServer();
+      process.exit(1);
+    }
+  } else {
+    console.log(`Gebruik bestaande server op ${baseUrl}`);
+    try {
+      await waitForServer(baseUrl, 5000);
+    } catch (err) {
+      console.error(`Geen server bereikbaar op ${baseUrl}:`, err.message);
+      process.exit(1);
+    }
   }
 
-  console.log("Server draait. Crawlen gestart vanaf /...\n");
+  console.log("Crawlen gestart vanaf /...\n");
 
   let result;
   try {
