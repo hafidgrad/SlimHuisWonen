@@ -242,7 +242,7 @@ export default function CategoryPage({ params }) {
                           <a
                             href={bolUrl}
                             target="_blank"
-                            rel="noopener noreferrer sponsored"
+                            rel="nofollow sponsored noopener noreferrer"
                             className="btn btn-bol product-btn"
                           >
                             Bekijk op bol.com
@@ -253,7 +253,7 @@ export default function CategoryPage({ params }) {
                           <a
                             href={coolblueUrl}
                             target="_blank"
-                            rel="noopener noreferrer sponsored"
+                            rel="nofollow sponsored noopener noreferrer"
                             className="btn btn-coolblue product-btn"
                           >
                             Bekijk op Coolblue
@@ -355,7 +355,7 @@ export default function CategoryPage({ params }) {
                           <a
                             href={bolUrl}
                             target="_blank"
-                            rel="noopener noreferrer sponsored"
+                            rel="nofollow sponsored noopener noreferrer"
                             className="btn btn-bol product-btn"
                           >
                             Bekijk op bol.com
@@ -366,7 +366,7 @@ export default function CategoryPage({ params }) {
                           <a
                             href={coolblueUrl}
                             target="_blank"
-                            rel="noopener noreferrer sponsored"
+                            rel="nofollow sponsored noopener noreferrer"
                             className="btn btn-coolblue product-btn"
                           >
                             Bekijk op Coolblue

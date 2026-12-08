@@ -117,7 +117,8 @@ export const products = [
     description:
       "Slimme Wi-Fi lampen met kleur en wit licht, geen hub nodig.",
     features: ["Wi-Fi", "Kleur & wit", "Alexa & Google"],
-    coolblueUrl: "https://www.awin1.com/cread.php?awinaffid=2855887&awinmid=13813&p=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F956290%2Ftp-link-tapo-l535e-wit-en-gekleurd-licht-e27.html",
+    // Coolblue verkoopt de L530E niet los — alleen de opvolger L535E (956290).
+    // Die was hier eerder per ongeluk gelinkt; geen directe Coolblue-link meer.
     priceHint: "€18 – €25",
     priceLastUpdated: "april 2026",
     pros: ["Kleur en wit licht", "Geen hub nodig", "Alexa & Google Home"],
