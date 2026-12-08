@@ -3,9 +3,9 @@ import Footer from "@/components/Footer";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { aanraders } from "@/data/aanraders";
+import { aanraders, SHADOWED_GUIDE_SLUGS, getGuideSlugForProduct } from "@/data/aanraders";
 import { blogPosts } from "@/data/blog";
-import { getProductBySlug } from "@/data/products";
+import { getProductBySlug, hasLiveProductPage } from "@/data/products";
 import { getBolUrl, getCoolblueUrl } from "@/lib/bol-api";
 import BuyGuideProductCard from "@/components/BuyGuideProductCard";
 import SearchCta from "@/components/AmazonSearchCta";
@@ -63,7 +63,9 @@ export default function AanraderDetailPage({ params }) {
 
   const relatedGuides = guide.relatedGuides
     ? guide.relatedGuides
-        .map((slug) => aanraders.find((g) => g.slug === slug))
+        .map((slug) =>
+          aanraders.find((g) => g.slug === slug && !SHADOWED_GUIDE_SLUGS.has(g.slug))
+        )
         .filter(Boolean)
     : [];
 
@@ -396,19 +398,42 @@ export default function AanraderDetailPage({ params }) {
           )}
 
           {/* Bekijk ook — links naar relevante producten uit de catalogus */}
-          {enrichedPicks.length > 0 && (
-            <>
-              <hr style={{ marginTop: "2rem" }} />
-              <h3>Bekijk ook</h3>
-              <ul style={{ paddingLeft: "1.25rem", marginTop: "0.5rem" }}>
-                {enrichedPicks.slice(0, 3).map((pick) => (
-                  <li key={pick.title} style={{ marginBottom: "0.4rem" }}>
-                    <Link href={pick.href}>{pick.title}</Link>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
+          {(() => {
+            const bekijkOokItems = enrichedPicks
+              .slice(0, 3)
+              .map((pick) => {
+                const pickSlug = pick.href?.replace("/producten/", "");
+                const product = pickSlug ? getProductBySlug(pickSlug) : null;
+                if (!product) return null;
+
+                const linkedGuideSlug = getGuideSlugForProduct(product.slug);
+                const safeHref =
+                  linkedGuideSlug && linkedGuideSlug !== guide.slug
+                    ? `/aanraders/${linkedGuideSlug}`
+                    : hasLiveProductPage(product)
+                    ? `/producten/${product.slug}`
+                    : null;
+
+                return safeHref ? { title: pick.title, href: safeHref } : null;
+              })
+              .filter(Boolean);
+
+            return (
+              bekijkOokItems.length > 0 && (
+                <>
+                  <hr style={{ marginTop: "2rem" }} />
+                  <h3>Bekijk ook</h3>
+                  <ul style={{ paddingLeft: "1.25rem", marginTop: "0.5rem" }}>
+                    {bekijkOokItems.map((item) => (
+                      <li key={item.title} style={{ marginBottom: "0.4rem" }}>
+                        <Link href={item.href}>{item.title}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )
+            );
+          })()}
 
           {/* Niet gevonden? Zoek op de drie grote webshops */}
           <hr style={{ marginTop: "2rem" }} />

@@ -90,7 +90,9 @@ export default function BlogPostPage({ params }) {
       const tipItem = tips.find((p) => p.slug === slug && p.available);
       if (tipItem) return { ...tipItem, basePath: "tips" };
 
-      const guideItem = aanraders.find((g) => g.slug === slug);
+      const guideItem = aanraders.find(
+        (g) => g.slug === slug && !SHADOWED_GUIDE_SLUGS.has(g.slug)
+      );
       if (guideItem) return { ...guideItem, basePath: "aanraders" };
 
       return null;

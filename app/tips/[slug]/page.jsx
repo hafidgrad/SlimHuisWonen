@@ -7,7 +7,7 @@ import RelatedContent from "@/components/RelatedContent";
 import AuthorCard from "@/components/AuthorCard";
 import { tips, getTipBySlug, getAllTips } from "@/data/tips";
 import { blogPosts } from "@/data/blog";
-import { aanraders } from "@/data/aanraders";
+import { aanraders, SHADOWED_GUIDE_SLUGS } from "@/data/aanraders";
 
 export async function generateMetadata({ params }) {
   const tip = getTipBySlug(params.slug);
@@ -85,7 +85,9 @@ export default function TipPage({ params }) {
       const blogItem = blogPosts.find((p) => p.slug === slug && p.available);
       if (blogItem) return { ...blogItem, basePath: "blog" };
 
-      const guideItem = aanraders.find((g) => g.slug === slug);
+      const guideItem = aanraders.find(
+        (g) => g.slug === slug && !SHADOWED_GUIDE_SLUGS.has(g.slug)
+      );
       if (guideItem) return { ...guideItem, basePath: "aanraders" };
 
       return null;

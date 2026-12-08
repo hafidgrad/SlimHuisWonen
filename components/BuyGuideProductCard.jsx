@@ -110,8 +110,8 @@ export default function BuyGuideProductCard({
           </div>
         )}
 
-        {/* Meer info link if no buy buttons */}
-        {!actionUrl && !bolUrl && href && (
+        {/* Meer info link if no buy buttons at all */}
+        {!actionUrl && !bolUrl && !coolblueUrl && href && (
           <Link href={href} className="buyGuideCard__btn buyGuideCard__btn--info">
             Meer info →
           </Link>

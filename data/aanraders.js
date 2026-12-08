@@ -2910,8 +2910,8 @@ relatedGuides: [
 // Koopgidsen waarvan de eigen slug in next.config.mjs permanent redirect — niet
 // bruikbaar als linkdoel omdat de pagina zelf wordt weggeredirect.
 export const SHADOWED_GUIDE_SLUGS = new Set([
-  "beste-slimme-verlichting",
-  "beste-slimme-sensoren",
+  "beste-slimme-camera",
+  "beste-slimme-deurbel",
   "beste-slimme-slot",
   "beste-slimme-stekkers-2026",
   "beste-robotstofzuigers-2026",
