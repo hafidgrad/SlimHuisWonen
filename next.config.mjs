@@ -309,6 +309,30 @@ const nextConfig = {
         destination: "/aanraders/beste-slimme-thermostaat",
         permanent: true,
       },
+      // Oude /blog/beste-*-URL's die ooit bestonden (git-geschiedenis) en nu
+      // 404 geven — Search Console indexeringsrapport (2026-12-08).
+      {
+        source: "/blog/beste-slimme-stekkers",
+        destination: "/aanraders/beste-slimme-stekkers",
+        permanent: true,
+      },
+      {
+        source: "/blog/beste-slimme-sensoren",
+        destination: "/aanraders/beste-slimme-sensoren",
+        permanent: true,
+      },
+      {
+        source: "/blog/beste-slimme-verlichting",
+        destination: "/aanraders/beste-slimme-verlichting",
+        permanent: true,
+      },
+      // Direct naar eindbestemming (beste-slimme-camera redirect zelf ook al
+      // door naar beste-slimme-verlichting) — voorkomt een dubbele redirect.
+      {
+        source: "/blog/beste-slimme-camera",
+        destination: "/aanraders/beste-slimme-verlichting",
+        permanent: true,
+      },
       {
         source: "/tips/slimme-sensoren-uitleg",
         destination: "/blog/wat-zijn-slimme-sensoren",
