@@ -5,21 +5,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { blogPosts } from "@/data/blog";
 import { tips } from "@/data/tips";
-import { aanraders } from "@/data/aanraders";
+import { aanraders, SHADOWED_GUIDE_SLUGS } from "@/data/aanraders";
 import RelatedContent from "@/components/RelatedContent";
 import AuthorCard from "@/components/AuthorCard";
 import BannerImage from "@/components/BannerImage";
 import FaqSection from "@/components/FaqSection";
 import TableOfContents from "@/components/TableOfContents";
-
-const NOINDEX_BLOG = new Set([
-  "wat-is-een-slimme-camera",
-  "beste-slimme-deurbel",
-  "ring-vs-tapo-deurbel",
-  "eufy-vs-ring-camera",
-  "slimme-deurbel-zonder-abonnement",
-  "smart-home-beveiliging-tips",
-]);
 
 export async function generateMetadata({ params }) {
   const post = blogPosts.find((p) => p.slug === params.slug && p.available);
@@ -35,7 +26,7 @@ export async function generateMetadata({ params }) {
   return {
     title: post.seoTitle || post.title,
     description: post.description,
-    ...(NOINDEX_BLOG.has(post.slug) && { robots: { index: false, follow: true } }),
+    ...(post.noindex && { robots: { index: false, follow: true } }),
     alternates: {
       canonical: `https://www.slimhuiswonen.nl/blog/${post.slug}`,
     },
@@ -206,8 +197,9 @@ export default function BlogPostPage({ params }) {
           {(() => {
             const relatedGuide = aanraders.find(
               (g) =>
-                (g.relatedBlogs && g.relatedBlogs.includes(post.slug)) ||
-                g.relatedBlog === post.slug
+                !SHADOWED_GUIDE_SLUGS.has(g.slug) &&
+                ((g.relatedBlogs && g.relatedBlogs.includes(post.slug)) ||
+                  g.relatedBlog === post.slug)
             );
             if (!relatedGuide) return null;
             return (

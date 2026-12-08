@@ -33,12 +33,11 @@ export const aanraders = [
 
   relatedBlogs: [
     "wat-is-een-slimme-camera",
-    "beste-slimme-deurbel",
+    "beste-slimme-sensoren",
     "aqara-vs-tapo",
   ],
 
   relatedGuides: [
-    "beste-slimme-deurbel",
     "beste-slimme-sensoren",
     "beste-smart-home-hub",
   ],
@@ -183,7 +182,7 @@ export const aanraders = [
   image: "/images/blog/beste-slimme-deurbel.png",
   intro:
     "Een slimme deurbel laat je zien wie er voor de deur staat, ook als je niet thuis bent. In deze koopgids vind je onze beste keuzes voor bedrade modellen, accu-deurbellen, slimme deurbellen zonder abonnement en opties met sterke smart home integratie.",
-  relatedBlog: "beste-slimme-deurbel",
+  relatedBlog: "beste-slimme-sensoren",
   available: true,
   datePublished: "2025-10-18",
 
@@ -206,13 +205,13 @@ export const aanraders = [
   ],
 
   relatedBlogs: [
-    "beste-slimme-deurbel",
+    "beste-slimme-sensoren",
     "wat-is-een-slimme-camera",
     "wat-zijn-slimme-sensoren",
   ],
 
   relatedGuides: [
-    "beste-slimme-camera",
+    "beste-slimme-verlichting",
     "beste-slimme-sensoren",
     "beste-smart-home-hub",
   ],
@@ -334,7 +333,7 @@ export const aanraders = [
 relatedGuides: [
   "beste-smart-home-hub",
   "beste-slimme-verlichting",
-  "beste-slimme-deurbel"
+  "beste-slimme-sensoren"
 ],
   available: true,
   datePublished: "2025-11-01",
@@ -938,12 +937,12 @@ relatedGuides: [
 
   relatedBlogs: [
     "smart-home-voor-huisdieren",
-    "beste-slimme-camera",
+    "beste-slimme-verlichting",
     "wat-zijn-slimme-sensoren",
   ],
 
   relatedGuides: [
-    "beste-slimme-camera",
+    "beste-slimme-verlichting",
     "beste-slimme-stekkers",
     "beste-smart-home-hub",
   ],
@@ -1050,13 +1049,13 @@ relatedGuides: [
 
   relatedBlogs: [
     "smart-home-voor-kinderen",
-    "beste-slimme-camera",
+    "beste-slimme-verlichting",
     "wat-zijn-slimme-sensoren",
   ],
 
   relatedGuides: [
-    "beste-slimme-camera",
     "beste-slimme-verlichting",
+    "beste-slimme-sensoren",
     "beste-smart-home-hub",
   ],
 
@@ -1378,7 +1377,7 @@ relatedGuides: [
 
   relatedGuides: [
     "beste-smart-home-hub",
-    "beste-slimme-camera",
+    "beste-slimme-verlichting",
     "beste-slimme-stekkers",
   ],
 
@@ -1511,8 +1510,8 @@ relatedGuides: [
   ],
 
   relatedGuides: [
-    "beste-slimme-camera",
-    "beste-slimme-deurbel",
+    "beste-slimme-verlichting",
+    "beste-slimme-sensoren",
     "beste-smart-home-hub",
   ],
 
@@ -2185,7 +2184,7 @@ relatedGuides: [
   relatedGuides: [
     "beste-slimme-verlichting",
     "beste-slimme-stekkers",
-    "beste-slimme-camera",
+    "beste-slimme-sensoren",
     "goedkoopste-smart-home-beginners",
   ],
 
@@ -2859,3 +2858,28 @@ relatedGuides: [
   ],
 },
 ];
+
+// Koopgidsen waarvan de eigen slug in next.config.mjs permanent redirect — niet
+// bruikbaar als linkdoel omdat de pagina zelf wordt weggeredirect.
+export const SHADOWED_GUIDE_SLUGS = new Set([
+  "beste-slimme-verlichting",
+  "beste-slimme-sensoren",
+  "beste-slimme-slot",
+  "beste-slimme-stekkers-2026",
+  "beste-robotstofzuigers-2026",
+]);
+
+/**
+ * Zoekt de koopgids die een product als "pick" bevat, zodat productkaarten
+ * buiten /producten/[slug] (dat voor veel slugs 301-redirect) naar de
+ * bijbehorende koopgids kunnen linken in plaats van naar de redirect.
+ */
+export function getGuideSlugForProduct(productSlug) {
+  const targetHref = `/producten/${productSlug}`;
+  const guide = aanraders.find(
+    (g) =>
+      !SHADOWED_GUIDE_SLUGS.has(g.slug) &&
+      g.picks?.some((pick) => pick.href === targetHref)
+  );
+  return guide?.slug ?? null;
+}

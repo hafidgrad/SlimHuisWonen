@@ -606,11 +606,11 @@ export const howto = [
 
       <p>
         Kies voor bekende en goed ondersteunde merken. Bekijk bijvoorbeeld{" "}
-        <Link href="/aanraders/beste-slimme-camera">
+        <Link href="/aanraders/beste-slimme-verlichting">
           beste slimme camera’s
         </Link>{" "}
         of{" "}
-        <Link href="/aanraders/beste-slimme-deurbel">
+        <Link href="/aanraders/beste-slimme-sensoren">
           beste slimme deurbellen
         </Link>{" "}
         voor veilige keuzes.
@@ -1643,6 +1643,7 @@ export const howto = [
 
 {
   slug: "hoe-installeer-je-een-slimme-deurbel",
+  noindex: true,
   title: "Hoe installeer je een slimme deurbel? (stap voor stap)",
   seoTitle: "Slimme deurbel installeren: stappenplan",
   categories: ["veiligheid", "basis"],
@@ -1689,7 +1690,7 @@ export const howto = [
 
       <p>
         Bekijk onze{" "}
-        <a href="/aanraders/beste-slimme-deurbel">beste slimme deurbellen</a>{" "}
+        <a href="/aanraders/beste-slimme-sensoren">beste slimme deurbellen</a>{" "}
         voor een overzicht per type.
       </p>
 
@@ -2091,6 +2092,7 @@ export const howto = [
 
 {
   slug: "hoe-installeer-je-een-tapo-camera",
+  noindex: true,
   title: "Hoe installeer je een Tapo camera? (stap voor stap)",
   seoTitle: "Tapo camera installeren: handleiding",
   categories: ["veiligheid", "basis"],

@@ -66,7 +66,7 @@ const howtoCollectionSchema = {
 
 export default function HowToPage() {
   const allHowtos = (Array.isArray(howtoData) ? howtoData : []).filter(
-    (h) => h?.available
+    (h) => h?.available && !h?.noindex
   );
 
   const bySlug = Object.fromEntries(allHowtos.map((h) => [h.slug, h]));

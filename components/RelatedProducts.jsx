@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { getProductBySlug } from "@/data/products";
+import { getProductBySlug, hasLiveProductPage } from "@/data/products";
+import { getGuideSlugForProduct } from "@/data/aanraders";
 import { getBolUrl } from "@/lib/bol-api";
 
 function getCoolblueSearchUrl(name) {
@@ -32,6 +33,12 @@ export default function RelatedProducts({ slugs = [], title = "Producten die je 
         {products.map((p) => {
           const bolUrl = getBolUrl(p);
           const coolblueUrl = p.coolblueUrl || getCoolblueSearchUrl(p.name);
+          const guideSlug = getGuideSlugForProduct(p.slug);
+          const infoHref = guideSlug
+            ? `/aanraders/${guideSlug}`
+            : hasLiveProductPage(p)
+            ? `/producten/${p.slug}`
+            : null;
           return (
             <article
               key={p.slug}
@@ -112,20 +119,22 @@ export default function RelatedProducts({ slugs = [], title = "Producten die je 
                     🔒 Coolblue
                   </a>
                 )}
-<Link
-                  href={`/producten/${p.slug}`}
-                  style={{
-                    display: "inline-block",
-                    padding: "0.45rem 0.85rem",
-                    borderRadius: "8px",
-                    border: "1px solid rgba(255,255,255,0.14)",
-                    fontSize: "0.82rem",
-                    textDecoration: "none",
-                    opacity: 0.8,
-                  }}
-                >
-                  Meer info
-                </Link>
+{infoHref && (
+                  <Link
+                    href={infoHref}
+                    style={{
+                      display: "inline-block",
+                      padding: "0.45rem 0.85rem",
+                      borderRadius: "8px",
+                      border: "1px solid rgba(255,255,255,0.14)",
+                      fontSize: "0.82rem",
+                      textDecoration: "none",
+                      opacity: 0.8,
+                    }}
+                  >
+                    Meer info
+                  </Link>
+                )}
               </div>
             </article>
           );

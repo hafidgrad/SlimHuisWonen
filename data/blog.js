@@ -171,11 +171,7 @@ export const blogPosts = [
         </li>
         <li>
           <strong>Voordeur:</strong> een Zigbee deur- en raamsensor stuurt een melding
-          als je je voordeur open laat staan. Lees ook:{" "}
-          <Link href="/how-to/hoe-installeer-je-een-slimme-deurbel">
-            hoe installeer je een slimme deurbel
-          </Link>
-          .
+          als je je voordeur open laat staan.
         </li>
         <li>
           <strong>Energiebesparing:</strong> een Zigbee slimme stekker schakelt
@@ -1059,9 +1055,9 @@ export const blogPosts = [
 
       <p>
         Product tip:{" "}
-        <Link href="/producten/homey-pro-early-2023">Homey Pro (Early 2023)</Link>{" "}
+        <Link href="/aanraders/beste-smart-home-hub">Homey Pro (Early 2023)</Link>{" "}
         of het nieuwere{" "}
-        <Link href="/producten/homey-pro-2026">Homey Pro (2026)</Link> met 4GB RAM — zelfde prijs €399
+        <Link href="/aanraders/beste-smart-home-hub">Homey Pro (2026)</Link> met 4GB RAM — zelfde prijs €399
       </p>
 
       <div style={{ background: "rgba(99,102,241,0.06)", borderLeft: "3px solid #6366f1", padding: "0.75rem 1rem", borderRadius: "0 6px 6px 0", marginBottom: "1rem" }}>
@@ -1078,7 +1074,7 @@ export const blogPosts = [
 
       <p>
         Product tip:{" "}
-        <Link href="/producten/home-assistant-green">
+        <Link href="/aanraders/beste-smart-home-hub">
           Home Assistant Green
         </Link>
       </p>
@@ -1556,6 +1552,7 @@ export const blogPosts = [
 },
   {
   slug: "wat-is-een-slimme-camera",
+  noindex: true,
   title: "Wat is een slimme camera en hoe werkt het?",
   description:
     "Wat is een slimme camera en hoe werkt het? Ontdek de verschillen tussen binnen en buiten, wifi vs PoE, opslag en waar je op moet letten.",
@@ -1726,7 +1723,7 @@ export const blogPosts = [
           Inclusief onze aanraders voor binnen, buiten, PoE en
           privacyvriendelijke camera’s.
         </p>
-        <Link href="/aanraders/beste-slimme-camera">
+        <Link href="/aanraders/beste-slimme-verlichting">
           Naar de koopgids →
         </Link>
       </div>
@@ -1735,6 +1732,7 @@ export const blogPosts = [
 },
 {
   slug: "beste-slimme-deurbel",
+  noindex: true,
   title: "Slimme deurbel kiezen: waar moet je op letten?",
   seoTitle: "Beste slimme deurbel (2026)",
   description:
@@ -1745,7 +1743,7 @@ export const blogPosts = [
   datePublished: "2025-05-20",
 
   related: [
-    "beste-slimme-camera",
+    "beste-smart-home-hub",
     "beste-slimme-sensoren",
     "beste-slimme-stekkers"
   ],
@@ -1874,7 +1872,7 @@ export const blogPosts = [
           geselecteerd: bedraad, accu, zonder abonnement en met smart home
           integraties.
         </p>
-        <Link href="/aanraders/beste-slimme-deurbel">
+        <Link href="/aanraders/beste-slimme-sensoren">
           Naar de koopgids →
         </Link>
       </div>
@@ -2020,7 +2018,7 @@ export const blogPosts = [
   datePublished: "2025-02-11",
 
   related: [
-    "beste-slimme-camera",
+    "beste-slimme-sensoren",
     "beste-slimme-stekkers",
     "beste-smart-home-hub"
   ],
@@ -2146,7 +2144,7 @@ export const blogPosts = [
           Ontdek welke slimme camera’s, stekkers en hubs het beste passen
           bij jouw situatie en maak je woning veiliger voor je huisdieren.
         </p>
-        <Link href="/aanraders/beste-slimme-camera">
+        <Link href="/aanraders/beste-slimme-verlichting">
           Bekijk de koopgids →
         </Link>
       </div>
@@ -2165,7 +2163,7 @@ export const blogPosts = [
   datePublished: "2025-01-28",
 
   related: [
-    "beste-slimme-camera",
+    "beste-slimme-sensoren",
     "beste-slimme-verlichting",
     "beste-smart-home-hub"
   ],
@@ -4013,6 +4011,7 @@ export const blogPosts = [
 
 {
   slug: "ring-vs-tapo-deurbel",
+  noindex: true,
   title: "Ring deurbel vs Tapo deurbel: welke slimme deurbel is beter?",
   seoTitle: "Ring vs Tapo deurbel: welke is beter? (2026)",
   description:
@@ -4022,7 +4021,7 @@ export const blogPosts = [
   available: true,
   datePublished: "2025-10-14",
 
-  related: ["beste-slimme-deurbel", "beste-slimme-camera"],
+  related: ["beste-slimme-deurbel", "beste-slimme-sensoren"],
 
   faqSchema: {
     "@context": "https://schema.org",
@@ -4101,7 +4100,7 @@ export const blogPosts = [
       <p>
         Ring is beter maar duurder in gebruik. Tapo is een prima budgetkeuze
         zonder terugkerende kosten. Bekijk ook onze{" "}
-        <Link href="/aanraders/beste-slimme-deurbel">
+        <Link href="/aanraders/beste-slimme-sensoren">
           volledige koopgids slimme deurbellen
         </Link>
         .
@@ -4282,7 +4281,7 @@ export const blogPosts = [
       <h3>1. Tapo L530E — slimme kleurenlamp (~€15–€18)</h3>
       <p>
         De{" "}
-        <Link href="/producten/tapo-l530e">
+        <Link href="/aanraders/beste-slimme-verlichting">
           TP-Link Tapo L530E
         </Link>{" "}
         is de beste instapper in slimme verlichting. Je krijgt:
@@ -4309,7 +4308,7 @@ export const blogPosts = [
       <h3>2. Tapo P115 — slimme stekker met energiemeting (~€12–€15)</h3>
       <p>
         De{" "}
-        <Link href="/producten/tapo-p115">
+        <Link href="/aanraders/beste-slimme-stekkers">
           Tapo P115
         </Link>{" "}
         is een slimme stekker die niet alleen aan/uit kan, maar ook precies
@@ -4329,7 +4328,7 @@ export const blogPosts = [
       <h3>3. Aqara bewegingssensor (~€18–€22)</h3>
       <p>
         Met een{" "}
-        <Link href="/producten/aqara-motion-sensor">
+        <Link href="/aanraders/beste-slimme-sensoren">
           Aqara bewegingssensor
         </Link>{" "}
         wordt je smart home écht slim: apparaten reageren automatisch zonder dat
@@ -4344,7 +4343,7 @@ export const blogPosts = [
       <p>
         Let op: de Aqara sensor werkt via Zigbee en heeft een hub nodig (zoals
         de Aqara M2 hub of Apple Home). Wil je het eenvoudiger? Kies de{" "}
-        <Link href="/producten/tapo-t100">
+        <Link href="/aanraders/beste-slimme-sensoren">
           Tapo T100 bewegingssensor
         </Link>{" "}
         die direct via wifi werkt met de Tapo-app.
@@ -4370,7 +4369,7 @@ export const blogPosts = [
       <ul>
         <li>
           <strong>Slimme deurbel</strong> — zie wie er aanbelt als je weg bent.{" "}
-          <Link href="/aanraders/beste-slimme-deurbel">
+          <Link href="/aanraders/beste-slimme-sensoren">
             Koopgids slimme deurbellen
           </Link>
         </li>
@@ -4543,7 +4542,7 @@ export const blogPosts = [
       </ul>
       <p>
         <strong>Beste wifi-keuze:</strong>{" "}
-        <Link href="/producten/tapo-l530e">Tapo L530E</Link> (~€15) of Tapo
+        <Link href="/aanraders/beste-slimme-verlichting">Tapo L530E</Link> (~€15) of Tapo
         L510E (~€12) voor wit licht.
       </p>
 
@@ -5018,7 +5017,7 @@ export const blogPosts = [
       <h2>Tado thermostaat: voordelen en nadelen</h2>
       <p>
         Tado is het meest complete systeem. De{" "}
-        <Link href="/producten/tado-smart-thermostat-v3">
+        <Link href="/aanraders/beste-slimme-thermostaat">
           Tado V3+ thermostaat
         </Link>{" "}
         biedt:
@@ -5054,7 +5053,7 @@ export const blogPosts = [
       <h2>Netatmo thermostaat: voordelen en nadelen</h2>
       <p>
         De{" "}
-        <Link href="/producten/netatmo-slimme-thermostaat">
+        <Link href="/aanraders/beste-slimme-thermostaat">
           Netatmo slimme thermostaat
         </Link>{" "}
         is de keuze als je <strong>geen abonnement wilt</strong> en een strakker
@@ -5176,6 +5175,7 @@ export const blogPosts = [
    ============================================================ */
 {
   slug: "eufy-vs-ring-camera",
+  noindex: true,
   title: "Eufy vs Ring camera (2026): welke is de beste beveiligingscamera?",
   seoTitle: "Eufy vs Ring camera: welke is beter?",
   description:
@@ -5187,7 +5187,7 @@ export const blogPosts = [
   dateModified: "2026-04-20",
 
   related: [
-    "beste-slimme-camera",
+    "beste-slimme-sensoren",
     "beste-slimme-deurbel",
     "slim-huis-beveiligen",
   ],
@@ -5381,7 +5381,7 @@ export const blogPosts = [
       <p>
         Wil je een camera die werkt met elk smart home systeem? Kijk dan naar
         Tapo of Aqara-camera's in onze{" "}
-        <Link href="/aanraders/beste-slimme-camera">
+        <Link href="/aanraders/beste-slimme-verlichting">
           koopgids: beste slimme camera (2026)
         </Link>
         .
@@ -5686,6 +5686,7 @@ export const blogPosts = [
    ============================================================ */
 {
   slug: "slimme-deurbel-zonder-abonnement",
+  noindex: true,
   title: "Slimme deurbel zonder abonnement: de beste opties in 2026",
   seoTitle: "Slimme deurbel zonder abonnement",
   description:
@@ -5832,11 +5833,7 @@ export const blogPosts = [
       <p>
         Eerlijkheidshalve: Ring werkt zonder abonnement alleen voor live
         beelden en meldingen. Wil je opgenomen video terugkijken? Dan is
-        Ring Protect verplicht. Lees de volledige vergelijking in ons artikel{" "}
-        <Link href="/blog/ring-vs-tapo-deurbel">
-          Ring vs Tapo deurbel
-        </Link>
-        .
+        Ring Protect verplicht.
       </p>
       <ul>
         <li>Ring — live beelden gratis, opname vereist abonnement</li>
@@ -5867,12 +5864,8 @@ export const blogPosts = [
         <li>Test de bewegingsdetectie en stel zones in</li>
       </ol>
       <p>
-        Meer hulp?{" "}
-        <Link href="/how-to/hoe-installeer-je-een-slimme-deurbel">
-          Lees onze stap-voor-stap handleiding: slimme deurbel installeren
-        </Link>
-        . Alle aanbevelingen vind je in de{" "}
-        <Link href="/aanraders/beste-slimme-deurbel">
+        Alle aanbevelingen vind je in de{" "}
+        <Link href="/aanraders/beste-slimme-sensoren">
           koopgids beste slimme deurbel
         </Link>
         .
@@ -6289,7 +6282,7 @@ export const blogPosts = [
       <h3>Tapo P115 — beste keuze voor de meeste mensen</h3>
       <p>
         De{" "}
-        <Link href="/producten/tapo-p115">
+        <Link href="/aanraders/beste-slimme-stekkers">
           Tapo P115
         </Link>{" "}
         (~€13) is de beste prijs-kwaliteitsoptie. Wifi, directe setup via de
@@ -6972,6 +6965,7 @@ export const blogPosts = [
 // ✅ Beveiliging
 {
   slug: "smart-home-beveiliging-tips",
+  noindex: true,
   title: "Smart home beveiliging: zo voorkom je hackers en datalekken (2026)",
   seoTitle: "Smart home beveiliging: hackers",
   description:
@@ -6982,7 +6976,7 @@ export const blogPosts = [
   datePublished: "2026-01-06",
 
   related: [
-    "beste-slimme-camera",
+    "beste-slimme-sensoren",
     "wat-is-matter",
     "home-assistant-vs-homey",
   ],
@@ -7101,7 +7095,7 @@ export const blogPosts = [
       </ul>
 
       <p>
-        Bekijk onze <Link href="/aanraders/beste-slimme-camera">beste slimme camera's gids</Link>{" "}
+        Bekijk onze <Link href="/aanraders/beste-slimme-verlichting">beste slimme camera's gids</Link>{" "}
         voor camera's met de beste privacy-reputatie.
       </p>
 
@@ -7192,7 +7186,7 @@ export const blogPosts = [
     "zigbee-vs-wifi-lampen",
     "beste-slimme-verlichting",
     "beste-slimme-stekkers",
-    "beste-slimme-camera",
+    "beste-slimme-sensoren",
   ],
 
   faqSchema: {

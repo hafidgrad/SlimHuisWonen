@@ -2350,5 +2350,19 @@ export function getFeaturedProducts() {
   return products.filter((p) => p.featured);
 }
 
+// Categorieën waarvan de /producten/[slug] pagina's nog live zijn. Alle andere
+// categorieën redirecten 301 naar hun aanraders-gids (zie PRODUCT_REDIRECTS in
+// next.config.mjs) — voor die producten mag nergens meer naar /producten/<slug>
+// gelinkt worden.
+const CATEGORIES_WITH_LIVE_PRODUCT_PAGE = new Set([
+  "slimme-cameras",
+  "slimme-deurbellen",
+  "slimme-sloten",
+]);
+
+export function hasLiveProductPage(product) {
+  return CATEGORIES_WITH_LIVE_PRODUCT_PAGE.has(product?.category);
+}
+
 export default products;
 

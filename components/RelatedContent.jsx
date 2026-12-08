@@ -2,14 +2,17 @@ import Link from "next/link";
 import Image from "next/image";
 
 export default function RelatedContent({ items, basePath }) {
-  if (!items || items.length === 0) return null;
+  // Generiek: een item met noindex verschijnt nergens in lijsten.
+  const visibleItems = (items || []).filter((item) => !item?.noindex);
+
+  if (visibleItems.length === 0) return null;
 
   return (
     <section className="relatedPosts">
       <h2>Verder lezen</h2>
 
       <div className="relatedGrid">
-        {items.map((item) => (
+        {visibleItems.map((item) => (
           <Link
             key={item.slug}
             href={`/${item.basePath ?? basePath}/${item.slug}`}
@@ -33,7 +36,7 @@ export default function RelatedContent({ items, basePath }) {
         ))}
 
         {/* placeholders tot 3 */}
-        {Array.from({ length: Math.max(0, 3 - items.length) }).map(
+        {Array.from({ length: Math.max(0, 3 - visibleItems.length) }).map(
           (_, i) => (
             <div key={`empty-${i}`} className="relatedCard placeholder" />
           )

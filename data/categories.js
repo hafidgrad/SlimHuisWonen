@@ -14,19 +14,6 @@ export const categories = [
     image: "/images/categories/sensoren.png",
   },
   {
-    slug: "slimme-cameras",
-    name: "Slimme camera's",
-    description:
-      "Beveiligingscamera's voor binnen en buiten, met of zonder abonnement.",
-    image: "/images/categories/slimme-cameras.png",
-  },
-  {
-    slug: "slimme-deurbellen",
-    name: "Slimme deurbellen",
-    description: "Altijd zien wie er aanbelt, zelfs als je niet thuis bent.",
-    image: "/images/categories/slimme-deurbellen.png",
-  },
-  {
     slug: "slimme-thermostaten",
     name: "Slimme thermostaten",
     description: "Bespaar energie met een thermostaat die met je meedenkt.",

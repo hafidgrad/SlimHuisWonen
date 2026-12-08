@@ -113,22 +113,6 @@ const NOINDEX_PRODUCT_CATEGORIES = new Set([
   "slimme-sloten",
 ]);
 
-// Blog-slugs met noindex meta-tag — niet in sitemap opnemen
-const NOINDEX_BLOG_SLUGS = new Set([
-  "wat-is-een-slimme-camera",
-  "beste-slimme-deurbel",
-  "ring-vs-tapo-deurbel",
-  "eufy-vs-ring-camera",
-  "slimme-deurbel-zonder-abonnement",
-  "smart-home-beveiliging-tips",
-]);
-
-// How-to-slugs met noindex meta-tag — niet in sitemap opnemen
-const NOINDEX_HOWTO_SLUGS = new Set([
-  "hoe-installeer-je-een-slimme-deurbel",
-  "hoe-installeer-je-een-tapo-camera",
-]);
-
 const REDIRECTED_CATEGORIES = new Set([
   "slimme-cameras",
   "slimme-deurbellen",
@@ -165,7 +149,6 @@ export default function sitemap() {
   const staticRoutes = [
     { path: "", priority: 1.0, changeFrequency: "weekly" },
     { path: "/aanraders", priority: 0.9, changeFrequency: "weekly" },
-    { path: "/producten", priority: 0.7, changeFrequency: "weekly" },
     { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
     { path: "/tips", priority: 0.7, changeFrequency: "weekly" },
     { path: "/how-to", priority: 0.8, changeFrequency: "weekly" },
@@ -196,7 +179,7 @@ export default function sitemap() {
 
   const blogArray = Array.isArray(blogPosts) ? blogPosts : [];
   const blogRoutes = blogArray
-    .filter((b) => b?.available && b?.slug && !NOINDEX_BLOG_SLUGS.has(b.slug))
+    .filter((b) => b?.available && b?.slug && !b?.noindex)
     .map((b) => ({
       url: `${baseUrl}/blog/${b.slug}`,
       lastModified,
@@ -230,7 +213,7 @@ export default function sitemap() {
 
   const howtoArray = Array.isArray(howto) ? howto : [];
   const howtoRoutes = howtoArray
-    .filter((h) => h?.available && h?.slug && !NOINDEX_HOWTO_SLUGS.has(h.slug))
+    .filter((h) => h?.available && h?.slug && !h?.noindex)
     .map((h) => ({
       url: `${baseUrl}/how-to/${h.slug}`,
       lastModified,
@@ -240,7 +223,7 @@ export default function sitemap() {
 
   const tipsArray = Array.isArray(tips) ? tips : [];
   const tipRoutes = tipsArray
-    .filter((t) => t?.available && t?.slug)
+    .filter((t) => t?.available && t?.slug && !t?.noindex)
     .map((t) => ({
       url: `${baseUrl}/tips/${t.slug}`,
       lastModified,

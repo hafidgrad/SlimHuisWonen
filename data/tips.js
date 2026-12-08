@@ -1259,7 +1259,7 @@ export const tips = [
       <h2>Aanbevolen producten voor beginners</h2>
       <ul>
         <li>
-          <Link href="/producten/philips-hue-white-ambiance-starterkit">
+          <Link href="/aanraders/beste-slimme-verlichting">
             Philips Hue White Ambiance Starterkit
           </Link>{" "}
           – stabiele en uitbreidbare start
@@ -1467,7 +1467,7 @@ export const tips = [
       <h2>Aanbevolen producten om te starten</h2>
       <ul>
         <li>
-          <Link href="/producten/philips-hue-white-ambiance-starterkit">
+          <Link href="/aanraders/beste-slimme-verlichting">
             Philips Hue White Ambiance Starterkit
           </Link>{" "}
           – complete start met slimme verlichting
@@ -2811,7 +2811,7 @@ export const tips = [
 
 /* Helpers (zoals blog) */
 export function getAllTips() {
-  return tips.filter((t) => t && t.available);
+  return tips.filter((t) => t && t.available && !t.noindex);
 }
 
 export function getTipBySlug(slug) {

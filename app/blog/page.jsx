@@ -23,7 +23,7 @@ const blogCollectionSchema = {
 
 export default function BlogOverviewPage() {
   const posts = (Array.isArray(blogPosts) ? blogPosts : [])
-    .filter((p) => p?.available)
+    .filter((p) => p?.available && !p?.noindex)
     .sort((a, b) => new Date(b.datePublished || 0) - new Date(a.datePublished || 0));
 
   const headerImg = "/images/blog/blog-header.png";

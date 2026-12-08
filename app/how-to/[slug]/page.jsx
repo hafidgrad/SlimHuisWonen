@@ -13,11 +13,6 @@ import TableOfContents from "@/components/TableOfContents";
 
 /* ================= METADATA ================= */
 
-const NOINDEX_HOWTO = new Set([
-  "hoe-installeer-je-een-slimme-deurbel",
-  "hoe-installeer-je-een-tapo-camera",
-]);
-
 export async function generateMetadata({ params }) {
   const article = howto.find(
     (h) => h.slug === params.slug && h.available
@@ -33,7 +28,7 @@ export async function generateMetadata({ params }) {
   return {
     title: article.seoTitle || article.title,
     description: article.description,
-    ...(NOINDEX_HOWTO.has(article.slug) && { robots: { index: false, follow: true } }),
+    ...(article.noindex && { robots: { index: false, follow: true } }),
     alternates: {
       canonical: `https://www.slimhuiswonen.nl/how-to/${article.slug}`,
     },
@@ -89,12 +84,15 @@ const aiSummary =
     .slice(0, 3);
 
   const relatedBlogs = blogPosts
-    .filter((blog) =>
-      relatedKeys.some(
-        (key) =>
-          blog.category === key ||
-          blog.categories?.includes?.(key)
-      )
+    .filter(
+      (blog) =>
+        blog?.available &&
+        !blog?.noindex &&
+        relatedKeys.some(
+          (key) =>
+            blog.category === key ||
+            blog.categories?.includes?.(key)
+        )
     )
     .slice(0, 3);
     /* ================= HUB MATCHING ================= */
@@ -104,19 +102,19 @@ const aiSummary =
 const hubMap = {
   basis: {
     title: "Smart Home Basis",
-    slug: "smart-home-basis",
+    href: "/aanraders/beste-smart-home-hub",
   },
   hub: {
     title: "Smart Home Basis",
-    slug: "smart-home-basis",
+    href: "/aanraders/beste-smart-home-hub",
   },
   wifi: {
     title: "Wifi & Netwerk",
-    slug: "wifi-netwerk",
+    href: "/how-to/wifi-verbeteren-voor-smart-home",
   },
   veiligheid: {
     title: "Beveiliging",
-    slug: "beveiliging",
+    href: "/aanraders/beste-slimme-verlichting",
   },
 };
 
@@ -133,8 +131,7 @@ const matchedHub = matchedHubKey ? hubMap[matchedHubKey] : null;
       { title: "Beste smart home hub", slug: "beste-smart-home-hub" },
     ],
     veiligheid: [
-      { title: "Beste slimme camera", slug: "beste-slimme-camera" },
-      { title: "Beste slimme deurbel", slug: "beste-slimme-deurbel" },
+      { title: "Beste slimme sensoren", slug: "beste-slimme-sensoren" },
     ],
     wifi: [
       { title: "Beste smart home hub", slug: "beste-smart-home-hub" },
@@ -264,7 +261,7 @@ const structuredData = [
     }}
   >
     📚 Onderdeel van:{" "}
-    <Link href={`/topic/${matchedHub.slug}`}>
+    <Link href={matchedHub.href}>
       {matchedHub.title}
     </Link>
   </p>

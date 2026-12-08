@@ -8,6 +8,7 @@ export const metadata = {
   title: "Alle slimme producten voor een slim huis (2026)",
   description:
     "Ontdek alle slimme producten voor een slim huis. Van slimme verlichting en sensoren tot camera's, hubs en energiemonitors. Geschikt voor Homey en Home Assistant.",
+  robots: { index: false, follow: true },
   alternates: {
     canonical: "https://www.slimhuiswonen.nl/producten",
   },

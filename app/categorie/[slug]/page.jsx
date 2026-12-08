@@ -2,7 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import Image from "next/image";
-import { getProductsByCategory } from "@/data/products";
+import { getProductsByCategory, hasLiveProductPage } from "@/data/products";
+import { getGuideSlugForProduct } from "@/data/aanraders";
 import { categories } from "@/data/categories";
 import { getBolUrl, getCoolblueUrl } from "@/lib/bol-api";
 import PrijsDisclaimer from "@/components/PrijsDisclaimer";
@@ -56,6 +57,16 @@ function normalizeCategorySlug(slug) {
 function getCategory(slug) {
   const normalized = normalizeCategorySlug(slug);
   return categories.find((c) => c.slug === normalized);
+}
+
+// /producten/[slug] redirect 301 voor de meeste categorieën (zie
+// PRODUCT_REDIRECTS in next.config.mjs) — link dan naar de koopgids in
+// plaats van naar de redirect.
+function resolveProductHref(p) {
+  const guideSlug = getGuideSlugForProduct(p.slug);
+  if (guideSlug) return { href: `/aanraders/${guideSlug}`, internal: true };
+  if (hasLiveProductPage(p)) return { href: `/producten/${p.slug}`, internal: true };
+  return { href: p.affiliateUrl || null, internal: false };
 }
 
 /* ---------- Metadata ---------- */
@@ -170,15 +181,27 @@ export default function CategoryPage({ params }) {
                 {topThree.map((p, index) => {
                   const bolUrl = getBolUrl(p);
                   const coolblueUrl = getCoolblueUrl(p);
+                  const { href: infoHref, internal } = resolveProductHref(p);
                   return (
                     <article key={p.slug} className="product-card highlight" style={{ position: "relative" }}>
                       {/* Stretched link — hele kaart klikbaar */}
-                      <Link
-                        href={`/producten/${p.slug}`}
-                        aria-label={p.name}
-                        style={{ position: "absolute", inset: 0, zIndex: 0 }}
-                        tabIndex={-1}
-                      />
+                      {infoHref && (internal ? (
+                        <Link
+                          href={infoHref}
+                          aria-label={p.name}
+                          style={{ position: "absolute", inset: 0, zIndex: 0 }}
+                          tabIndex={-1}
+                        />
+                      ) : (
+                        <a
+                          href={infoHref}
+                          target="_blank"
+                          rel="nofollow sponsored noopener noreferrer"
+                          aria-label={p.name}
+                          style={{ position: "absolute", inset: 0, zIndex: 0 }}
+                          tabIndex={-1}
+                        />
+                      ))}
 
                       {index === 0 && (
                         <div className="best-choice">Beste keuze</div>
@@ -237,13 +260,25 @@ export default function CategoryPage({ params }) {
                           </a>
                         )}
 
-                        <Link
-                          href={`/producten/${p.slug}`}
-                          className="product-details-link"
-                          style={{ position: "relative", zIndex: 1 }}
-                        >
-                          Meer info
-                        </Link>
+                        {infoHref && (internal ? (
+                          <Link
+                            href={infoHref}
+                            className="product-details-link"
+                            style={{ position: "relative", zIndex: 1 }}
+                          >
+                            Meer info
+                          </Link>
+                        ) : (
+                          <a
+                            href={infoHref}
+                            target="_blank"
+                            rel="nofollow sponsored noopener noreferrer"
+                            className="product-details-link"
+                            style={{ position: "relative", zIndex: 1 }}
+                          >
+                            Meer info
+                          </a>
+                        ))}
                       </div>
                       <div style={{ position: "relative", zIndex: 1 }}>
                         {[bolUrl, coolblueUrl].filter(Boolean).length >= 2 && <PrijsDisclaimer />}
@@ -263,15 +298,27 @@ export default function CategoryPage({ params }) {
                 {rest.map((p) => {
                   const bolUrl = getBolUrl(p);
                   const coolblueUrl = getCoolblueUrl(p);
+                  const { href: infoHref, internal } = resolveProductHref(p);
                   return (
                     <article key={p.slug} className="product-card" style={{ position: "relative" }}>
                       {/* Stretched link — hele kaart klikbaar */}
-                      <Link
-                        href={`/producten/${p.slug}`}
-                        aria-label={p.name}
-                        style={{ position: "absolute", inset: 0, zIndex: 0 }}
-                        tabIndex={-1}
-                      />
+                      {infoHref && (internal ? (
+                        <Link
+                          href={infoHref}
+                          aria-label={p.name}
+                          style={{ position: "absolute", inset: 0, zIndex: 0 }}
+                          tabIndex={-1}
+                        />
+                      ) : (
+                        <a
+                          href={infoHref}
+                          target="_blank"
+                          rel="nofollow sponsored noopener noreferrer"
+                          aria-label={p.name}
+                          style={{ position: "absolute", inset: 0, zIndex: 0 }}
+                          tabIndex={-1}
+                        />
+                      ))}
 
                       {p.image && (
                         <div style={{ position: "relative", width: "100%", height: "160px", background: "#fff", borderRadius: "8px", overflow: "hidden", marginBottom: "0.75rem" }}>
@@ -326,13 +373,25 @@ export default function CategoryPage({ params }) {
                           </a>
                         )}
 
-                        <Link
-                          href={`/producten/${p.slug}`}
-                          className="product-details-link"
-                          style={{ position: "relative", zIndex: 1 }}
-                        >
-                          Meer info
-                        </Link>
+                        {infoHref && (internal ? (
+                          <Link
+                            href={infoHref}
+                            className="product-details-link"
+                            style={{ position: "relative", zIndex: 1 }}
+                          >
+                            Meer info
+                          </Link>
+                        ) : (
+                          <a
+                            href={infoHref}
+                            target="_blank"
+                            rel="nofollow sponsored noopener noreferrer"
+                            className="product-details-link"
+                            style={{ position: "relative", zIndex: 1 }}
+                          >
+                            Meer info
+                          </a>
+                        ))}
                       </div>
                       <div style={{ position: "relative", zIndex: 1 }}>
                         {[bolUrl, coolblueUrl].filter(Boolean).length >= 2 && <PrijsDisclaimer />}

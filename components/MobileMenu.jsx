@@ -30,7 +30,6 @@ export default function MobileMenu() {
         <Link href="/how-to">Installatie & uitleg</Link>
         <Link href="/blog">Blog</Link>
         <Link href="/contact">Contact</Link>
-        <Link href="/producten" className="nav-highlight">Producten</Link>
       </nav>
     </>
   );

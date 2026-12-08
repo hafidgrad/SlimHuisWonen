@@ -6,7 +6,8 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import Image from "next/image";
-import { getProductBySlug } from "@/data/products";
+import { getProductBySlug, hasLiveProductPage } from "@/data/products";
+import { getGuideSlugForProduct } from "@/data/aanraders";
 import { getBolUrl, getCoolblueUrl } from "@/lib/bol-api";
 import PrijsDisclaimer from "@/components/PrijsDisclaimer";
 
@@ -40,6 +41,13 @@ function PopulaireProducten() {
           {producten.map((p) => {
             const bolUrl = getBolUrl(p);
             const coolblueUrl = getCoolblueUrl(p);
+            const guideSlug = getGuideSlugForProduct(p.slug);
+            const isInternal = Boolean(guideSlug) || hasLiveProductPage(p);
+            const infoHref = guideSlug
+              ? `/aanraders/${guideSlug}`
+              : hasLiveProductPage(p)
+              ? `/producten/${p.slug}`
+              : p.affiliateUrl || null;
             return (
               <article
                 key={p.slug}
@@ -55,12 +63,23 @@ function PopulaireProducten() {
                 }}
               >
                 {/* Stretched link — hele kaart klikbaar */}
-                <Link
-                  href={`/producten/${p.slug}`}
-                  aria-label={p.name}
-                  style={{ position: "absolute", inset: 0, zIndex: 0 }}
-                  tabIndex={-1}
-                />
+                {infoHref && (isInternal ? (
+                  <Link
+                    href={infoHref}
+                    aria-label={p.name}
+                    style={{ position: "absolute", inset: 0, zIndex: 0 }}
+                    tabIndex={-1}
+                  />
+                ) : (
+                  <a
+                    href={infoHref}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                    aria-label={p.name}
+                    style={{ position: "absolute", inset: 0, zIndex: 0 }}
+                    tabIndex={-1}
+                  />
+                ))}
 
                 {p.image && (
                   <div
@@ -114,13 +133,25 @@ function PopulaireProducten() {
                     </a>
                   )}
 
-                  <Link
-                    href={`/producten/${p.slug}`}
-                    className="product-details-link"
-                    style={{ fontSize: "0.8rem", position: "relative", zIndex: 1 }}
-                  >
-                    Meer info
-                  </Link>
+                  {infoHref && (isInternal ? (
+                    <Link
+                      href={infoHref}
+                      className="product-details-link"
+                      style={{ fontSize: "0.8rem", position: "relative", zIndex: 1 }}
+                    >
+                      Meer info
+                    </Link>
+                  ) : (
+                    <a
+                      href={infoHref}
+                      target="_blank"
+                      rel="nofollow sponsored noopener noreferrer"
+                      className="product-details-link"
+                      style={{ fontSize: "0.8rem", position: "relative", zIndex: 1 }}
+                    >
+                      Meer info
+                    </a>
+                  ))}
                 </div>
                 <div style={{ position: "relative", zIndex: 1 }}>
                   {[bolUrl, coolblueUrl].filter(Boolean).length >= 2 && <PrijsDisclaimer />}
@@ -390,7 +421,7 @@ export default function HomePage() {
                 <span>Bekijk koopgids →</span>
               </Link>
 
-              <Link href="/topic/smart-home-basis" className="card">
+              <Link href="/aanraders/beste-smart-home-hub" className="card">
                 <h3>Smart Home Basis</h3>
                 <p>
                   Beginnen met een smart home? Leer hoe je slim start en welke
@@ -399,7 +430,7 @@ export default function HomePage() {
                 <span>Bekijk kenniscluster →</span>
               </Link>
 
-              <Link href="/topic/wifi-netwerk" className="card">
+              <Link href="/how-to/wifi-verbeteren-voor-smart-home" className="card">
                 <h3>Wifi & Netwerk</h3>
                 <p>
                   Verbeter je wifi voor een stabiel netwerk voor slimme lampen,
