@@ -1653,7 +1653,6 @@ relatedGuides: [
       description:
         "Eenvoudig te installeren P1-meter die je slimme meter uitleest. Realtime inzicht in verbruik en teruglevering via de gratis HomeWizard Energy app. Werkt met Home Assistant en Homey.",
       image: "/images/products/homewizard-energy-p1-meter.png",
-      href: "/producten/homewizard-energy-p1-meter",
       badges: ["Beste keuze", "Eenvoudig", "P1-meter"],
       pros: ["Gratis app zonder abonnement", "Werkt met Home Assistant en Homey"],
       cons: ["Alleen P1-poort, geen kabelkastmeting"],
@@ -1663,7 +1662,6 @@ relatedGuides: [
       description:
         "Kleine wifi-dongle die direct in de P1-poort van je slimme meter past. Goedkoop, snel ingesteld en ideaal als je alleen realtime data wilt.",
       image: "/images/products/homewizard-wifi-p1-dongle.png",
-      href: "/producten/p1-dongle-homewizard-wifi",
       badges: ["Compact", "Budget", "Snel installeren"],
       pros: ["Kleinste formaat, steekt direct in de meter", "Zeer lage prijs"],
       cons: ["Minder uitgebreide app dan grotere modellen"],
@@ -1771,7 +1769,6 @@ relatedGuides: [
       description:
         "De Aqara E1 is een betrouwbare Zigbee-radiatorkraan zonder abonnement. Werkt met Homey, Home Assistant en Apple HomeKit. Goedkoper dan Tado en geen terugkerende kosten.",
       image: "/images/products/aqara-e1-radiatorkraan.png",
-      href: "/producten/aqara-e1-radiatorkraan",
       badges: ["Zigbee", "Geen abonnement", "HomeKit"],
     },
     {
@@ -1779,7 +1776,6 @@ relatedGuides: [
       description:
         "De goedkoopste optie met een app. Werkt via de Tapo H200 hub. Prima voor wie laagdrempelig wil beginnen zonder grote investering.",
       image: "/images/products/tapo-h200-smart-hub.png",
-      href: "/producten/tapo-ke100",
       badges: ["Budget", "Wifi", "Eenvoudig"],
     },
     {

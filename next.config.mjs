@@ -226,6 +226,58 @@ const nextConfig = {
         destination: "/how-to/wifi-verbeteren-voor-smart-home",
         permanent: true,
       },
+      // Stap 1 SEO-opschoning: kapotte interne links (404) → bestaande pagina
+      {
+        source: "/tips/hoe-verbeter-je-wifi-voor-je-smart-home",
+        destination: "/how-to/wifi-verbeteren-voor-smart-home",
+        permanent: true,
+      },
+      {
+        source: "/blog/wat-is-een-bewegingssensor",
+        destination: "/blog/wat-zijn-slimme-sensoren",
+        permanent: true,
+      },
+      {
+        source: "/blog/smart-home-zonder-hub",
+        destination: "/tips/slim-huis-zonder-hub",
+        permanent: true,
+      },
+      {
+        source: "/blog/slimme-stekker-verbruik-meten",
+        destination: "/blog/slimme-stekker-energiebesparing",
+        permanent: true,
+      },
+      {
+        source: "/tips/wat-is-zigbee",
+        destination: "/blog/wat-is-zigbee",
+        permanent: true,
+      },
+      // Direct naar eindbestemming i.p.v. via /producten/tapo-p110 (voorkomt dubbele redirect)
+      {
+        source: "/producten/tp-link-tapo-p110-slimme-stekker",
+        destination: "/aanraders/beste-slimme-stekkers",
+        permanent: true,
+      },
+      {
+        source: "/producten/homewizard-energy-p1-meter",
+        destination: "/aanraders/beste-energie-monitor",
+        permanent: true,
+      },
+      {
+        source: "/producten/p1-dongle-homewizard-wifi",
+        destination: "/aanraders/beste-energie-monitor",
+        permanent: true,
+      },
+      {
+        source: "/producten/aqara-e1-radiatorkraan",
+        destination: "/aanraders/beste-slimme-radiatorkraan",
+        permanent: true,
+      },
+      {
+        source: "/producten/tapo-ke100",
+        destination: "/aanraders/beste-slimme-radiatorkraan",
+        permanent: true,
+      },
       // Product-pagina redirects: thin template (~100-150 woorden) → aanraders
       ...PRODUCT_REDIRECTS,
     ];

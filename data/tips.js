@@ -1220,7 +1220,7 @@ export const tips = [
       <p>
         Wifi is eenvoudig om mee te starten. Zigbee werkt via een hub,
         maar is stabieler als je meerdere lampen gebruikt.{" "}
-        <Link href="/tips/wat-is-zigbee">Lees hier wat Zigbee is</Link>.
+        <Link href="/blog/wat-is-zigbee">Lees hier wat Zigbee is</Link>.
       </p>
 
       <h3>Stap 3: Installeer app of bridge</h3>
@@ -1265,7 +1265,7 @@ export const tips = [
           – stabiele en uitbreidbare start
         </li>
         <li>
-          <Link href="/producten/tp-link-tapo-p110-slimme-stekker">
+          <Link href="/aanraders/beste-slimme-stekkers">
             TP-Link Tapo P110 slimme stekker
           </Link>{" "}
           – betaalbaar en eenvoudig
@@ -1473,7 +1473,7 @@ export const tips = [
           – complete start met slimme verlichting
         </li>
         <li>
-          <Link href="/producten/tp-link-tapo-p110-slimme-stekker">
+          <Link href="/aanraders/beste-slimme-stekkers">
             TP-Link Tapo P110 slimme stekker
           </Link>{" "}
           – goedkoop starten zonder hub

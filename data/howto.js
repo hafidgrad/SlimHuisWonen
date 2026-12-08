@@ -706,7 +706,7 @@ export const howto = [
 
       <p>
         Weet je nog niet precies hoe een sensor werkt? Lees dan eerst{" "}
-        <a href="/blog/wat-is-een-bewegingssensor">
+        <a href="/blog/wat-zijn-slimme-sensoren">
           wat een bewegingssensor is en hoe het werkt
         </a>
         .
@@ -891,7 +891,7 @@ export const howto = [
 
       <p>
         Heb je vaker problemen? Bekijk dan ook{" "}
-        <a href="/tips/hoe-verbeter-je-wifi-voor-je-smart-home">
+        <a href="/how-to/wifi-verbeteren-voor-smart-home">
           hoe je wifi verbetert voor je smart home
         </a>
         .
@@ -1033,7 +1033,7 @@ export const howto = [
 
       <p>
         Weet je nog niet precies hoe een sensor werkt? Lees dan eerst{" "}
-        <a href="/blog/wat-is-een-bewegingssensor">
+        <a href="/blog/wat-zijn-slimme-sensoren">
           wat een bewegingssensor is
         </a>
         .
@@ -1197,7 +1197,7 @@ export const howto = [
 
       <p>
         Twijfel je of dit de juiste keuze is? Lees dan ook{" "}
-        <a href="/blog/smart-home-zonder-hub">
+        <a href="/tips/slim-huis-zonder-hub">
           smart home zonder hub: kan dat en is het slim?
         </a>
         .
@@ -1227,7 +1227,7 @@ export const howto = [
 
       <p>
         Heb je problemen met bereik of verbinding? Bekijk dan{" "}
-        <a href="/tips/hoe-verbeter-je-wifi-voor-je-smart-home">
+        <a href="/how-to/wifi-verbeteren-voor-smart-home">
           hoe je je wifi verbetert voor je smart home
         </a>
         .
@@ -1373,7 +1373,7 @@ export const howto = [
 
       <p>
         Heb je problemen met verbinden? Dan is ook{" "}
-        <a href="/tips/hoe-verbeter-je-wifi-voor-je-smart-home">
+        <a href="/how-to/wifi-verbeteren-voor-smart-home">
           je wifi verbeteren voor smart home
         </a>{" "}
         vaak een slimme stap.
@@ -1417,7 +1417,7 @@ export const howto = [
 
       <p>
         Meer hierover lees je in{" "}
-        <a href="/blog/slimme-stekker-verbruik-meten">
+        <a href="/blog/slimme-stekker-energiebesparing">
           slimme stekker verbruik meten
         </a>
         .
