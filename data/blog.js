@@ -6385,6 +6385,7 @@ export const blogPosts = [
   category: "Merken",
   available: true,
   datePublished: "2026-01-20",
+  dateModified: "2026-12-08",
 
   related: [
     "beste-slimme-sensoren",
@@ -6419,6 +6420,14 @@ export const blogPosts = [
           text: "Voor Zigbee Aqara sensoren heb je een Aqara hub nodig, of je gebruikt ze via Home Assistant met een Zigbee USB-adapter. De Aqara FP2 werkt via WiFi zonder hub.",
         },
       },
+      {
+        "@type": "Question",
+        name: "Werken Aqara en Philips Hue sensoren met Matter?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Beide ondersteunen Matter, maar niet rechtstreeks op de sensor zelf: de Aqara hub en de Philips Hue Bridge vertalen Zigbee naar Matter. Je hebt dus nog steeds de hub of bridge nodig, ook als je via Matter werkt.",
+        },
+      },
     ],
   },
 
@@ -6443,6 +6452,7 @@ export const blogPosts = [
           </thead>
           <tbody>
             {[
+              ["Protocol", "Zigbee (FP2: wifi)", "Zigbee"],
               ["Bewegingssensor prijs", "~€15-20", "~€35-40"],
               ["Deurcontact prijs", "~€10-13", "~€25-30"],
               ["Hub nodig?", "Ja (Aqara hub of HA)", "Ja (Hue Bridge)"],
@@ -6467,7 +6477,9 @@ export const blogPosts = [
         Aqara biedt een <strong>enorm breed assortiment</strong> tegen lage prijzen: van
         bewegingssensoren en deurcontacten tot luchtkwaliteitssensoren en waterleksensoren. De
         meeste modellen gebruiken Zigbee en werken met de Aqara hub, maar ook direct via{" "}
-        <strong>Home Assistant</strong> (zonder hub, met USB-adapter).
+        <strong>Home Assistant</strong> (zonder Aqara hub, met een losse Zigbee USB-adapter en
+        bijvoorbeeld ZHA of Zigbee2MQTT). Dat maakt Aqara de voorkeurskeuze voor wie al in het
+        Home Assistant-ecosysteem zit en veel verschillende sensortypen in één huis wil combineren.
       </p>
       <ul>
         <li>✓ Lage prijs (bewegingssensor ~€15)</li>
@@ -6481,8 +6493,10 @@ export const blogPosts = [
       <h2>Philips Hue sensoren: voordelen en nadelen</h2>
       <p>
         Philips Hue sensoren integreren naadloos met de Hue Bridge en Hue app. De{" "}
-        <strong>Hue Motion Sensor</strong> detecteert beweging, licht én temperatuur. De app en
-        automatiseringen zijn gebruiksvriendelijker dan Aqara, maar je betaalt er flink meer voor.
+        <strong>Hue Motion Sensor</strong> detecteert beweging, licht én temperatuur in één
+        apparaat, en koppelt automatisch aan bestaande Hue-lampen en -scènes zonder dat je zelf
+        een automatisering hoeft te bouwen. De app en automatiseringen zijn gebruiksvriendelijker
+        dan Aqara, maar je betaalt er flink meer voor en het aanbod buiten verlichting is beperkt.
       </p>
       <ul>
         <li>✓ Naadloze integratie met Hue ecosystem</li>
@@ -6500,22 +6514,96 @@ export const blogPosts = [
         detecteert als je stilzit — perfect voor woonkamer of werkkamer automatiseringen waar PIR
         te veel false negatives geeft. Hij werkt via WiFi (geen hub nodig) en ondersteunt Matter.
       </p>
+      <p>
+        De FP2 kan tot vier zones tegelijk monitoren en bijvoorbeeld onderscheid maken tussen "op
+        de bank zitten" en "aan het bureau zitten" binnen dezelfde kamer, als je de zones handmatig
+        instelt in de app. Plaats hem op ooghoogte en zorg dat er geen glas of spiegels direct in
+        het detectiebereik staan — dat kan de radar verstoren. Omdat de sensor continu de ruimte
+        "scant", is hij niet geschikt voor wie zich daar ongemakkelijk bij voelt; voor badkamer of
+        slaapkamer is een gewone PIR-sensor voor veel mensen prettiger.
+      </p>
       <p>Prijs: ~€45-55. Duurder dan een gewone sensor, maar unieke functionaliteit.</p>
 
-      <h2>Welk merk kies je?</h2>
-      <ul>
-        <li>
-          <strong>Kies Aqara</strong> als je Home Assistant gebruikt, cost-conscious bent, of veel
-          verschillende sensortypen wilt
-        </li>
-        <li>
-          <strong>Kies Philips Hue</strong> als je al een Hue Bridge hebt en naadloze integratie
-          met Hue verlichting wilt
-        </li>
-        <li>
-          <strong>Combineer beide</strong> via Home Assistant of Homey — dat is ook prima
-        </li>
-      </ul>
+      <h2>Installatie: wat heb je nodig?</h2>
+      <p>
+        Bij Aqara-sensoren met Zigbee koppel je ze eerst aan een <strong>Aqara-hub</strong> (of aan
+        Home Assistant via een Zigbee-coordinator) en daarna pas aan de kamer in de app. Reken op
+        een paar minuten per sensor. Bij Philips Hue verloopt de koppeling via de{" "}
+        <strong>Hue Bridge</strong> en de Hue-app, die je ook stap voor stap door het toevoegen van
+        een kamer en eventuele scènes leidt.
+      </p>
+      <p>
+        Een praktisch punt bij beide systemen: Zigbee gebruikt dezelfde 2,4 GHz-band als wifi. Bij
+        veel sensoren in huis is het de moeite waard om het Zigbee-kanaal van je hub handmatig in
+        te stellen op een kanaal dat niet overlapt met je wifi-kanaal, om storing en vertraagde
+        meldingen te voorkomen. Eén hub (Aqara M3 of Hue Bridge) kan doorgaans tientallen sensoren
+        aan, dus voor een gemiddeld huis heb je er maar één nodig.
+      </p>
+
+      <h2>Welke past bij jou?</h2>
+      <p>
+        De beste keuze hangt minder af van "welk merk is beter" en meer van welk systeem je al
+        hebt en wat je ermee wilt doen. Hieronder een paar concrete situaties.
+      </p>
+
+      <h3>Je gebruikt al Home Assistant</h3>
+      <p>
+        Dan is Aqara de logische keuze. De integratie via ZHA of Zigbee2MQTT is uitstekend
+        gedocumenteerd, je betaalt minder per sensor en je kunt zonder Aqara-hub werken als je al
+        een Zigbee USB-coordinator hebt. Je houdt zo ook de vrijheid om later andere Zigbee-merken
+        toe te voegen zonder vendor lock-in.
+      </p>
+
+      <h3>Je hebt al Philips Hue-lampen en een Hue Bridge</h3>
+      <p>
+        Dan ligt een Hue Motion Sensor voor de hand. Hij werkt direct samen met je bestaande
+        Hue-scènes en -routines zonder dat je een apart automatiseringsplatform nodig hebt. Je
+        betaalt wel een premium voor dat gebruiksgemak.
+      </p>
+
+      <h3>Je wilt aanwezigheid detecteren, niet alleen beweging</h3>
+      <p>
+        Kies dan de <strong>Aqara FP2</strong>. Een gewone PIR-sensor (zowel Aqara als Hue) meldt
+        geen beweging meer zodra je stilzit, wat vervelend is in een thuiskantoor of woonkamer
+        tijdens het lezen of tv kijken. De FP2 gebruikt mmWave-radar en blijft "aanwezig"
+        detecteren zolang je in de ruimte bent, ook zonder te bewegen.
+      </p>
+
+      <h3>Je wilt zo goedkoop mogelijk beginnen</h3>
+      <p>
+        Aqara is dan de duidelijke winnaar: een bewegingssensor kost ongeveer de helft van de
+        Hue-variant, en deurcontacten zijn ruim twee keer goedkoper. Bij meerdere sensoren per
+        kamer loopt dat prijsverschil snel op.
+      </p>
+
+      <h3>Je wilt later uitbreiden met andere sensortypen</h3>
+      <p>
+        Ook dan is Aqara interessanter. Het assortiment gaat verder dan beweging en deurcontact:
+        denk aan waterleksensoren, trillingssensoren, luchtkwaliteit- en
+        temperatuur/luchtvochtigheidssensoren. Philips Hue beperkt zich vrijwel volledig tot
+        verlichtingsgerelateerde sensoren.
+      </p>
+
+      <h3>Je wilt geen gedoe met Zigbee-netwerken</h3>
+      <p>
+        Beide merken vereisen een hub of bridge, maar de Hue Bridge-app begeleidt je net iets
+        soepeler door de installatie en koppeling dan de Aqara-app. Voor wie geen Home Assistant of
+        Homey gebruikt en alles "gewoon wil laten werken", is dat de doorslag.
+      </p>
+
+      <h3>Je combineert toch liever beide merken</h3>
+      <p>
+        Dat kan prima. Via Home Assistant of Homey kun je Aqara- en Hue-sensoren naast elkaar
+        gebruiken in dezelfde automatiseringen — bijvoorbeeld Aqara-deurcontacten voor beveiliging
+        en een Hue Motion Sensor specifiek voor de lichtsturing in de woonkamer.
+      </p>
+
+      <p>
+        Kortom: er is niet één "beste" merk, maar wel een duidelijk beste keuze per situatie. Kijk
+        eerst naar wat je al in huis hebt (Home Assistant, Homey of een Hue Bridge) en pas daarna
+        naar welke sensortypen je nodig hebt — dat bepaalt de keuze meestal sneller dan een
+        kale prijsvergelijking.
+      </p>
 
       <p>
         Zie ook onze <Link href="/aanraders/beste-slimme-sensoren">beste slimme sensoren gids</Link>{" "}
@@ -6543,6 +6631,14 @@ export const blogPosts = [
           <p>
             Voor Zigbee Aqara sensoren heb je een Aqara hub nodig, of je gebruikt ze via Home
             Assistant met een Zigbee USB-adapter. De Aqara FP2 werkt via WiFi zonder hub.
+          </p>
+        </div>
+        <div style={{ marginBottom: "1.25rem" }}>
+          <h3>Werken Aqara en Philips Hue sensoren met Matter?</h3>
+          <p>
+            Beide ondersteunen Matter, maar niet rechtstreeks op de sensor zelf: de Aqara hub en
+            de Philips Hue Bridge vertalen Zigbee naar Matter. Je hebt dus nog steeds de hub of
+            bridge nodig, ook als je via Matter werkt.
           </p>
         </div>
       </div>
