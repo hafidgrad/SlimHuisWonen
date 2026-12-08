@@ -14,6 +14,7 @@ export const products = [
     ean: "8718696904503",
     brand: "Philips Hue",
     name: "Philips Hue White Ambiance Starterkit",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-starterspakket-white-ambiance-e27-2-hue-led-lampen-1-bridge/9300000039018213/",
     category: "slimme-verlichting",
     image: "/images/products/philips-hue-white-ambiance.png",
     featured: true,
@@ -40,6 +41,7 @@ export const products = [
     ean: "8719514288232",
     brand: "Philips Hue",
     name: "Philips Hue White E27 (losse lamp)",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-verlichting",
     image: "/images/products/philips-hue-white.png",
     description:
@@ -56,6 +58,7 @@ export const products = [
     ean: "8719514291171",
     brand: "Philips Hue",
     name: "Philips Hue Color Ambiance E27",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-verlichting",
     image: "/images/products/philips-hue-color-ambiance.png",
     description:
@@ -76,6 +79,7 @@ export const products = [
     ean: "8721103087812",
     brand: "Philips Hue",
     name: "Philips Hue Lightstrip Plus",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-flux-led-strip-3-m-chromasync-technologie-gekleurd-en-helder-natuurlijk-wit-licht-1200-lumen/9300000240079793/", // EAN geeft Hue Flux strip, niet Lightstrip Plus
     category: "slimme-verlichting",
     image: "/images/products/philips-lightstrip-plus.png",
     description:
@@ -92,6 +96,7 @@ export const products = [
     ean: "6974316999911",
     brand: "Govee",
     name: "Govee RGBIC Pro LED Strip (5 m)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/govee-strip-light-s-segmented-colour-control/9300000184467254/",
     category: "slimme-verlichting",
     image: "/images/products/govee-rgbic-ledstrip.png",
     description:
@@ -112,6 +117,7 @@ export const products = [
     ean: "6935364006167",
     brand: "TP-Link Tapo",
     name: "Tapo L530E Wi-Fi Kleurlamp",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-l530e-slimme-ledlamp-e27-grote-fitting-wit-kleur-2-pack/9300000024768991/",
     category: "slimme-verlichting",
     image: "/images/products/tp-link-tapo-l530e.png",
     description:
@@ -133,6 +139,7 @@ export const products = [
     ean: "8718781555108",
     brand: "Innr",
     name: "Innr Zigbee E27 LED (4-pack)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/innr-zigbee-e27-led-warm-tot-koel-wit-dimbaar-slimme-lamp-werkt-met-philips-hue-amazon-echo-en-smartthings-1190-lumen-ambiance-4-pack/9300000177186766/",
     category: "slimme-verlichting",
     image: "/images/products/innr-zigbee-e27.png",
     description:
@@ -153,6 +160,7 @@ export const products = [
     ean: "6935364030988",
     brand: "TP-Link Tapo",
     name: "Tapo L510E Slimme Wi-Fi Lamp",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-l530e-slimme-ledlamp-e27-wit-kleur-1-pack/9300000012375570/",
     category: "slimme-verlichting",
     image: "/images/products/tapo-l510e.png",
     description: "Dimbare slimme Wi-Fi lamp zonder hub.",
@@ -172,6 +180,7 @@ export const products = [
     ean: "6970504219649",
     brand: "Aqara",
     name: "Aqara Deur- & Raamsensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-door-and-window-sensor-p2-werkt-met-matter-via-thread-thread-border-router-vereist/9300000153831910/",
     category: "sensoren",
     image: "/images/products/aqara-deur-en-raamsensor-p2.png",
     description: "Zigbee contactsensor voor deuren en ramen.",
@@ -189,6 +198,7 @@ export const products = [
   {
   slug: "eve-motion-matter-bewegingssensor",
   name: "Eve Motion (Matter)",
+bolUrl: null, // bol.com verkoopt dit product niet
   brand: "Eve",
   category: "sensoren",
   image: "/images/products/eve-motion-matter-bewegingssensor.png",
@@ -210,6 +220,7 @@ export const products = [
   ean: "6970504219663",
     brand: "Aqara",
     name: "Aqara FP2 Aanwezigheidssensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-presence-sensor-fp2-aanwezigheidssensor-wifi-werkt-met-homekit-mmwave-radartechnologie/9300000148337246/",
     category: "sensoren",
     image: "/images/products/aqara-fp2.png",
     description:
@@ -230,6 +241,7 @@ export const products = [
     ean: "0192784001264",
     brand: "Aqara",
     name: "Aqara Temperatuur & RV Sensor T1",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-temperatuur-en-vochtigheid-sensor-t1-wit/9300000183757059/",
     category: "sensoren",
     image: "/images/products/aqara-temperatuur-rv-sensor.png",
     description:
@@ -246,6 +258,7 @@ export const products = [
     ean: "4897098682951",
     brand: "TP-Link Tapo",
     name: "Tapo T110 Contactsensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-t110-bewegingssensor-ramen-deurbeveiliging-directe-app-meldingen-slimme-actieondersteuning-grote-compatibiliteit/9300000136065379/",
     category: "sensoren",
     image: "/images/products/tapo-t100-contactsensor.png",
     description:
@@ -262,6 +275,7 @@ export const products = [
     ean: "6975833352142",
     brand: "Aqara",
     name: "Aqara Waterleksensor T1",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-watersensor-wl-s02d-wit-apple-homekit/9300000167427577/",
     category: "sensoren",
     image: "/images/products/aqara-waterleksensor.png",
     description: "Detecteert waterlekken en waarschuwt direct via app.",
@@ -277,6 +291,7 @@ export const products = [
     ean: "4897098682401",
     brand: "TP-Link Tapo",
     name: "Tapo T315 Temperatuur & Luchtvochtigheid",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-t315-slimme-temperatuur-vochtigheidsmonitor-real-time-en-nauwkeurig/9300000136657835/",
     category: "sensoren",
     image: "/images/products/tapo-t315-temperatuur-en-luchtvochtigheid.png",
     description:
@@ -293,6 +308,7 @@ export const products = [
     ean: "6975833357789",
     brand: "Aqara",
     name: "Aqara Vibratiesensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-presence-multi-sensor-fp300-slimme-aanwezigheidssensor-met-mmwave-radar-thread-zigbee/9300000245599730/", // EAN geeft FP300, check welk product dit is
     category: "sensoren",
     image: "/images/products/aqara-vibratie-sensor.png",
     description: "Detecteert trillingen, kantelen en schokken.",
@@ -312,6 +328,7 @@ export const products = [
     ean: "0840268997984",
     brand: "Ring",
     name: "Ring Video Deurbel (batterij)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/ring-battery-video-doorbell-zilver-met-chime-slimme-deurbel-batterij/9300000183916854/",
     category: "slimme-deurbellen",
     image: "/images/products/ring-videodeurbel-batterij.png",
     description: "Slimme videodeurbel met live beeld en meldingen.",
@@ -334,6 +351,7 @@ export const products = [
     slug: "google-nest-thermostaat",
     brand: "Google Nest",
     name: "Google Nest Thermostaat",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-thermostaten",
     image: "/images/products/google-thermostaat.png",
     description: "Slimme thermostaat die leert van je leefpatroon.",
@@ -353,6 +371,7 @@ export const products = [
     ean: "8721352852360",
     brand: "Universeel",
     name: "Slimme Thermostaat voor Combiketel",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/slimme-wifi-opbouw-thermostaat-met-tiptoetsen-3x-aaa-geschikt-voor-2-draads-aansluiting-c-v-installatie-boiler-zwart-3amp-slimme/9300000239963359/", // Onbekend no-name merk, check of dit klopt met het product op de site
     category: "slimme-thermostaten",
     image: "/images/products/slimme-thermostaat-combiketel.png",
     description: "Universele slimme thermostaat voor cv-ketels.",
@@ -368,6 +387,7 @@ export const products = [
     ean: "4897098688588",
     brand: "TP-Link",
     name: "TP-Link KE100 KIT Radiatorknop",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-ke100-kit-radiatorthermostaat-set-elektronisch/9300000139050692/",
     category: "slimme-thermostaten",
     image: "/images/products/tp-link-ke100-radiatorknop.png",
     description: "Slimme radiatorknoppen met hub voor energiebesparing.",
@@ -390,6 +410,7 @@ export const products = [
     ean: "4897098687406",
     brand: "TP-Link Tapo",
     name: "TP-Link Tapo P115 Slimme Stekker",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-p115-mini-slimme-stekker-energiebewaking-1-pack/9300000073872921/",
     category: "slimme-stekkers",
     image: "/images/products/tp-link-tapo-p115-stekker.png",
     description: "Compacte slimme stekker met energiemeting.",
@@ -410,6 +431,7 @@ export const products = [
     ean: "4897098682432",
     brand: "TP-Link Tapo",
     name: "TP-Link Tapo P110 Slimme Stekker",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-p110-slimme-stekker-smart-plug-wifi-stopcontact-energiebewaking/9300000050248500/",
     category: "slimme-stekkers",
     image: "/images/products/tapo-p110.png",
     description: "Populaire slimme stekker met realtime energiemeting.",
@@ -426,6 +448,7 @@ export const products = [
     ean: "4260195392328",
     brand: "Eve",
     name: "Eve Energy (Matter / Thread)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/eve-energy-europe-matter/9300000146701554/",
     category: "slimme-stekkers",
     image: "/images/products/eve-energy-matter-thread.png",
     description: "Premium slimme stekker met Matter en Thread.",
@@ -446,6 +469,7 @@ export const products = [
     ean: "8719514342309",
     brand: "Philips Hue",
     name: "Philips Hue Smart Plug",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-smart-plug-slimme-stekker-nederland/9200000117474487/",
     category: "slimme-stekkers",
     image: "/images/products/philips-hue-smartplug.png",
     description: "Slimme stekker binnen het Hue ecosysteem.",
@@ -461,6 +485,7 @@ export const products = [
     ean: "8719327502785",
     brand: "Philips Hue",
     name: "Philips Hue Smart Plug + Dimmer Switch",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-combipack-hue-smart-plug-nederland-en-dimmer-switch-slimme-stekker/9300000038047214/",
     category: "slimme-stekkers",
     image: "/images/products/philips-hue-smart-plug-combipack.png",
     description: "Combipack met slimme stekker en dimmer.",
@@ -476,6 +501,7 @@ export const products = [
     ean: "8718781556273",
     brand: "Innr",
     name: "Innr Zigbee Outdoor Smart Plug",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/innr-slimme-stekker-zigbee-werkt-met-philips-hue-en-alexa-buiten-stekker-outdoor-smart-plug-met-energiemeter-ip54-waterdicht-2-stuks/9300000237523079/",
     category: "slimme-stekkers",
     image: "/images/products/innr-zigbee-smart-plug.png",
     description: "Slimme stekker voor buitengebruik.",
@@ -494,6 +520,7 @@ export const products = [
     ean: "0810150540291",
     brand: "SwitchBot",
     name: "SwitchBot Matter Plug Mini",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-stekkers",
     image: "/images/products/switchbot-matter-plug-mini.png",
     description:
@@ -510,6 +537,7 @@ export const products = [
     ean: "6970504210646",
     brand: "Aqara",
     name: "Aqara Smart Plug",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-smart-plug-zigbee-3-0-slimme-stekker-2-300w-10a/9300000015137365/",
     category: "slimme-stekkers",
     image: "/images/products/aqara-smart-plug.png",
     description:
@@ -628,6 +656,7 @@ export const products = [
   slug: "eufy-indoor-cam",
   ean: "0194644176136",
   name: "Eufy Indoor Cam",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/eufy-security-indoor-cam-c220-2k-resolution-security-camera-with-360-ptz/9300000173865422/",
   brand: "Eufy",
   category: "slimme-cameras",
   image: "/images/products/eufy-indoor-cam.png",
@@ -647,6 +676,7 @@ export const products = [
 {
   slug: "tapo-c225",
   name: "TP-Link Tapo C225",
+bolUrl: null, // bol.com verkoopt dit product niet
   brand: "TP-Link Tapo",
   category: "slimme-cameras",
   image: "/images/products/tapo-c225-beveiligingscamera.png",
@@ -706,6 +736,7 @@ export const products = [
   slug: "tapo-c200",
   ean: "6935364088095",
   name: "TP-Link Tapo C200",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tapo-c200-binnen-bolvormig-plafond-1280-x-720-pixels/9200000121272802/",
   brand: "TP-Link",
   category: "slimme-cameras",
   image: "/images/products/tapo-c200.png",
@@ -750,6 +781,7 @@ export const products = [
   slug: "aqara-motion-sensor",
   ean: "6970504219656",
   name: "Aqara Bewegingssensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-motion-and-ligth-sensor-p2/9300000178908693/",
   brand: "Aqara",
   category: "sensoren",
   image: "/images/products/aqara-motion-sensor.png",
@@ -768,6 +800,7 @@ export const products = [
 {
   slug: "eve-weather",
   name: "Eve Weather",
+bolUrl: null, // bol.com verkoopt dit product niet
   brand: "Eve",
   category: "sensoren",
   image: "/images/products/eve-weather.png",
@@ -786,6 +819,7 @@ export const products = [
 {
   slug: "tapo-t100",
   name: "Tapo T100 Smart Motion Sensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-t100-slimme-bewegingssensor-tapo-device-compatible-notifications-in-app-energy-saving/9300000136065380/",
   brand: "TP-Link",
   category: "sensoren",
   image: "/images/products/tapo-sensor.png",
@@ -801,6 +835,7 @@ export const products = [
 {
   slug: "eve-door-window",
   name: "Eve Door & Window",
+bolUrl: null, // bol.com verkoopt dit product niet
   brand: "Eve",
   category: "sensoren",
   image: "/images/products/eve-door-window.png",
@@ -824,6 +859,7 @@ export const products = [
   slug: "samsung-smartthings-hub",
   brand: "Aeotec",
   name: "Aeotec Smart Home Hub (SmartThings)",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "smart-home-hubs",
   image: "/images/products/samsung-smartthings-hub.png",
   description:
@@ -843,6 +879,7 @@ export const products = [
   ean: "8719327218198",
   brand: "Homey",
   name: "Homey Pro (Early 2023)",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "smart-home-hubs",
   image: "/images/products/homey-pro-early-2023.png",
   description:
@@ -863,6 +900,7 @@ export const products = [
   slug: "homey-pro-2026",
   brand: "Athom",
   name: "Homey Pro (2026)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/homey-pro-smart-home-hub-compatibel-met-meer-dan-1000-merken-werkt-met-siri-alexa-en-google-home/9300000252292778/",
   category: "smart-home-hubs",
   image: "/images/products/homey-pro-2026.png",
   description: "Nieuwste versie van de populaire smart home hub. 4GB RAM (dubbel t.o.v. 2023), zelfde prijs van €399. Ondersteunt Matter, Thread, Zigbee, Z-Wave, Bluetooth, 433MHz, IR en wifi in één apparaat.",
@@ -879,6 +917,7 @@ export const products = [
   ean: "8717953223487",
   brand: "Homey",
   name: "Homey Bridge",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/homey-bridge/9300000080113558/",
   category: "smart-home-hubs",
   image: "/images/products/homey-smart-bridge.png",
   description: "Verbindt slimme apparaten met Homey Cloud.",
@@ -897,6 +936,7 @@ export const products = [
   ean: "8720169155114",
   brand: "Philips Hue",
   name: "Philips Hue Bridge",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/hue-bridge-pro/9300000237951007/", // EAN geeft Hue Bridge Pro i.p.v. gewone Hue Bridge
   category: "smart-home-hubs",
   image: "/images/products/philips-bridge.png",
   description: "Centrale hub voor Philips Hue verlichting.",
@@ -915,6 +955,7 @@ export const products = [
   slug: "home-assistant-green",
   brand: "Home Assistant",
   name: "Home Assistant Green",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "smart-home-hubs",
   image: "/images/products/home-assistant-green.png",
   description:
@@ -939,6 +980,7 @@ export const products = [
   ean: "4260328611968",
   brand: "Tado",
   name: "Tado Slimme Thermostaat V3+",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-thermostaten",
   image: "/images/products/tado-smart-thermostat-v3.png",
   description:
@@ -962,6 +1004,7 @@ export const products = [
   ean: "3700730503853",
   brand: "Netatmo",
   name: "Netatmo Slimme Thermostaat",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-thermostaten",
   image: "/images/products/netatmo-slimme-thermostaat.png",
   description:
@@ -988,6 +1031,7 @@ export const products = [
   ean: "0840030707148",
   brand: "TP-Link",
   name: "TP-Link Deco XE75 (WiFi 6E Mesh, 3-pack)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-deco-xe75-tri-band-wi-fi-6e-wit-3-intern/9300000082454022/",
   category: "mesh-wifi",
   image: "https://media.s-bol.com/7MMZlGznVBjG/EByApm/550x488.jpg",
   description:
@@ -1011,6 +1055,7 @@ export const products = [
   slug: "eero-pro-6e",
   brand: "Amazon",
   name: "Amazon Eero Pro 6E",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "mesh-wifi",
   image: "https://m.media-amazon.com/images/I/61lMn9s2JoL._AC_SX679_.jpg",
   description:
@@ -1034,6 +1079,7 @@ export const products = [
   ean: "0193575004563",
   brand: "Google",
   name: "Google Nest Wifi Pro",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/google-nest-wifi-router-en-wifi-punt-mesh-wifi-wit/9200000130126937/",
   category: "mesh-wifi",
   image: "https://media.s-bol.com/xyO7BqOxqjB3/l9l7j1/550x253.jpg",
   description:
@@ -1061,6 +1107,7 @@ export const products = [
   ean: "6154545266286",
   brand: "Nuki",
   name: "Nuki Smart Lock 4 Pro",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-sloten",
   image: "/images/products/nuki-smart-lock-4-pro.png",
   description:
@@ -1085,6 +1132,7 @@ export const products = [
   ean: "5052847179307",
   brand: "Yale",
   name: "Yale Linus Smart Lock",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/yale-linus-l2-lite-smart-lock-complete-set-zilver/9300000264509452/", // EAN geeft Linus L2 Lite
   category: "slimme-sloten",
   image: "/images/products/yale-linus-smart-lock.png",
   description:
@@ -1107,6 +1155,7 @@ export const products = [
   slug: "danalock-v3",
   brand: "Danalock",
   name: "Danalock V3",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-sloten",
   image: "/images/products/danalock-v3.png",
   description:
@@ -1133,6 +1182,7 @@ export const products = [
   slug: "frient-elektriciteitsmeter-interface-2-p1",
   brand: "frient",
   name: "frient Elektriciteitsmeter Interface 2, P1",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "energie-monitors",
   image: "/images/products/homewizard-energy-p1-meter.png",
   description:
@@ -1156,6 +1206,7 @@ export const products = [
   ean: "3800235268193",
   brand: "Shelly",
   name: "Shelly Pro 3EM",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/shelly-pro-3em-3ct63/9300000191960737/",
   category: "energie-monitors",
   image: "/images/products/shelly-pro-3em.png",
   description:
@@ -1179,6 +1230,7 @@ export const products = [
   slug: "brostrend-mini-ax900-wifi-6",
   brand: "BrosTrend",
   name: "BrosTrend Mini AX900 WiFi 6",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "energie-monitors",
   image: "/images/products/homewizard-wifi-p1-dongle.png",
   description:
@@ -1206,6 +1258,7 @@ export const products = [
   ean: "8719514340145",
   brand: "Philips Hue",
   name: "Philips Hue GU10 White Ambiance (2-pack)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-spot-warmwit-licht-1-pack-gu10/9200000117194532/", // EAN geeft GU10 warmwit, niet White Ambiance
   category: "slimme-verlichting",
   image: "/images/products/philips-hue-gu10-white-ambiance.png",
   description:
@@ -1226,6 +1279,7 @@ export const products = [
   ean: "8719514274617",
   brand: "Philips Hue",
   name: "Philips Hue Dimmer Switch V2",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-dimmer-switch-draadloze-schakelaar-slimme-verlichting-accessoire-wit-incl-batterij/9300000020528391/",
   category: "slimme-verlichting",
   image: "/images/products/philips-hue-dimmer-switch-v2.png",
   description:
@@ -1246,6 +1300,7 @@ export const products = [
   ean: "8719514342125",
   brand: "Philips Hue",
   name: "Philips Hue Motion Sensor (binnen)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-bewegingssensor/9200000065624055/",
   category: "sensoren",
   image: "/images/products/philips-hue-motion-sensor.png",
   description:
@@ -1266,6 +1321,7 @@ export const products = [
   ean: "4897098682609",
   brand: "TP-Link Tapo",
   name: "Tapo L920-5 RGBIC LED Strip (5m)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-l920-5-smart-led-strip-5m-wi-fi-light-strip-multicolor/9300000062498116/",
   category: "slimme-verlichting",
   image: "/images/products/tapo-l920-5-ledstrip.png",
   description:
@@ -1286,6 +1342,7 @@ export const products = [
   ean: "6974316999430",
   brand: "Govee",
   name: "Govee Outdoor LED Strip (10m)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/govee-outdoor-strip-light-pro/9300000184213428/",
   category: "slimme-verlichting",
   image: "/images/products/govee-outdoor-ledstrip.png",
   description:
@@ -1310,6 +1367,7 @@ export const products = [
   ean: "4897098689547",
   brand: "TP-Link Tapo",
   name: "Tapo H200 Smart Hub",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "smart-home-hubs",
   image: "/images/products/tapo-h200-smart-hub.png",
   description:
@@ -1330,6 +1388,7 @@ export const products = [
   ean: "6975833351336",
   brand: "Aqara",
   name: "Aqara Hub M3",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-hub-m3/9300000179261038/",
   category: "smart-home-hubs",
   image: "/images/products/aqara-hub-m3.png",
   description:
@@ -1354,6 +1413,7 @@ export const products = [
   ean: "4260328611968",
   brand: "tado°",
   name: "tado° Slimme Thermostaat V3+ (Bedraad)",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-thermostaten",
   image: "/images/products/tado-smart-thermostat-v3-bedraad.png",
   description:
@@ -1374,6 +1434,7 @@ export const products = [
   ean: "4260328612040",
   brand: "tado°",
   name: "tado° Slimme Radiatorkraan V3+",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tado-slimme-radiatorknop-x-1-stuk-uitbreiding-zwart-wit/9300000179714564/", // EAN geeft Tado X, niet V3+ (check of site-product V3+ of X is)
   category: "slimme-thermostaten",
   image: "/images/products/tado-radiatorkraan-v3-plus.png",
   description:
@@ -1398,6 +1459,7 @@ export const products = [
   ean: "9120072083969",
   brand: "Nuki",
   name: "Nuki Smart Lock 3.0 Pro",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-sloten",
   image: "/images/products/nuki-smart-lock-3-pro.png",
   description:
@@ -1417,6 +1479,7 @@ export const products = [
   ean: "6970504219922",
   brand: "Aqara",
   name: "Aqara Smart Lock U200 Lite",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-smart-lock-u200-kit/9300000182496901/", // EAN geeft U200 kit, niet Lite
   category: "slimme-sloten",
   image: "/images/products/aqara-smart-lock-u200-lite.png",
   description:
@@ -1441,6 +1504,7 @@ export const products = [
   ean: "4897098684986",
   brand: "TP-Link",
   name: "TP-Link Deco XE75 (2-pack)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-deco-xe75-pro-mesh-wifi-tri-band-wifi-6e-5400mbps-2-pack-2022/9300000126222482/",
   category: "mesh-wifi",
   image: "https://media.s-bol.com/Y91V7DQXXgJ2/mZM1mpp/550x602.jpg",
   description:
@@ -1465,6 +1529,7 @@ export const products = [
   ean: "6976552197113",
   brand: "Zendure",
   name: "Zendure Slimme Meter P1",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "energie-monitors",
   image: "/images/products/zendure-slimme-meter-p1.png",
   description:
@@ -1484,6 +1549,7 @@ export const products = [
   ean: "3800235268100",
   brand: "Shelly",
   name: "Shelly EM Energiemeter",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/shelly-pro-3em-elektriciteitsmeter-wifi-bluetooth/9300000139913926/", // EAN geeft Shelly Pro 3EM, check of dit bij shelly-em hoort
   category: "energie-monitors",
   image: "/images/products/shelly-em.png",
   description:
@@ -1507,6 +1573,7 @@ export const products = [
   slug: "aqara-rookmelder",
   brand: "Aqara",
   name: "Aqara Rookmelder (Zigbee)",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-smoke-detector/9300000196868644/",
   category: "sensoren",
   image: "/images/products/aqara-rookmelder.png",
   description:
@@ -1527,6 +1594,7 @@ export const products = [
   ean: "6975833352166",
   brand: "Aqara",
   name: "Aqara Mini Switch T1",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-draadloze-mini-switch-t1/9300000161980270/",
   category: "sensoren",
   image: "/images/products/aqara-mini-switch-t1.png",
   description:
@@ -1547,6 +1615,7 @@ export const products = [
   ean: "4897098682364",
   brand: "TP-Link Tapo",
   name: "Tapo T300 Waterlekkagesensor",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tapo-t300-smart-waterlekkagesensor-alarm-tot-90-db-hub-vereist/9300000151649060/",
   category: "sensoren",
   image: "/images/products/tapo-t300-waterlekkagesensor.png",
   description:
@@ -1571,6 +1640,7 @@ export const products = [
   ean: "8718781550578",
   brand: "Innr",
   name: "Innr Smart GU10 Zigbee LED (4-pack)",
+bolUrl: null, // bol.com verkoopt dit product niet
   category: "slimme-verlichting",
   image: "/images/products/innr-smart-gu10-led-lamp-geschikt-voor-philips-hue.jpg",
   description:
@@ -1614,6 +1684,7 @@ export const products = [
     
     brand: "Philips Hue",
     name: "Philips Hue Go tafellamp - White and Color - zwart",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-go-tafellamp-v2-wit-en-gekleurd-licht-wit-43w/9200000117474511/",
     category: "slimme-verlichting",
     image: "/images/products/philips-hue-go-tafellamp-white-and-color-zwart.png",
     description: "Met de slimme Philips Hue Go draagbare tafellamp op batterij breng je slimme verlichting naar iedere hoek van je huis. Deze kleine staande lamp verplaats je namelijk gemakkelijk dankzij het siliconen handvat. Deze lamp verplaats je gemakkelijk naar waar je het meeste licht nodig hebt, omdat de batterij 48 uur meegaat. Eet je eens buiten maar is het wat donker? De Philips Hue Go is ook geschikt voor buitenshuis gebruik. Deze lamp geeft 16 miljoen verschillende kleuren licht. Je verbindt de lamp via bluetooth of aan het internet met een bridge. Met een bridge bedien je de lampen ook buitenshuis en stel je vaste routines in.",
@@ -1633,6 +1704,7 @@ export const products = [
     
     brand: "Philips Hue",
     name: "Philips Hue Lily Starter Pack White and Color prikspot 3-Pack",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-lily-tuinspot-starterspakket-met-hue-bridge-prikspot-white-and-color-ambiance-prikspots-voor-buiten-tuinverlichting-3-spots-zwart/9300000038340114/",
     category: "slimme-verlichting",
     image: "/images/products/philips-hue-lily-starter-pack-white-and-color-prik.png",
     description: "Met dit Philips Hue Lily Starter Pack heb jij Philips Hue in de tuin of op je terras. Deze basisset bestaat uit 3 armaturen voor buiten en alle onderdelen die je nodig hebt voor het aansluiten. Steek de stekker in het stopcontact en kies uit 1 van de 16 miljoen kleuren of alle tinten wit. De armaturen zijn van aluminium en zijn waterdicht. Je koppelt de slimme buitenlamp aan de Hue bridge (niet meegeleverd). Met de app op je smartphone zet je de lamp op afstand aan en uit, bepaal je de lichtkleur of laat je de lamp automatisch reageren op de zonsondergang. Dankzij geofencing kan de lamp automatisch in- of uitschakelen wanneer je thuiskomt of je woning verlaat. Bovendien is de buitenlamp compatibel met Amazon Alexa, Apple HomeKit of Google Assistant. Let op! Deze Philips Hue buitenverlichting werkt alleen in combinatie met een bridge.",
@@ -1652,6 +1724,7 @@ export const products = [
     
     brand: "Philips Hue",
     name: "Philips Hue Play HDMI Sync Box 8K",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/philips-hue-play-hdmi-sync-box-8k-zwart/9300000184507095/",
     category: "slimme-verlichting",
     image: "/images/products/philips-hue-play-hdmi-sync-box-8k.png",
     description: "Met de Philips Hue Play HDMI Sync Box 8K laat je jouw Philips Hue smart lampen meekleuren met je televisie. De Sync Box verwerkt 4K beelden op 120Hz en 8K beelden op 60Hz. Je maakt dus de afweging tussen een hogere 8K beeldkwaliteit of extra vloeiend beeld met 120Hz. Als je tv maximaal 4K beeld ondersteunt, kies je altijd voor 4K beeldkwaliteit met 120Hz. De Sync Box heeft 5 HDMI poorten. Eén daarvan is de uitgang naar je tv. De andere 4 gebruik je als ingangen. Zo sluit je bijvoorbeeld een Playstation, laptop en Google Chromecast tegelijk aan. De Sync Box verwerkt het beeld van deze apparaten. In de Philips Hue app stel je in welke lampen meekleuren met je beeldscherm.",
@@ -1671,6 +1744,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo L630 - Wit en Gekleurd Licht - GU10 - 4-pack",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-verlichting",
     image: "/images/products/tp-link-tapo-l630-wit-en-gekleurd-licht-gu10-4-pac.png",
     description: "Met het TP-Link Tapo L630 - Wit en Gekleurd Licht - GU10 - 4-pack voorzie je direct een hele kamer van smart spotjes met GU10 fitting. Deze lampen geven gekleurd en alle tinten wit licht. Zo kies je voor ieder moment van de dag het juiste licht. Met de juiste lichtkleur op het juiste moment voel je je vaak beter. Je bedient de lampen ook buitenshuis omdat de lampen via wifi aan je smartphone verbonden zijn. In de Tapo app stel je de lichtkleur en vaste routines in. Wil je de lamp ook met je stem bedienen? Dan koppel je hem aan je slimme assistent. Je verbindt de lamp ook met andere Tapo smart home apparaten zoals schakelaars en stekkers.",
@@ -1690,6 +1764,7 @@ export const products = [
 
     brand: "Nanoleaf",
     name: "Nanoleaf Lines 60 Degrees Starterkit - 9 LED/RGB Lichtbalken",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/nanoleaf-lines-starter-kit-modulaire-backlit-smart-verlichting-9pk-wit/9300000059060992/",
     category: "slimme-verlichting",
     image: "/images/products/nanoleaf-lines-60-degrees-starterkit-slimme-verlic.jpg",
     description: "Modulaire LED-lichtbalken die je onder 60° aan elkaar koppelt en op de muur monteert. Maak je eigen uniek patroon. Inclusief ritme-modus die meegaat met muziek.",
@@ -1716,6 +1791,7 @@ export const products = [
 
     brand: "Nanoleaf",
     name: "Nanoleaf Shapes Mini Triangles Uitbreidingspakket - 10 Panelen",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/nanoleaf-shapes-mini-triangles-uitbreidingspakket-10-panelen-zwart/9300000175763654/",
     category: "slimme-verlichting",
     image: "/images/products/nanoleaf-shapes-mini-triangles-uitbreidingspakket-.jpg",
     description: "Uitbreidingspakket met 10 mini driehoekige lichtpanelen voor je bestaande Nanoleaf Shapes setup. Voeg extra panelen toe en vergroot je wandinstallatie.",
@@ -1742,6 +1818,7 @@ export const products = [
 
     brand: "Govee",
     name: "Govee Neon Rope Light 2 White (5m)",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-verlichting",
     image: "/images/products/govee-neon-rope-light-2-white-5m.jpg",
     description: "Flexibele neon-look ledstrip van 5 meter die je in elke gewenste vorm buigt. Ideaal als opvallend accentlicht of wanddecoratie. Bediening via de Govee-app met muzieksynchro en effecten.",
@@ -1779,7 +1856,7 @@ export const products = [
       "Werkt met HomeKit, Home Assistant, Homey",
       "Vereist Aqara hub",
     ],
-    bolUrl: "https://www.awin1.com/cread.php?awinaffid=2855887&awinmid=13926&p=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Faqara-presence-sensor-fp1e%2F9300000184492428%2F",
+    bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-presence-sensor-fp1e/9300000184492428/",
     
     youtubeId: "M9FEJ5c2j8c",
     priceHint: "€49,99",
@@ -1805,7 +1882,7 @@ export const products = [
       "Werkt met Homey, Home Assistant, ZHA",
       "Compact formaat",
     ],
-    bolUrl: "https://www.awin1.com/cread.php?awinaffid=2855887&awinmid=13926&p=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsonoff-zigbee-bewegingssensor-snzb-03p-voor-huisbeveiliging-%2F9300000189727787%2F",
+    bolDirectUrl: "https://www.bol.com/nl/nl/p/sonoff-zigbee-bewegingssensor-snzb-03p-voor-huisbeveiliging-/9300000189727787/",
     
     youtubeId: "XX2byg88Sp0",
     priceHint: "€44,99",
@@ -1831,7 +1908,7 @@ export const products = [
       "Werkt met Homey, Home Assistant, ZHA",
       "Magnetische montage",
     ],
-    bolUrl: "https://www.awin1.com/cread.php?awinaffid=2855887&awinmid=13926&p=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsonoff-zigbee-openingssensor-voor-smart-home-systeem-met-bat%2F9300000192511370%2F",
+    bolDirectUrl: "https://www.bol.com/nl/nl/p/sonoff-zigbee-openingssensor-voor-smart-home-systeem-met-bat/9300000192511370/",
     
     youtubeId: "3gYyQRAUz8o",
     priceHint: "€9,99",
@@ -1857,7 +1934,7 @@ export const products = [
       "Vereist Aqara hub",
       "Batterij CR2450",
     ],
-    bolUrl: "https://www.awin1.com/cread.php?awinaffid=2855887&awinmid=13926&p=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Faqara-cube-t1-pro%2F9300000135991859%2F",
+    bolDirectUrl: "https://www.bol.com/nl/nl/p/aqara-cube-t1-pro/9300000135991859/",
     
     youtubeId: "RaE9ylNAI-4",
     priceHint: "€22,99",
@@ -1877,7 +1954,7 @@ export const products = [
     image: "/images/products/tapo-c220-beveiligingscamera-binnen-2k-4mp-qhd-pan.jpg",
     description: "Tapo C220 Beveiligingscamera binnen - 2K 4MP QHD - Pan Tilt",
     features: [],
-    bolUrl: "https://www.awin1.com/cread.php?awinaffid=2855887&awinmid=13926&p=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Ftapo-c220-beveiligingscamera-binnen-2k-4mp-qhd-pan-tilt%2F9300000162714113%2F",
+    bolDirectUrl: "https://www.bol.com/nl/nl/p/tapo-c220-beveiligingscamera-binnen-2k-4mp-qhd-pan-tilt/9300000162714113/",
     
     youtubeId: "rpqeOAkQLdA",
     priceHint: "€43,99",
@@ -1953,6 +2030,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo D210 Slimme Video Deurbel",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-deurbellen",
     image: "/images/products/tp-link-tapo-d210-slimme-video-deurbel.png",
     description: "De TP-Link Tapo D210 is een slimme deurbel die je makkelijk overal plaatst, omdat hij op een batterij werkt. Zo hoef je geen kabels te trekken en kies je zelf de plek bij jouw voordeur. Je bewaart de beelden op een SD kaart, zodat je geen abonnement nodig hebt om beelden terug te kijken. Dankzij de grote kijkhoek zie je bezoekers van top tot teen en houd je goed zicht op jouw stoep of tuin. Met de meegeleverde chime hoor je in huis altijd een geluid als iemand aanbelt. Zo mis je nooit een bezoeker, ook als je telefoon niet bij de hand is.",
@@ -2033,6 +2111,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo L535E - Wit en Gekleurd Licht - E27",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-verlichting",
     image: "/images/products/tp-link-tapo-l535e-wit-en-gekleurd-licht-e27.png",
     description: "Met de TP-Link Tapo L535E - Wit en Gekleurd Licht - E27 voorzie je een lamp met E27 fitting van smart verlichting. Deze lamp geeft gekleurd en alle tinten wit licht. Zo kies je voor ieder moment van de dag het juiste licht. Met de juiste lichtkleur op het juiste moment voel je je vaak beter. Je bedient de lampen ook buitenshuis omdat de lampen via wifi aan je smartphone verbonden zijn.In de Tapo app stel je de lichtkleur en vaste routines in. Wil je de lamp ook met je stem bedienen? Dan koppel je hem aan je slimme assistent. Je verbindt de lamp ook met andere Tapo smart home apparaten zoals schakelaars en stekkers.",
@@ -2053,6 +2132,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo L535E - Wit en Gekleurd Licht - E27 - 4-pack",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-verlichting",
     image: "/images/products/tp-link-tapo-l535e-wit-en-gekleurd-licht-e27-4-pac.png",
     description: "Met de TP-Link Tapo L535E - Wit en Gekleurd Licht - E27 - 4-pack voorzie je 4 lampen met E27 fitting van smart verlichting. Deze lampen geven gekleurd en alle tinten wit licht. Zo kies je voor ieder moment van de dag het juiste licht. Met de juiste lichtkleur op het juiste moment voel je je vaak beter. Je bedient de lampen ook buitenshuis omdat de lampen via wifi aan je smartphone verbonden zijn.In de Tapo app stel je de lichtkleur en vaste routines in. Wil je de lampen ook met je stem bedienen? Dan koppel je ze aan je slimme assistent. Je verbindt de lamp ook met andere Tapo smart home apparaten zoals schakelaars en stekkers.",
@@ -2074,6 +2154,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo L930-5 Lichtstrip 5m",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-l930-5-slimme-strookverlichting-wit-wi-fi-led-multi-802-11b-802-11g-wi-fi-4/9300000121407491/",
     category: "slimme-verlichting",
     image: "/images/products/tp-link-tapo-l930-5-lichtstrip-5m.png",
     description: "De TP-Link Tapo L930-5 Lichtstrip 5m is een lichtsnoer met verschillende kleurzones. Zo stel je tot 50 verschillende kleuren tegelijk in. Je gebruikt de lightstrip als subtiele sfeerverlichting, of je laat hem juist uitbundig meebewegen met je muziek. De lightstrip reageert op het geluid van je speakers. Met de kleefstrip plak je de lightstrip op de juiste plaats. Je verbindt de lichtstrip via wifi aan je smartphone, waarna je hem in de app bedient. Is de lichtstrip te lang? Dan knip je hem gemakkelijk op maat. Om de lamp met je stem te bedienen, koppel je hem aan je slimme assistent zoals Siri of Google Assistant.",
@@ -2094,6 +2175,7 @@ export const products = [
     
     brand: "Bosch",
     name: "Bosch Slimme Kamerthermostaat 2",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-thermostaten",
     image: "/images/products/bosch-slimme-kamerthermostaat-2.png",
     description: "Met de Bosch Slimme Kamerthermostaat 2 is het thuis altijd de juiste temperatuur. De thermostaat werkt samen met je Bosch radiatorknoppen. Je koppelt ze aan elkaar via een Bosch Smart Home Controller. Let op: deze krijg je niet meegeleverd. Omdat de thermostaat op batterijen werkt, plaats je hem makkelijk overal. Hij meet de temperatuur op de plek waar je hem neerzet. Via de app stel je jouw gewenste temperatuur in. De thermostaat stuurt de radiatorknoppen dan automatisch aan en zet de verwarming hoger of lager. Naast de temperatuur meet de thermostaat de luchtvochtigheid in huis en geeft een melding als deze te hoog of te laag is. Via de Smart Home Controller koppel je ook andere Bosch apparaten aan de thermostaat. Stel bijvoorbeeld in dat als de luchtvochtigheid te laag is, de thermostaat je luchtbevochtiger aanzet via een Bosch slimme stekker.",
@@ -2114,6 +2196,7 @@ export const products = [
     
     brand: "Bosch",
     name: "Bosch Slimme Radiatorknop 2 Matter",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-thermostaten",
     image: "/images/products/bosch-slimme-radiatorknop-2-matter.png",
     description: "Regel de verwarming in huis met de Bosch Slimme Radiatorknop 2 Matter. Met deze slimme radiatorknop regel je de temperatuur in één ruimte. Via de Bosch Smart Home app op je smartphone stel je de temperatuur in of kies je een verwarmingsschema. Zo is het in die ruimte altijd de juiste temperatuur. Zo bespaar je energie, want de verwarming staat nooit onnodig aan. Kies bijvoorbeeld dat de verwarming een uur voordat je uit je werk komt aangaat, zodat je altijd thuiskomt in een warm huis. De knop werkt met Matter, waardoor je hem koppelt aan je andere slimme apparaten. Bijvoorbeeld je smart verlichting. Let op: voor sommige functies, bijvoorbeeld het inzien van verbruik en het instellen van verschillende scenario's, heb je een Bosch Smart Home Controller nodig.",
@@ -2134,6 +2217,7 @@ export const products = [
     
     brand: "Bosch",
     name: "Bosch Smart Home Controller 2",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-thermostaten",
     image: "/images/products/bosch-smart-home-controller-2.png",
     description: "Je bedient al je Bosch smart home apparaten met de Bosch Smart Home Controller 2. Verbind de controller bijvoorbeeld slimme thermostaten, lampen, deursensoren, rookmelders en beveiligingscamera's van Bosch. Dankzij Zigbee en Matter verbind je ook sommige apparaten van andere merken. Je verbindt de controller aan je router en installeert hem via de Bosch app. Daarna vind je hier alle ondersteunde apparaten. Je slaat je gegevens lokaal op, zodat je systeem ook zonder internet werkt. Wil je apparaten met je stem bedienen? Dan koppel je de controller aan Siri, Alexa en Google Assistant.",
@@ -2154,6 +2238,7 @@ export const products = [
     
     brand: "Bosch",
     name: "Bosch Deur- en Raamcontact 2 Matter",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "sensoren",
     image: "/images/products/bosch-deur-en-raamcontact-2-matter.png",
     description: "Met de Bosch Deur- en Raamcontact 2 Matter trek je met een veilig gevoel de deur achter je dicht. Je plakt deze sensor op een deur of raam. Als iemand de deur of het raam opent, krijg je een melding via de app. Hier controleer je ook altijd en overal of de deur of het raam dicht is. De sensor werkt met Matter, waardoor je hem koppelt aan je andere slimme apparaten. Zo stel je bijvoorbeeld in dat je beveiligingscamera automatisch begint met filmen zodra iemand een deur of raam opent. Omdat de sensor draadloos is, plaats je hem gemakkelijk op alle soorten deuren of ramen. Bijvoorbeeld de achterdeur of het keukenraam, maar ook een medicijnkastje of tuinpoort.",
@@ -2174,6 +2259,7 @@ export const products = [
     
     brand: "Bosch",
     name: "Bosch Draadloze Rookmelder 2",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "sensoren",
     image: "/images/products/bosch-draadloze-rookmelder-2.png",
     description: "Met de Bosch Draadloze Rookmelder 2 ga je zorgeloos de deur uit. Je koppelt deze slimme rookmelder aan je smartphone via de Bosch Smart Home app. Wanneer de melder rook herkent, gaat de sirene af en stuurt hij je een melding. Ook waarschuw je de brandweer via de app. De rookmelder werkt op een batterij, waardoor je hem gemakkelijk op elke plek ophangt. Je plaatst een rookmelder het liefst zo hoog mogelijk tegen het plafond. Verbind de melder met je andere Bosch smart home apparaten, bijvoorbeeld een IP camera. Wanneer de rookmelder afgaat, kijk je via de app live mee met de camerabeelden. De Bosch rookmelder werkt ook met Philips Hue smart lampen. Bij rookontwikkeling gaan de lampen automatisch aan, zodat je de route naar buiten beter ziet.",
@@ -2194,6 +2280,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo T30 Smart Sensor Kit",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-tapo-t30-kit-smart-sensor-starterset/9300000194353245/",
     category: "sensoren",
     image: "/images/products/tp-link-tapo-t30-smart-sensor-kit.png",
     description: "Ga zorgeloos de deur uit met de TP-Link Tapo T30 Smart Sensor Kit. Je koppelt deze slimme sensoren aan je smartphone via de Tapo app. Zo krijg je altijd en overal een melding wanneer iemand langs een bewegingssensor loopt of een deur of raam opent. Ook gaat er op de hub een alarm af. Je verbindt de sensoren aan je andere Tapo apparaten. Op die manier stel je bijvoorbeeld in dat je Tapo beveiligingscamera automatisch begint met filmen als de sensor beweging opmerkt. De sensoren hebben ingebouwde magneten en plakstrips, waardoor je ze makkelijk overal aan vastmaakt. Bijvoorbeeld de deurpost of de muur van de babykamer. De hub sluit je op een centrale plek in huis aan op een stopcontact.",
@@ -2214,6 +2301,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Tapo P410M",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-stekkers",
     image: "/images/products/tp-link-tapo-p410m.png",
     description: "Met de TP-Link Tapo P410M slimme stekker bedien je elektrische apparaten buiten veilig en slim. Omdat deze stekker waterdicht is, gebruik je hem ook voor buitenverlichting of een heater in de tuin. De stekker werkt via wifi en verbindt meteen met de Tapo app. In de app zie je hoeveel stroom je apparaten gebruiken en zet je ze aan of uit, ook als je niet thuis bent. Je stelt vaste schema¿s in, zodat apparaten automatisch werken op de momenten die jij kiest. Deze stekker herkent of je stroom verbruikt of teruglevert. Je krijgt hierbij inzicht in wat je zonnepanelen doen. Met Amazon Alexa of Google Assistant bedien je apparaten ook met je stem.",
@@ -2234,6 +2322,7 @@ export const products = [
     
     brand: "Bosch",
     name: "Bosch Smart Plug Compact",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "slimme-stekkers",
     image: "/images/products/bosch-smart-plug-compact.png",
     description: "Met de Bosch Smart Plug Compact schakel je apparaten op afstand in of uit via je smartphone of slimme assistent. Zo zet je bijvoorbeeld de lamp in je woonkamer aan zonder op te staan. Je meet met deze slimme stekker hoeveel stroom een apparaat verbruikt. Hierdoor weet je precies waar je op bespaart. Heb je een plug & play zonnepaneel of mini PV systeem? Dan meet de stekker ook hoeveel energie je bespaart. Dankzij het kleine formaat blijft er ruimte over voor andere stekkers in het stopcontact. Je bedient deze slimme stekker via de Bosch Smart Home app of met je stem via Amazon Alexa of Google Assistant. Of koppel de stekker aan je smart home systeem met Matter. Hij is geschikt voor apparaten tot 3.680 watt.",
@@ -2254,6 +2343,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Deco BE25",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-deco-be25-mesh-wifi-wifi-7-3600-mbps-3-pack/9300000188212717/",
     category: "mesh-wifi",
     image: "/images/products/tp-link-deco-be25.png",
     description: "Breid je Deco netwerk uit, of begin met je mesh systeem met de TP-Link Deco BE25. In dit pakket zit één station, waarmee je in een klein appartement overal wifi hebt. Je breidt dit pakket makkelijk uit met extra Deco stations. Dankzij wifi 7 haal je hogere snelheden en heb je minder last van storingen. Als een deel van de verbinding wordt verstoord, blijven de andere banden namelijk gewoon werken. De BE25 router werkt samen via Multi-Link Operation. Zo gebruiken ze meerdere frequenties tegelijk, waarmee je de hoogste snelheden haalt. Deze dual band router gebruikt 2 frequenties: De 5 GHz en de 2.4 GHz frequentie. Op de 5 GHz band haal je snelheden tot 2.882 Mbps. Je verbindt ook andere apparaten bedraad aan het station. Verbind bijvoorbeeld je tv bedraad aan een station, zodat je nooit last hebt van haperingen.",
@@ -2274,6 +2364,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Deco BE25 2-pack",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "mesh-wifi",
     image: "/images/products/tp-link-deco-be25-2-pack.png",
     description: "Zorg voor een snelle wifi 7 verbinding op één verdieping van je huis met het TP-Link Deco BE25 2-Pack. Voor een stabiele verbinding op meerdere verdiepingen voeg je een station toe. Dankzij wifi 7 haal je hogere snelheden en heb je minder last van storingen. Als een deel van de verbinding wordt verstoord, blijven de andere banden namelijk gewoon werken. De BE25 routers werken samen via Multi-Link Operation. Zo gebruiken ze meerdere frequenties tegelijk, waarmee je de hoogste snelheden haalt. Deze dual band router gebruikt 2 frequenties. De 5 GHz en de 2.4 GHz frequentie. Op de 5 GHz band haal je snelheden tot 2.882 Mbps. De BE25 stations maken draadloos verbinding met elkaar of via een 2.5 Gbps kabelverbinding. Je verbindt ook andere apparaten bedraad aan ieder station. Verbind bijvoorbeeld je tv bedraad aan een station, zodat je nooit last hebt van haperingen.",
@@ -2294,6 +2385,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Deco BE65 2-pack",
+bolUrl: null, // bol.com verkoopt dit product niet
     category: "mesh-wifi",
     image: "/images/products/tp-link-deco-be65-2-pack.png",
     description: "Zorg voor een snelle wifi 7 verbinding op 2 verdiepingen met het TP-Link Deco BE65 2-Pack. Dankzij wifi 7 halen deze routers hogere snelheden. Je hebt minder last van stoorzenders, doordat de frequenties van de banden doorwerken wanneer een deel ervan verstoord wordt. De routers hebben 3 draadloze verbindingen die dankzij Multi-Link Operation samenwerken voor de hoogste snelheid. De 5 GHz band heeft een snelheid van 4320 Mbps en de 6 GHz band verwerkt 5760 Mbps. Hierdoor koppel je zonder moeite al je apparaten aan deze snelle banden. De BE65 stations maken verbinding met elkaar via de 3 snelle frequenties, of via een bekabelde 2.5 Gbps verbinding.",
@@ -2314,6 +2406,7 @@ export const products = [
     
     brand: "TP-Link",
     name: "TP-Link Deco X10 3-Pack",
+bolDirectUrl: "https://www.bol.com/nl/nl/p/tp-link-deco-x10-mesh-wifi-wifi-6-1500-mbps-3-pack/9300000162438858/",
     category: "mesh-wifi",
     image: "/images/products/tp-link-deco-x10-3-pack.png",
     description: "Zorg overal in huis voor een stabiele internetverbinding met het TP-Link Deco X10 3-Pack. Deze 3 stations gebruiken Wifi 6, waardoor elk station een groter bereik heeft. De 5 GHz band haalt snelheden tot 1200 Mbps. Dit is genoeg snelheid voor een stabiele verbinding. Zonder een 6 GHz band heb je met veel apparaten soms last van vertraging. Dankzij de OFDMA technologie sluit je nog steeds wel veel apparaten tegelijk aan. Elk station heeft 2 poorten met een snelheid van 1 Gbps, je koppelt dus niet veel apparaten bedraad aan deze routers.",

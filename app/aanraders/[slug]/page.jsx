@@ -91,7 +91,7 @@ export default function AanraderDetailPage({ params }) {
     const hasActionUrl = !!pick.actionUrl;
 
     const awinId = process.env.NEXT_PUBLIC_AWIN_PUBLISHER_ID;
-    const awinBolFallback = `https://www.awin1.com/cread.php?awinaffid=${awinId}&awinmid=13926&p=${encodeURIComponent(`https://www.bol.com/nl/nl/s/?searchtext=${searchQuery}`)}`;
+    const bolSearchFallback = `https://partner.bol.com/click/click?p=61&t=url&s=${process.env.BOL_SITE_ID}&f=TXL&url=${encodeURIComponent(`https://www.bol.com/nl/nl/s/?searchtext=${searchQuery}`)}`;
     const awinCoolblueFallback = `https://www.awin1.com/cread.php?awinaffid=${awinId}&awinmid=13813&ued=${encodeURIComponent(`https://www.coolblue.nl/zoeken?query=${searchQuery}`)}`;
 
     // getBolUrl/getCoolblueUrl genereren dezelfde partner-links als de productpagina's
@@ -103,7 +103,9 @@ export default function AanraderDetailPage({ params }) {
       amazonUrl: null,
       bolUrl: hasActionUrl
         ? null
-        : resolvedBolUrl || pick.bolUrl || awinBolFallback,
+        : product
+        ? resolvedBolUrl // vertrouw het antwoord van het product, ook als dat null is (bol verkoopt dit niet)
+        : pick.bolUrl || bolSearchFallback,
       coolblueUrl: hasActionUrl
         ? null
         : resolvedCoolblueUrl || pick.coolblueUrl || awinCoolblueFallback,
@@ -423,7 +425,7 @@ export default function AanraderDetailPage({ params }) {
                   Bekijk alle LSC producten bij Action →
                 </a>
                 <a
-                  href={`https://www.awin1.com/cread.php?awinaffid=${_awinId}&awinmid=13926&p=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fb%2Flsc-smart-connect%2F606566673%2F`}
+                  href={`https://partner.bol.com/click/click?p=61&t=url&s=${process.env.BOL_SITE_ID}&f=TXL&url=${encodeURIComponent("https://www.bol.com/nl/nl/b/lsc-smart-connect/606566673/")}`}
                   target="_blank"
                   rel="nofollow sponsored noopener noreferrer"
                   className="btn btn-bol"

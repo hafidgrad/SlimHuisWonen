@@ -4,7 +4,7 @@ export default function AmazonSearchCta({ searchTerm }) {
   const awinId = process.env.NEXT_PUBLIC_AWIN_PUBLISHER_ID;
 
   const bolTargetUrl = `https://www.bol.com/nl/nl/s/?searchtext=${encodeURIComponent(searchTerm)}`;
-  const bolUrl = `https://www.awin1.com/cread.php?awinaffid=${awinId}&awinmid=13926&p=${encodeURIComponent(bolTargetUrl)}`;
+  const bolUrl = `https://partner.bol.com/click/click?p=61&t=url&s=${process.env.BOL_SITE_ID}&f=TXL&url=${encodeURIComponent(bolTargetUrl)}`;
 
   const coolblueTargetUrl = `https://www.coolblue.nl/zoeken?query=${encodeURIComponent(searchTerm)}`;
   const coolblueUrl = `https://www.awin1.com/cread.php?awinaffid=${awinId}&awinmid=13813&ued=${encodeURIComponent(coolblueTargetUrl)}`;
