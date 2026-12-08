@@ -13,6 +13,8 @@ export const aanraders = [
   available: true,
   datePublished: "2025-10-10",
 
+  dateModified: "2025-10-10",
+
   whoIsThisFor: [
     "Voor wie zijn huis beter wil beveiligen",
     "Voor gebruikers die twijfelen tussen wifi en PoE",
@@ -186,6 +188,8 @@ export const aanraders = [
   available: true,
   datePublished: "2025-10-18",
 
+  dateModified: "2025-10-18",
+
   whoIsThisFor: [
     "Voor wie zijn voordeur slimmer en veiliger wil maken",
     "Voor gebruikers die twijfelen tussen bedraad en accu",
@@ -338,6 +342,8 @@ relatedGuides: [
   available: true,
   datePublished: "2025-11-01",
 
+  dateModified: "2025-11-01",
+
   whoIsThisFor: [
     "Voor iedereen die automatiseringen wil maken (licht, verwarming, meldingen)",
     "Voor wie zijn huis veiliger wil maken met sensoren",
@@ -478,6 +484,8 @@ relatedGuides: [
 ],
   available: true,
   datePublished: "2025-11-12",
+
+  dateModified: "2025-11-12",
 
   whoIsThisFor: [
     "Voor beginners die slim willen starten met verlichting",
@@ -690,6 +698,8 @@ relatedGuides: [
   available: true,
   datePublished: "2025-11-20",
 
+  dateModified: "2025-11-20",
+
   whoIsThisFor: [
     "Voor iedereen die meerdere smart home merken wil combineren",
     "Voor gebruikers van Zigbee, Z-Wave, Matter of Wi-Fi apparaten",
@@ -812,6 +822,8 @@ relatedGuides: [
   available: true,
   datePublished: "2025-12-05",
 
+  dateModified: "2025-12-05",
+
   whatToLookFor: [
     "Wi-Fi, Zigbee of Matter",
     "Wel of geen energiemeting",
@@ -916,6 +928,8 @@ relatedGuides: [
   relatedBlog: "smart-home-voor-huisdieren",
   available: true,
   datePublished: "2025-12-15",
+
+  dateModified: "2025-12-15",
 
   whoIsThisFor: [
     "Voor mensen die hun huisdieren op afstand willen monitoren",
@@ -1028,6 +1042,8 @@ relatedGuides: [
   relatedBlog: "smart-home-voor-kinderen",
   available: true,
   datePublished: "2026-01-08",
+
+  dateModified: "2026-01-08",
 
   whoIsThisFor: [
     "Voor ouders met jonge kinderen of baby's",
@@ -1153,6 +1169,8 @@ relatedGuides: [
   available: true,
   datePublished: "2026-01-18",
 
+  dateModified: "2026-01-18",
+
   relatedBlogs: [
     "beste-slimme-thermostaat",
     "smart-home-energiebesparing",
@@ -1258,6 +1276,8 @@ relatedGuides: [
     "Een slimme bewegingssensor is de motor achter vrijwel elke smart home automatisering. Licht dat aanspringt als je een kamer binnenloopt, meldingen als er iemand voor de deur staat, of de verwarming die omlaag gaat als niemand thuis is — het begint bij een goede sensor.",
   available: true,
   datePublished: "2026-01-25",
+
+  dateModified: "2026-01-25",
 
   relatedBlogs: [
     "wat-zijn-slimme-sensoren",
@@ -1368,6 +1388,8 @@ relatedGuides: [
     "Een sterk wifi-netwerk is de basis van elk smart home. Met een mesh-systeem verdeel je het signaal via meerdere punten door je huis en heb je overal een stabiele verbinding — geen dode hoeken meer. In deze koopgids vind je de beste opties voor elk budget.",
   available: true,
   datePublished: "2026-02-05",
+
+  dateModified: "2026-02-05",
 
   relatedBlogs: [
     "wat-is-zigbee",
@@ -1503,6 +1525,8 @@ relatedGuides: [
   available: true,
   datePublished: "2026-02-15",
 
+  dateModified: "2026-02-15",
+
   relatedBlogs: [
     "wat-zijn-slimme-sensoren",
     "home-assistant-vs-homey",
@@ -1609,6 +1633,8 @@ relatedGuides: [
   available: true,
   datePublished: "2026-02-22",
 
+  dateModified: "2026-02-22",
+
   relatedBlogs: [
     "smart-home-energiebesparing",
     "beste-slimme-thermostaat",
@@ -1713,6 +1739,8 @@ relatedGuides: [
     "Een slimme radiatorkraan geeft je per kamer controle over de temperatuur. Je stookt alleen waar nodig, wanneer nodig — en dat scheelt flink op de energierekening. In deze koopgids vergelijken we de beste modellen voor 2026.",
   available: true,
   datePublished: "2026-03-05",
+
+  dateModified: "2026-03-05",
 
   whoIsThisFor: [
     "Voor wie elke kamer apart wil kunnen verwarmen",
@@ -1829,6 +1857,8 @@ relatedGuides: [
     "In een huurwoning heb je beperkte mogelijkheden — geen gaten boren, geen vaste installaties. Maar je kunt nog steeds een slim huis inrichten. We zetten de beste producten op een rij die je gewoon meeneemt als je verhuist.",
   available: true,
   datePublished: "2026-03-15",
+
+  dateModified: "2026-03-15",
 
   whoIsThisFor: [
     "Voor huurders die een slimmer huis willen zonder te verbouwen",
@@ -2053,6 +2083,8 @@ relatedGuides: [
   available: true,
   datePublished: "2026-04-01",
 
+  dateModified: "2026-04-01",
+
   whoIsThisFor: [
     "Voor beginners die willen starten met smart home",
     "Voor wie een beperkt budget heeft",
@@ -2157,6 +2189,9 @@ relatedGuides: [
   description:
     "Compleet overzicht LSC Smart Connect producten van Action. Slimme lampen, camera's, stekkers en meer. Directe links naar Action en bol.com.",
   image: "/images/blog/lsc-smart-connect-van-action.png",
+  datePublished: "2026-04-15",
+
+  dateModified: "2026-04-15",
 
   intro:
     "LSC Smart Connect is het goedkoopste smart home merk van Nederland. Via Action en shop.action.com haal je slimme lampen, stekkers, camera's en meer in huis vanaf €6,49. In deze koopgids vind je de beste picks per categorie met directe links.",
@@ -2595,6 +2630,8 @@ relatedGuides: [
   available: true,
   datePublished: "2026-05-01",
 
+  dateModified: "2026-05-01",
+
   whoIsThisFor: [
     "Voor wie wil beginnen met smart home zonder grote investering",
     "Voor wie bestaande apparaten slim wil maken",
@@ -2675,6 +2712,8 @@ relatedGuides: [
     "Een robotstofzuiger houdt je vloer schoon zonder dat je er zelf bij hoeft te zijn. Moderne modellen navigeren slim via laser, maken een plattegrond van je huis en kun je inplannen via de app.",
   available: true,
   datePublished: "2026-05-08",
+
+  dateModified: "2026-05-08",
 
   whoIsThisFor: [
     "Voor wie dagelijks wil stofzuigen zonder zelf te doen",
@@ -2757,6 +2796,8 @@ relatedGuides: [
     "Niet elke kamer heeft dezelfde verlichtingsbehoefte. De woonkamer vraagt om sfeer en dimmen, de keuken om helder werklicht, de slaapkamer om rustig warm licht. In deze gids leg ik per kamer uit welke slimme lamp het best werkt en welk budget je nodig hebt.",
   available: true,
   datePublished: "2026-05-15",
+
+  dateModified: "2026-05-15",
 
   whoIsThisFor: [
     "Voor wie slimme verlichting per kamer wil installeren",

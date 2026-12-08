@@ -56,8 +56,26 @@ export default function AanradersPage() {
     return ia - ib;
   });
 
+  const collectionSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: metadata.title,
+    description: metadata.description,
+    url: "https://www.slimhuiswonen.nl/aanraders",
+    hasPart: guides.map((guide) => ({
+      "@type": "Article",
+      headline: guide.title,
+      url: `https://www.slimhuiswonen.nl/aanraders/${guide.slug}`,
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
+      />
+
       <Header />
 
       <main className="section">

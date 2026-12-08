@@ -19,38 +19,6 @@ export const metadata = {
   },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Kan ik IKEA-lampen koppelen aan de Philips Hue Bridge?",
-      acceptedAnswer: { "@type": "Answer", text: "Ja, dat is mogelijk via Zigbee. Let op: IKEA KAJPLATS lampen zijn Matter-only en werken niet via Zigbee. Oudere TRÅDFRI lampen werken wel met de Hue Bridge, maar kunnen af en toe instabiel zijn. Voor de meest stabiele combinatie gebruik je een onafhankelijke Zigbee-hub zoals Homey Pro." },
-    },
-    {
-      "@type": "Question",
-      name: "Welk systeem werkt het beste met Homey Pro?",
-      acceptedAnswer: { "@type": "Answer", text: "Alle drie de systemen werken goed met Homey Pro. Innr en Philips Hue hebben de meest stabiele Homey-integraties. IKEA werkt ook goed, maar bij meer dan 15-20 lampen kun je instabiliteit krijgen als je geen IKEA-router lampen hebt die het Zigbee-signaal versterken." },
-    },
-    {
-      "@type": "Question",
-      name: "Is Innr te koop bij Nederlandse winkels?",
-      acceptedAnswer: { "@type": "Answer", text: "Innr is voornamelijk online verkrijgbaar via bol.com, Amazon.nl en de website van Innr zelf. Je vindt ze ook bij Coolblue. Ze zijn niet verkrijgbaar in fysieke winkels zoals Gamma of Praxis, in tegenstelling tot Philips Hue en IKEA." },
-    },
-    {
-      "@type": "Question",
-      name: "Wat is het goedkoopste Zigbee-systeem om mee te beginnen?",
-      acceptedAnswer: { "@type": "Answer", text: "IKEA is het goedkoopste Zigbee-systeem. Een starterkit met 2 lampen en de DIRIGERA hub kost circa €60-70. Daarna zijn losse lampen verkrijgbaar vanaf €8. Als je al een Zigbee-hub hebt, zijn losse IKEA-lampen zelfs nog goedkoper dan een compleet pakket." },
-    },
-    {
-      "@type": "Question",
-      name: "Wat is het verschil tussen Zigbee en wifi slimme lampen?",
-      acceptedAnswer: { "@type": "Answer", text: "Zigbee-lampen communiceren via een eigen draadloos netwerk en hebben een hub nodig. Voordelen: stabiel, zuinig, werkt ook als wifi uitvalt. Wifi-lampen verbinden direct op je thuisnetwerk zonder hub. Voordeel: eenvoudig te installeren. Nadeel: belast je wifi-netwerk en werkt niet bij router-problemen." },
-    },
-  ],
-};
-
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -97,7 +65,6 @@ const tocItems = [
 export default function VergelijkingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <Header />

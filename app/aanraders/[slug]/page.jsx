@@ -152,22 +152,26 @@ export default function AanraderDetailPage({ params }) {
     })),
   };
 
-  /* Structured Data: FAQ */
-  const faqSchema =
-    guide.faq && guide.faq.length
-      ? {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: guide.faq.map((item) => ({
-            "@type": "Question",
-            name: item.question,
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: item.answer,
-            },
-          })),
-        }
-      : null;
+  /* Structured Data: Article (datePublished/dateModified voor de koopgids) */
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: guide.title,
+    description: guide.description,
+    image: `https://www.slimhuiswonen.nl${guide.image}`,
+    author: {
+      "@type": "Person",
+      name: "Hafid",
+      url: "https://www.slimhuiswonen.nl/over",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "SlimHuisWonen",
+      url: "https://www.slimhuiswonen.nl",
+    },
+    ...(guide.datePublished && { datePublished: guide.datePublished }),
+    dateModified: guide.dateModified || guide.datePublished,
+  };
 
   return (
     <>
@@ -186,15 +190,12 @@ export default function AanraderDetailPage({ params }) {
           __html: JSON.stringify(itemListSchema),
         }}
       />
-
-      {faqSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqSchema),
-          }}
-        />
-      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema),
+        }}
+      />
 
       <main className="section">
         <div className="container article">
@@ -229,6 +230,18 @@ export default function AanraderDetailPage({ params }) {
           </p>
 
           <h1>{guide.title}</h1>
+
+          {(guide.dateModified || guide.datePublished) && (
+            <p className="muted small" style={{ marginBottom: "0.5rem" }}>
+              Laatst bijgewerkt:{" "}
+              <time dateTime={guide.dateModified || guide.datePublished}>
+                {new Date(guide.dateModified || guide.datePublished).toLocaleDateString(
+                  "nl-NL",
+                  { day: "numeric", month: "long", year: "numeric" }
+                )}
+              </time>
+            </p>
+          )}
 
           {guide.intro && <p className="section-intro">{guide.intro}</p>}
 

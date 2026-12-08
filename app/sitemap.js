@@ -138,6 +138,12 @@ const HIGH_PRIORITY_HOWTO = new Set([
   "slimme-verlichting-koppelen-lukt-niet",
 ]);
 
+// Valt terug op de build-tijd als een item geen eigen datum heeft.
+function resolveLastModified(item, fallback) {
+  const value = item?.dateModified || item?.datePublished;
+  return value ? new Date(value) : fallback;
+}
+
 export default function sitemap() {
   const baseUrl = "https://www.slimhuiswonen.nl";
   const lastModified = new Date();
@@ -172,7 +178,7 @@ export default function sitemap() {
     .filter((g) => g?.slug && !REDIRECTED_AANRADERS.has(g.slug))
     .map((g) => ({
       url: `${baseUrl}/aanraders/${g.slug}`,
-      lastModified,
+      lastModified: resolveLastModified(g, lastModified),
       priority: HIGH_PRIORITY_AANRADERS.has(g.slug) ? 0.95 : 0.8,
       changeFrequency: "monthly",
     }));
@@ -182,7 +188,7 @@ export default function sitemap() {
     .filter((b) => b?.available && b?.slug && !b?.noindex)
     .map((b) => ({
       url: `${baseUrl}/blog/${b.slug}`,
-      lastModified,
+      lastModified: resolveLastModified(b, lastModified),
       priority: HIGH_PRIORITY_BLOG.has(b.slug) ? 0.9 : 0.7,
       changeFrequency: "yearly",
     }));
@@ -216,7 +222,7 @@ export default function sitemap() {
     .filter((h) => h?.available && h?.slug && !h?.noindex)
     .map((h) => ({
       url: `${baseUrl}/how-to/${h.slug}`,
-      lastModified,
+      lastModified: resolveLastModified(h, lastModified),
       priority: HIGH_PRIORITY_HOWTO.has(h.slug) ? 0.9 : 0.7,
       changeFrequency: "yearly",
     }));
@@ -226,7 +232,7 @@ export default function sitemap() {
     .filter((t) => t?.available && t?.slug && !t?.noindex)
     .map((t) => ({
       url: `${baseUrl}/tips/${t.slug}`,
-      lastModified,
+      lastModified: resolveLastModified(t, lastModified),
       priority: 0.6,
       changeFrequency: "yearly",
     }));
