@@ -988,6 +988,7 @@ export const tips = [
  {
   slug: "slim-huis-zonder-hub",
   title: "Slim huis zonder hub: kan dat? (voor- en nadelen) – 2026",
+  seoTitle: "Slim huis zonder hub: voor- en nadelen",
   description:
     "Een slim huis zonder hub is mogelijk met wifi-apparaten zoals slimme stekkers en lampen. Ontdek wanneer dit goed werkt, wat de nadelen zijn en wanneer een hub slimmer is.",
   image: "/images/tips/slim-huis-zonder-hub.png",

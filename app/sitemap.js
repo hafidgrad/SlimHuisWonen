@@ -144,6 +144,15 @@ function resolveLastModified(item, fallback) {
   return value ? new Date(value) : fallback;
 }
 
+// Meest recente lastModified uit een lijst routes — voor overzichtspagina's
+// die de nieuwste datum van hun eigen items moeten tonen. Valt terug op
+// `fallback` als de lijst leeg is of geen van de routes een eigen datum heeft.
+function mostRecent(routes, fallback) {
+  const dates = routes.map((r) => r.lastModified?.getTime?.()).filter(Boolean);
+  if (dates.length === 0) return fallback;
+  return new Date(Math.max(...dates));
+}
+
 export default function sitemap() {
   const baseUrl = "https://www.slimhuiswonen.nl";
   const lastModified = new Date();
@@ -151,25 +160,6 @@ export default function sitemap() {
   const newPages = [
     { url: `${baseUrl}/vergelijking/philips-hue-vs-ikea-vs-innr`, lastModified, priority: 0.9, changeFrequency: "monthly" },
   ];
-
-  const staticRoutes = [
-    { path: "", priority: 1.0, changeFrequency: "weekly" },
-    { path: "/aanraders", priority: 0.9, changeFrequency: "weekly" },
-    { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
-    { path: "/tips", priority: 0.7, changeFrequency: "weekly" },
-    { path: "/how-to", priority: 0.8, changeFrequency: "weekly" },
-    { path: "/over", priority: 0.5, changeFrequency: "yearly" },
-    { path: "/contact", priority: 0.4, changeFrequency: "yearly" },
-    { path: "/privacy", priority: 0.2, changeFrequency: "yearly" },
-    { path: "/disclaimer", priority: 0.2, changeFrequency: "yearly" },
-    { path: "/cookies", priority: 0.2, changeFrequency: "yearly" },
-    { path: "/retourbeleid", priority: 0.2, changeFrequency: "yearly" },
-  ].map(({ path, priority, changeFrequency }) => ({
-    url: `${baseUrl}${path}`,
-    lastModified,
-    priority,
-    changeFrequency,
-  }));
 
   // Topic routes verwijderd — die redirecten nu
 
@@ -197,6 +187,8 @@ export default function sitemap() {
     .filter((c) => !REDIRECTED_CATEGORIES.has(c.slug))
     .map((c) => ({
       url: `${baseUrl}/categorie/${c.slug}`,
+      // Categorieën en producten hebben geen eigen datePublished/dateModified
+      // in de data, dus hier is geen "meest recente datum" te berekenen.
       lastModified,
       priority: c.slug === "slimme-verlichting" ? 0.85 : 0.6,
       changeFrequency: "monthly",
@@ -236,6 +228,32 @@ export default function sitemap() {
       priority: 0.6,
       changeFrequency: "yearly",
     }));
+
+  // Overzichtspagina's tonen de nieuwste datum van hun eigen items in plaats
+  // van de build-tijd.
+  const homeLastModified = mostRecent(
+    [...aanraderRoutes, ...blogRoutes, ...howtoRoutes, ...tipRoutes],
+    lastModified
+  );
+
+  const staticRoutes = [
+    { path: "", priority: 1.0, changeFrequency: "weekly", lastModified: homeLastModified },
+    { path: "/aanraders", priority: 0.9, changeFrequency: "weekly", lastModified: mostRecent(aanraderRoutes, lastModified) },
+    { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: mostRecent(blogRoutes, lastModified) },
+    { path: "/tips", priority: 0.7, changeFrequency: "weekly", lastModified: mostRecent(tipRoutes, lastModified) },
+    { path: "/how-to", priority: 0.8, changeFrequency: "weekly", lastModified: mostRecent(howtoRoutes, lastModified) },
+    { path: "/over", priority: 0.5, changeFrequency: "yearly", lastModified },
+    { path: "/contact", priority: 0.4, changeFrequency: "yearly", lastModified },
+    { path: "/privacy", priority: 0.2, changeFrequency: "yearly", lastModified },
+    { path: "/disclaimer", priority: 0.2, changeFrequency: "yearly", lastModified },
+    { path: "/cookies", priority: 0.2, changeFrequency: "yearly", lastModified },
+    { path: "/retourbeleid", priority: 0.2, changeFrequency: "yearly", lastModified },
+  ].map(({ path, priority, changeFrequency, lastModified: lm }) => ({
+    url: `${baseUrl}${path}`,
+    lastModified: lm,
+    priority,
+    changeFrequency,
+  }));
 
   return [
     ...staticRoutes,

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { aanraders, SHADOWED_GUIDE_SLUGS, getGuideSlugForProduct } from "@/data/aanraders";
 import { blogPosts } from "@/data/blog";
-import { getProductBySlug, hasLiveProductPage } from "@/data/products";
+import { getProductBySlug } from "@/data/products";
 import { getBolUrl, getCoolblueUrl } from "@/lib/bol-api";
 import BuyGuideProductCard from "@/components/BuyGuideProductCard";
 import SearchCta from "@/components/AmazonSearchCta";
@@ -407,14 +407,15 @@ export default function AanraderDetailPage({ params }) {
                 if (!product) return null;
 
                 const linkedGuideSlug = getGuideSlugForProduct(product.slug);
-                const safeHref =
-                  linkedGuideSlug && linkedGuideSlug !== guide.slug
-                    ? `/aanraders/${linkedGuideSlug}`
-                    : hasLiveProductPage(product)
-                    ? `/producten/${product.slug}`
-                    : null;
+                if (linkedGuideSlug && linkedGuideSlug !== guide.slug) {
+                  return { title: pick.title, href: `/aanraders/${linkedGuideSlug}`, external: false };
+                }
 
-                return safeHref ? { title: pick.title, href: safeHref } : null;
+                // /producten/<slug> is bij camera's, deurbellen en sloten noindex
+                // (hasLiveProductPage === noindex voor die categorieën) — dan
+                // rechtstreeks naar de affiliate-link in plaats van die pagina.
+                const affiliateUrl = getBolUrl(product) || getCoolblueUrl(product);
+                return affiliateUrl ? { title: pick.title, href: affiliateUrl, external: true } : null;
               })
               .filter(Boolean);
 
@@ -424,7 +425,18 @@ export default function AanraderDetailPage({ params }) {
                   <hr style={{ marginTop: "2rem" }} />
                   <h3>Bekijk ook</h3>
                   <ul style={{ paddingLeft: "1.25rem", marginTop: "0.5rem" }}>
-                    {bekijkOokItems.map((item) => (
+                    {bekijkOokItems.map((item) =>
+                      item.external ? (
+                        <li key={item.title} style={{ marginBottom: "0.4rem" }}>
+                          <a
+                            href={item.href}
+                            target="_blank"
+                            rel="nofollow sponsored noopener noreferrer"
+                          >
+                            {item.title}
+                          </a>
+                        </li>
+                      ) : (
                       <li key={item.title} style={{ marginBottom: "0.4rem" }}>
                         <Link href={item.href}>{item.title}</Link>
                       </li>

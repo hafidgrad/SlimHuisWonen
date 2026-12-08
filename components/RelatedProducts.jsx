@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { getProductBySlug, hasLiveProductPage } from "@/data/products";
+import { getProductBySlug } from "@/data/products";
 import { getGuideSlugForProduct } from "@/data/aanraders";
 import { getBolUrl } from "@/lib/bol-api";
 
@@ -34,11 +34,10 @@ export default function RelatedProducts({ slugs = [], title = "Producten die je 
           const bolUrl = getBolUrl(p);
           const coolblueUrl = p.coolblueUrl || getCoolblueSearchUrl(p.name);
           const guideSlug = getGuideSlugForProduct(p.slug);
-          const infoHref = guideSlug
-            ? `/aanraders/${guideSlug}`
-            : hasLiveProductPage(p)
-            ? `/producten/${p.slug}`
-            : null;
+          // /producten/<slug> is noindex voor camera's, deurbellen en sloten —
+          // de bol.com/Coolblue-knoppen hierboven zijn dan al de affiliate-link,
+          // dus geen extra "Meer info"-link naar die noindex-pagina.
+          const infoHref = guideSlug ? `/aanraders/${guideSlug}` : null;
           return (
             <article
               key={p.slug}

@@ -1856,6 +1856,7 @@ relatedGuides: [
 {
   slug: "beste-smart-home-huurwoning",
   title: "Beste smart home producten voor een huurwoning (2026)",
+  seoTitle: "Smart home voor een huurwoning",
   description:
     "Smart home in een huurwoning: welke producten kun je plaatsen zonder boren of verbouwen? Ontdek de beste draadloze opties die je bij vertrek gewoon meeneemt.",
   image: "/images/blog/slimme-lampen-zonder-hub.png",

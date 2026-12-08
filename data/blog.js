@@ -3288,45 +3288,6 @@ export const blogPosts = [
     },
   ],
 
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Werken Philips Hue en IKEA lampen samen?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Ja, via een hub zoals Homey Pro of Home Assistant werken ze naast elkaar. Via Matter is dit ook mogelijk zonder hub.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Heb ik een hub nodig voor IKEA slimme lampen?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Niet altijd — IKEA-lampen met Matter werken ook zonder hub via je telefoon. Voor automatiseringen en stabiliteit is een hub (DIRIGERA, Homey of HA) wel aan te raden.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat is beter voor Homey Pro: Hue of IKEA?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Beide werken uitstekend via Zigbee met Homey Pro. IKEA is goedkoper per lamp, Hue geeft een betere lichtervaring.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is Philips Hue de moeite waard?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Als lichtervaring belangrijk voor je is: ja. De dimkwaliteit, kleurnauwkeurigheid en het assortiment zijn duidelijk beter. Als je gewoon een lamp wilt die je kunt dimmen en automatiseren, is IKEA prima.",
-        },
-      },
-    ],
-  },
-
   content: (
     <>
       <p className="section-intro">
