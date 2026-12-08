@@ -167,6 +167,7 @@ export const tips = [
   categories: ["energie"],
   available: true,
   datePublished: "2025-09-18",
+  dateModified: "2026-12-08",
 
   related: [
     "wat-is-een-smart-home-hub",
@@ -210,6 +211,14 @@ export const tips = [
         acceptedAnswer: {
           "@type": "Answer",
           text: "Gemiddeld 15-25% op stookkosten, afhankelijk van je woning en gedrag. Bij een jaarrekening van €1.500 is dat €225-375.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Kan ik mijn zonnepanelen koppelen aan mijn smart home?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Ja. Via platforms zoals Home Assistant of Homey kun je zonnepanelen koppelen en automatisch apparaten inschakelen als er veel eigen stroom wordt opgewekt, zoals een wasmachine of vaatwasser.",
         },
       },
     ],
@@ -277,6 +286,55 @@ export const tips = [
         <li>automatisch uitschakelen bij standby</li>
         <li>bewuster omgaan met stroom</li>
       </ul>
+
+      <h2>Slimme verlichting met aanwezigheidsdetectie</h2>
+      <p>
+        Vergeten het licht uit te doen? Met bewegingssensoren gaat het licht
+        automatisch uit als je een ruimte verlaat.
+      </p>
+
+      <ul>
+        <li>Bewegingssensor + slimme lamp = automatisch aan/uit</li>
+        <li>LED-lampen verbruiken al 80% minder dan gloeilampen</li>
+        <li>Combineer met aanwezigheidsdetectie via je telefoon</li>
+      </ul>
+
+      <h2>Zonnepanelen slim inzetten</h2>
+      <p>
+        Heb je zonnepanelen? Dan kun je slim thuisbeheer inzetten om
+        automatisch apparaten in te schakelen als je veel stroom opwekt.
+      </p>
+
+      <ul>
+        <li>Wasmachine en vaatwasser plannen op zonnige momenten</li>
+        <li>Thuisbatterij koppelen aan smart home voor opslag</li>
+        <li>
+          Platforms:{" "}
+          <Link href="/blog/home-assistant-vs-homey">Home Assistant</Link>{" "}
+          of Homey Energy
+        </li>
+      </ul>
+
+      <h2>Slimme energiemeter op meterkast</h2>
+      <p>
+        Met een slimme P1-meter lees je je slimme meter uit en zie je je
+        verbruik per uur. Zo ontdek je welke apparaten het meeste energie
+        kosten.
+      </p>
+
+      <ul>
+        <li>Populaire opties: HomeWizard Energy, DSMR-logger</li>
+        <li>Integratie met Home Assistant en Homey</li>
+        <li>Ideaal in combinatie met zonnepanelen en laadpaal</li>
+      </ul>
+
+      <p>
+        Twijfel je welke energiemeter je kiest? Bekijk onze{" "}
+        <Link href="/aanraders/beste-energie-monitor">
+          koopgids beste energiemonitor
+        </Link>
+        .
+      </p>
 
       <h2>Veelgemaakte fout: alles tegelijk slim maken</h2>
       <p>
@@ -625,176 +683,6 @@ export const tips = [
         wifi, privacy-instellingen en eventuele abonnementskosten voordat je
         kiest.
       </p>
-    </>
-  ),
-},
-
-  {
-  slug: "beginnen-met-slimme-verlichting",
-  title: "Beginnen met slimme verlichting",
-  description:
-    "Wil je beginnen met slimme verlichting? Volg deze stap-voor-stap gids: welke lampen kies je, wifi of Zigbee, heb je een hub nodig en hoe voorkom je beginnersfouten.",
-  image: "/images/tips/beginnen-met-slimme-verlichting.png",
-  category: "Slimme verlichting",
-  categories: ["verlichting", "basis"],
-  available: true,
-  datePublished: "2025-11-01",
-
-  related: [
-    "wat-is-slimme-verlichting",
-    "slimme-verlichting-werkt-niet-na-stroomuitval",
-    "slimme-lamp-werkt-niet-met-schakelaar",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Wat heb je nodig om te starten met slimme verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Je hebt minimaal één slimme lamp of slimme stekker nodig plus een app. Sommige systemen werken via wifi, andere via een bridge of hub zoals de Philips Hue Bridge.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Heb je altijd een hub nodig voor slimme verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Nee. Wifi-lampen werken zonder hub. Een hub is wel aan te raden als je meerdere lampen gebruikt of wilt automatiseren.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat is beter: wifi of Zigbee verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Wifi is eenvoudig om mee te starten. Zigbee is meestal stabieler, energiezuiniger en beter schaalbaar voor grotere smart home setups.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat zijn veelgemaakte beginnersfouten bij slimme verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Veelgemaakte fouten zijn alles tegelijk willen kopen, geen rekening houden met wifi-bereik, merken mixen zonder hub en te complexe automatiseringen instellen.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="section-intro">
-        Slimme verlichting is één van de makkelijkste manieren om je huis
-        slimmer te maken. Toch gaat het bij beginners vaak mis door verkeerde
-        keuzes, slechte wifi of lampen die niet meer reageren. In deze gids
-        leer je stap voor stap hoe je goed begint — zonder frustratie.
-      </p>
-
-      <h2>Waarom kiezen voor slimme verlichting?</h2>
-      <p>
-        Slimme verlichting biedt veel meer dan alleen bediening via je
-        telefoon. Het verhoogt comfort, verbetert de sfeer en is vaak de
-        eerste stap richting een volledig smart home.
-      </p>
-
-      <ul>
-        <li>Verlichting automatisch aan en uit</li>
-        <li>Licht dat meebeweegt met zonsopkomst en zonsondergang</li>
-        <li>De juiste sfeer voor elk moment</li>
-        <li>Ideale instap in smart home automatisering</li>
-      </ul>
-
-      <h2>Welke slimme verlichting past bij jou?</h2>
-      <p>
-        Niet iedereen heeft dezelfde wensen. Daarom is het belangrijk om
-        vooraf te bepalen wat je verwacht van slimme verlichting.
-      </p>
-
-      <h3>Simpel gemak (aan/uit en timers)</h3>
-      <p>
-        Wil je vooral gemak? Dan zijn wifi-lampen of slimme stekkers een
-        prima start. Ze werken zonder hub en zijn snel geïnstalleerd.
-      </p>
-
-      <h3>Sfeer en dimmen</h3>
-      <p>
-        Met dimbaar en instelbaar wit licht pas je de sfeer aan per moment
-        van de dag. Ideaal voor woonkamers en slaapkamers.
-      </p>
-
-      <h3>Kleur en automatiseringen</h3>
-      <p>
-        Wil je meer mogelijkheden? Slimme lampen met kleur bieden extra
-        beleving en werken perfect samen met scènes en automatiseringen.
-      </p>
-
-      <h2>Stap-voor-stap starten met slimme verlichting</h2>
-
-      <h3>Stap 1: Begin met één ruimte</h3>
-      <p>
-        Start klein, bijvoorbeeld in de woonkamer of hal. Zo houd je
-        overzicht en voorkom je onnodige kosten.
-      </p>
-
-      <h3>Stap 2: Kies wifi of Zigbee</h3>
-      <p>
-        Wifi is eenvoudig om mee te starten. Zigbee werkt via een hub,
-        maar is stabieler als je meerdere lampen gebruikt.{" "}
-        <Link href="/blog/wat-is-zigbee">Lees hier wat Zigbee is</Link>.
-      </p>
-
-      <h3>Stap 3: Installeer app of bridge</h3>
-      <p>
-        Volg de stappen in de app van de fabrikant. Gebruik je Philips Hue?
-        Dan is de Hue Bridge sterk aan te raden voor stabiliteit.
-      </p>
-
-      <h3>Stap 4: Maak je eerste automatisering</h3>
-      <p>
-        Stel bijvoorbeeld in dat het licht automatisch aangaat bij
-        zonsondergang. Dit is waar slimme verlichting echt handig wordt.
-      </p>
-
-      <h3>Stap 5: Breid rustig uit</h3>
-      <p>
-        Voeg later extra lampen, schakelaars of sensoren toe. Zo groeit je
-        smart home mee met je ervaring.
-      </p>
-
-      <h2>Veelgemaakte beginnersfouten</h2>
-      <ul>
-        <li>Alles tegelijk willen kopen</li>
-        <li>Wifi-bereik onderschatten</li>
-        <li>Merken combineren zonder centrale hub</li>
-        <li>Te complexe automatiseringen maken</li>
-      </ul>
-
-      <p>
-        Zeker bij wifi-lampen is een stabiele 2.4 GHz verbinding cruciaal.{" "}
-        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
-          Zo verbeter je je wifi voor smart home
-        </Link>.
-      </p>
-
-      <h2>Aanbevolen producten voor beginners</h2>
-      <ul>
-        <li>
-          <Link href="/aanraders/beste-slimme-verlichting">
-            Philips Hue White Ambiance Starterkit
-          </Link>{" "}
-          – stabiele en uitbreidbare start
-        </li>
-        <li>
-          <Link href="/aanraders/beste-slimme-stekkers">
-            TP-Link Tapo P110 slimme stekker
-          </Link>{" "}
-          – betaalbaar en eenvoudig
-        </li>
-      </ul>
     </>
   ),
 },
@@ -1237,10 +1125,6 @@ export const tips = [
         Onderdeel van:{" "}
         <Link href="/blog/wat-is-slimme-verlichting">
           Slimme verlichting
-        </Link>{" "}
-        •{" "}
-        <Link href="/tips/beginnen-met-slimme-verlichting">
-          Beginnen met slimme verlichting
         </Link>
       </p>
 
@@ -1380,10 +1264,6 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/beginnen-met-slimme-verlichting">
-          Slimme verlichting starten
-        </Link>{" "}
-        •{" "}
         <Link href="/blog/wat-is-slimme-verlichting">
           Wat is slimme verlichting?
         </Link>
@@ -1453,7 +1333,7 @@ export const tips = [
 
       <p>
         Twijfel je nog?{" "}
-        <Link href="/tips/beginnen-met-slimme-verlichting">
+        <Link href="/blog/wat-is-slimme-verlichting">
           Bekijk onze stap-voor-stap gids voor slimme verlichting
         </Link>.
       </p>

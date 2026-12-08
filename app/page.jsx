@@ -371,7 +371,7 @@ export default function HomePage() {
                 <span>Bekijk koopgids →</span>
               </Link>
 
-              <Link href="/tips/beginnen-met-slimme-verlichting" className="card">
+              <Link href="/blog/wat-is-slimme-verlichting" className="card">
                 <h3>Automatisering instellen</h3>
                 <p>
                   Lamp aan bij beweging, timer voor 's avonds, sfeermodus

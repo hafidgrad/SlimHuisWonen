@@ -27,7 +27,6 @@ const CATEGORIES = [
     label: "Verlichting",
     key: "verlichting",
     slugs: [
-      "beginnen-met-slimme-verlichting",
       "slimme-verlichting-werkt-niet-na-stroomuitval",
       "slimme-lamp-werkt-niet-met-schakelaar",
     ],

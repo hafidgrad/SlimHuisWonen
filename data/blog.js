@@ -1361,23 +1361,48 @@ export const blogPosts = [
         voor concrete aanbevelingen per budget.
       </p>
 
-      <h2>Slimme verlichting instellen: hoe begin je?</h2>
+      <h2>Zo begin je</h2>
       <p>
         Beginnen is eenvoudiger dan je denkt. Volg deze stappen:
       </p>
-      <ol>
-        <li>Kies een systeem: wifi (eenvoudig, geen hub) of Zigbee (stabieler, uitbreidbaar)</li>
-        <li>Koop een starterspakket van een bekend merk</li>
-        <li>Download de bijbehorende app</li>
-        <li>Verbind de lamp en pas de naam aan per kamer</li>
-        <li>Stel je eerste automatisering in</li>
-      </ol>
+      <h3>Stap 1: Begin met één ruimte</h3>
       <p>
-        Meer hulp?{" "}
+        Start klein, bijvoorbeeld in de woonkamer of hal. Zo houd je
+        overzicht en voorkom je onnodige kosten.
+      </p>
+      <h3>Stap 2: Kies wifi of Zigbee</h3>
+      <p>
+        Wifi is eenvoudig om mee te starten en heeft geen hub nodig. Zigbee
+        werkt via een hub, maar is stabieler als je meerdere lampen
+        gebruikt.{" "}
+        <Link href="/blog/zigbee-vs-wifi-lampen">
+          Lees de vergelijking tussen Zigbee en wifi lampen
+        </Link>
+        .
+      </p>
+      <h3>Stap 3: Installeer app of bridge</h3>
+      <p>
+        Volg de stappen in de app van de fabrikant. Gebruik je Philips Hue?
+        Dan is de Hue Bridge sterk aan te raden voor stabiliteit.{" "}
         <Link href="/how-to/slimme-verlichting-installeren">
           Bekijk onze handleiding: slimme verlichting installeren
         </Link>
         .
+      </p>
+      <h3>Stap 4: Maak je eerste automatisering</h3>
+      <p>
+        Stel bijvoorbeeld in dat het licht automatisch aangaat bij
+        zonsondergang of beweging. Dit is waar slimme verlichting echt
+        handig wordt.{" "}
+        <Link href="/how-to/lamp-automatisch-aan-bij-beweging">
+          Zo laat je een lamp automatisch aangaan bij beweging
+        </Link>
+        .
+      </p>
+      <h3>Stap 5: Breid rustig uit</h3>
+      <p>
+        Voeg later extra lampen, schakelaars of sensoren toe. Zo groeit je
+        smart home mee met je ervaring.
       </p>
 
       <h2>Veelgemaakte beginnersfout</h2>
@@ -2793,150 +2818,6 @@ export const blogPosts = [
         hebben. <strong>Innr</strong> is het beste volwaardige alternatief,
         terwijl <strong>IKEA</strong> en <strong>Tapo</strong> uitstekend
         zijn voor een budgetvriendelijke start.
-      </p>
-    </>
-  ),
-},
-
-// ✅ NIEUW: Smart home energiebesparing
-{
-  slug: "smart-home-energiebesparing",
-  title: "Smart home voor energiebesparing: zo verlaag je je energierekening",
-  seoTitle: "Smart home energiebesparing: zo doe je",
-  description:
-    "Bespaar op energie met slimme thermostaten, stekkers, verlichting en zonnepaneel-integratie. Praktische tips om je energierekening omlaag te brengen.",
-  image: "/images/blog/smart-home-energiebesparing.png",
-  category: "Energie",
-  available: true,
-  datePublished: "2025-08-05",
-
-  related: [
-    "beste-slimme-thermostaat",
-    "wat-zijn-slimme-sensoren",
-    "wat-is-een-slimme-stekker",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Hoeveel kun je besparen met een slim huis?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Met een slimme thermostaat bespaar je gemiddeld 15–25% op verwarming. Slimme stekkers met energiemeting helpen standby-verbruik te detecteren. Bij een totale smart home setup kan de besparing oplopen tot €300–€500 per jaar.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Welke slimme producten besparen het meest energie?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Een slimme thermostaat levert de grootste besparing op. Daarna zijn slimme stekkers met energiemeting nuttig om apparaten die standby staan uit te zetten. Slimme verlichting die automatisch uit gaat bespaart ook.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Kan ik mijn zonnepanelen koppelen aan mijn smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Ja. Via platforms zoals Home Assistant of Homey kun je zonnepanelen koppelen en automatisch apparaten inschakelen als er veel eigen stroom wordt opgewekt, zoals een wasmachine of vaatwasser.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="section-intro">
-        Energie is duur. Een slim huis kan je helpen om je verbruik te
-        verlagen — zonder dat je er elke dag aan hoeft te denken. Hier zijn
-        de meest effectieve manieren.
-      </p>
-
-      <h2>1. Slimme thermostaat</h2>
-      <p>
-        Dit is de grootste energiebesparing die je kunt maken. Een slimme
-        thermostaat zorgt dat je huis alleen warm is als dat nodig is.
-      </p>
-      <ul>
-        <li>Geofencing: thermostaat gaat omlaag als je de deur uitloopt</li>
-        <li>Leergedrag: past zich automatisch aan jouw schema aan</li>
-        <li>Besparing: gemiddeld 15–25% op stookkosten</li>
-      </ul>
-      <p>
-        Bekijk onze vergelijking:{" "}
-        <Link href="/aanraders/beste-slimme-thermostaat">
-          beste slimme thermostaat 2026
-        </Link>
-        .
-      </p>
-
-      <h2>2. Slimme stekkers met energiemeting</h2>
-      <p>
-        Veel apparaten verbruiken energie in stand-by: televisies, spelcomputers,
-        opladers. Met een slimme stekker zie je exact hoeveel en kun je ze
-        automatisch uitschakelen.
-      </p>
-      <ul>
-        <li>Zie standby-verbruik per apparaat</li>
-        <li>Stel tijdschema's in voor tv, gaming en opladers</li>
-        <li>Koppel aan aanwezigheidsdetectie: alles uit als niemand thuis is</li>
-      </ul>
-
-      <h2>3. Slimme verlichting met aanwezigheidsdetectie</h2>
-      <p>
-        Vergeten het licht uit te doen? Met bewegingssensoren gaat het licht
-        automatisch uit als je een ruimte verlaat.
-      </p>
-      <ul>
-        <li>Bewegingssensor + slimme lamp = automatisch aan/uit</li>
-        <li>LED-lampen verbruiken al 80% minder dan gloeilampen</li>
-        <li>Combineer met aanwezigheidsdetectie via je telefoon</li>
-      </ul>
-
-      <h2>4. Zonnepanelen slim inzetten</h2>
-      <p>
-        Heb je zonnepanelen? Dan kun je slim thuisbeheer inzetten om
-        automatisch apparaten in te schakelen als je veel stroom opwekt.
-      </p>
-      <ul>
-        <li>Wasmachine en vaatwasser plannen op zonnige momenten</li>
-        <li>Thuisbatterij koppelen aan smart home voor opslag</li>
-        <li>
-          Platforms:{" "}
-          <Link href="/blog/home-assistant-vs-homey">Home Assistant</Link>{" "}
-          of Homey Energy
-        </li>
-      </ul>
-
-      <h2>5. Slimme energiemeter op meterkast</h2>
-      <p>
-        Met een slimme P1-meter lees je je slimme meter uit en zie je je
-        verbruik per uur. Zo ontdek je welke apparaten het meeste energie
-        kosten.
-      </p>
-      <ul>
-        <li>Populaire opties: Homewizard Energy, DSMR-logger</li>
-        <li>Integratie met Home Assistant en Homey</li>
-        <li>Ideaal in combinatie met zonnepanelen en laadpaal</li>
-      </ul>
-
-      <h2>Hoeveel bespaar je in totaal?</h2>
-      <p>
-        Bij een complete aanpak (thermostaat + stekkers + verlichting +
-        zonnepanelen) kan de besparing oplopen tot{" "}
-        <strong>€300–€500 per jaar</strong>. De investering in slimme
-        apparaten verdien je daarmee in 1–2 jaar terug.
-      </p>
-
-      <h2>Conclusie</h2>
-      <p>
-        De slimste investering voor energiebesparing is een{" "}
-        <strong>slimme thermostaat</strong>. Daarna leveren slimme stekkers
-        met energiemeting en aanwezigheidsdetectie de meeste winst op. Begin
-        klein en breid uit zodra je merkt hoeveel je bespaart.
       </p>
     </>
   ),

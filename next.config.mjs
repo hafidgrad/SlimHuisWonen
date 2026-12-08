@@ -343,6 +343,16 @@ const nextConfig = {
         destination: "/tips/slim-huis-zonder-hub",
         permanent: true,
       },
+      {
+        source: "/blog/smart-home-energiebesparing",
+        destination: "/tips/energie-besparen-met-smart-home",
+        permanent: true,
+      },
+      {
+        source: "/tips/beginnen-met-slimme-verlichting",
+        destination: "/blog/wat-is-slimme-verlichting",
+        permanent: true,
+      },
       // Product-pagina redirects: thin template (~100-150 woorden) → aanraders
       ...PRODUCT_REDIRECTS,
     ];
