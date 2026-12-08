@@ -92,7 +92,7 @@ export default function KoopgidsTemplatePage() {
               Zigbee vs Z-Wave vs Matter vs Wi-Fi
             </Link>{" "}
             •{" "}
-            <Link href="/blog/beste-smart-home-hub">Beste smart home hub</Link> •{" "}
+            <Link href="/aanraders/beste-smart-home-hub">Beste smart home hub</Link> •{" "}
             <Link href="/tips/merken-combineren-zonder-gedoe">
               Merken combineren
             </Link>
@@ -149,7 +149,7 @@ export default function KoopgidsTemplatePage() {
               <Link href="/blog/wat-is-matter">Wat is Matter?</Link>
             </li>
             <li>
-              <Link href="/blog/beste-smart-home-hub">
+              <Link href="/aanraders/beste-smart-home-hub">
                 Beste smart home hub (keuzehulp)
               </Link>
             </li>

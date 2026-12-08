@@ -18,7 +18,6 @@ const CATEGORIES = [
     label: "Beginnen met smart home",
     key: "beginnen",
     slugs: [
-      "beginnen-met-smart-home",
       "wat-is-een-smart-home-hub",
       "merken-combineren-zonder-gedoe",
       "slim-huis-zonder-hub",
@@ -28,7 +27,6 @@ const CATEGORIES = [
     label: "Verlichting",
     key: "verlichting",
     slugs: [
-      "wat-is-slimme-verlichting",
       "beginnen-met-slimme-verlichting",
       "slimme-verlichting-werkt-niet-na-stroomuitval",
       "slimme-lamp-werkt-niet-met-schakelaar",
@@ -38,7 +36,6 @@ const CATEGORIES = [
     label: "Beveiliging & Privacy",
     key: "beveiliging",
     slugs: [
-      "slim-huis-beveiligen",
       "slimme-camera-uitleg",
       "slimme-deurbel-uitleg",
       "privacy-en-veiligheid-smart-home",
@@ -48,7 +45,6 @@ const CATEGORIES = [
     label: "Netwerk & Wifi",
     key: "wifi",
     slugs: [
-      "wifi-verbeteren-voor-smart-home",
       "2-4ghz-vs-5ghz-smart-home",
       "smart-home-apparaat-koppelt-niet-wifi",
       "wifi-bereik-verbeteren-zonder-nieuwe-router",
@@ -58,7 +54,6 @@ const CATEGORIES = [
     label: "Sensoren & Energie",
     key: "sensoren",
     slugs: [
-      "slimme-sensoren-uitleg",
       "energie-besparen-met-smart-home",
     ],
   },

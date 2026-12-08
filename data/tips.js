@@ -60,7 +60,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Wifi & netwerk
         </Link>{" "}
         •{" "}
@@ -114,7 +114,7 @@ export const tips = [
 
       <p>
         Heb je last van instabiele verbindingen?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home
         </Link>.
       </p>
@@ -219,7 +219,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Stabiel smart home netwerk
         </Link>{" "}
         •{" "}
@@ -309,153 +309,6 @@ export const tips = [
   ),
 },
 
-  // ✅ Beveiliging (nieuw cluster)
-  {
-  slug: "slim-huis-beveiligen",
-  title: "Slim huis beveiligen met slimme apparaten",
-  description:
-    "Hoe beveilig je je huis slim? Complete uitleg over slimme camera’s, videodeurbellen, sensoren en privacy. Praktische tips voor een veilig smart home.",
-  image: "/images/tips/slim-huis-beveiligen.png",
-  category: "Beveiliging",
-  categories: ["veiligheid"],
-  available: true,
-  datePublished: "2025-09-25",
-
-  related: [
-    "privacy-en-veiligheid-smart-home",
-    "beginnen-met-smart-home",
-    "slimme-camera-uitleg",
-    "slimme-deurbel-uitleg",
-    "slimme-sensoren-uitleg",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Wat is een slim beveiligingssysteem?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Een slim beveiligingssysteem bestaat uit slimme camera’s, sensoren en deurbellen die meldingen geven en automatisch kunnen reageren op gebeurtenissen.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Heb je een abonnement nodig voor slimme beveiliging?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Niet altijd. Sommige merken werken zonder abonnement, maar functies zoals cloudopslag of gezichtsherkenning vereisen vaak wel een abonnement.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is slimme beveiliging privacygevoelig?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Slimme beveiliging kan privacygevoelig zijn. Het is belangrijk om zones goed in te stellen, meldingen te beperken en rekening te houden met buren en bezoekers.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="muted small" style={{ marginBottom: "0.75rem" }}>
-        Onderdeel van:{" "}
-        <Link href="/tips/beginnen-met-smart-home">
-          Beginnen met smart home
-        </Link>
-      </p>
-
-      <p className="section-intro">
-        Met slimme beveiliging maak je je huis veiliger én overzichtelijker.
-        Denk aan camera’s, videodeurbellen en sensoren die samenwerken en je
-        direct waarschuwen bij verdachte situaties.
-      </p>
-
-      <h2>Wat valt onder slimme huisbeveiliging?</h2>
-      <p>
-        Slimme huisbeveiliging bestaat uit meerdere onderdelen die elkaar
-        versterken:
-      </p>
-
-      <ul>
-        <li>slimme camera’s (binnen en buiten)</li>
-        <li>slimme videodeurbellen</li>
-        <li>bewegings-, deur- en raamsensoren</li>
-        <li>meldingen en automatiseringen</li>
-      </ul>
-
-      <h2>Slimme camera’s</h2>
-      <p>
-        Slimme camera’s geven live beeld, meldingen bij beweging en soms
-        nachtzicht of AI-detectie.
-      </p>
-
-      <p>
-        Meer weten?{" "}
-        <Link href="/tips/slimme-camera-uitleg">
-          Slimme camera’s: uitleg & aandachtspunten
-        </Link>
-      </p>
-
-      <h2>Slimme deurbellen</h2>
-      <p>
-        Met een slimme deurbel zie je wie er aanbelt, ook als je niet thuis
-        bent. Veel modellen bieden bewegingsdetectie en tweeweg-audio.
-      </p>
-
-      <p>
-        Lees verder:{" "}
-        <Link href="/tips/slimme-deurbel-uitleg">
-          Slimme deurbellen uitgelegd
-        </Link>
-      </p>
-
-      <h2>Slimme sensoren</h2>
-      <p>
-        Sensoren detecteren beweging, openen van deuren of ramen en zelfs
-        waterlekkages. Ze vormen vaak de basis van automatiseringen.
-      </p>
-
-      <p>
-        Uitleg:{" "}
-        <Link href="/tips/slimme-sensoren-uitleg">
-          Slimme sensoren: wat kun je ermee?
-        </Link>
-      </p>
-
-      <h2>Automatiseringen voor extra veiligheid</h2>
-      <ul>
-        <li>licht automatisch aan bij beweging</li>
-        <li>melding bij open deur als je weg bent</li>
-        <li>camera activeren bij alarm</li>
-      </ul>
-
-      <h2>Privacy & wetgeving</h2>
-      <p>
-        Bij slimme beveiliging hoort verantwoordelijkheid. Let op zichtlijnen,
-        privacyzones en meldingen voor bezoekers.
-      </p>
-
-      <p>
-        Meer hierover lees je in{" "}
-        <Link href="/tips/privacy-en-veiligheid-smart-home">
-          privacy & veiligheid in een smart home
-        </Link>.
-      </p>
-
-      <h2>Conclusie</h2>
-      <p>
-        Een slim beveiligd huis bestaat niet uit één apparaat, maar uit een
-        slimme combinatie van camera’s, sensoren en automatiseringen. Begin
-        klein en breid uit waar nodig.
-      </p>
-    </>
-  ),
-},
   {
   slug: "slimme-camera-uitleg",
   title: "Slimme camera’s uitgelegd – waar moet je op letten? (2026)",
@@ -510,7 +363,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Gerelateerd:{" "}
-        <Link href="/tips/slim-huis-beveiligen">
+        <Link href="/how-to/slim-huis-beveiligen">
           Slim huis beveiligen
         </Link>{" "}
         •{" "}
@@ -518,7 +371,7 @@ export const tips = [
           Privacy & veiligheid
         </Link>{" "}
         •{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Wi-Fi verbeteren
         </Link>
       </p>
@@ -598,7 +451,7 @@ export const tips = [
 
       <p>
         👉{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home
         </Link>
       </p>
@@ -666,7 +519,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/slim-huis-beveiligen">
+        <Link href="/how-to/slim-huis-beveiligen">
           Slim huis beveiligen
         </Link>
       </p>
@@ -698,7 +551,7 @@ export const tips = [
 
       <p>
         Een stabiele wifi-verbinding is cruciaal.{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home
         </Link>.
       </p>
@@ -775,340 +628,7 @@ export const tips = [
     </>
   ),
 },
-  {
-  slug: "slimme-sensoren-uitleg",
-  title: "Slimme sensoren uitgelegd: soorten, toepassingen & tips – 2026",
-  seoTitle: "Slimme sensoren uitgelegd: soorten & tips",
-  description:
-    "Wat zijn slimme sensoren en wat kun je ermee? Uitleg over bewegings-, deur-, temperatuur- en andere sensoren voor beveiliging, comfort en energiebesparing.",
-  image: "/images/tips/slimme-sensoren-uitleg.png",
-  category: "Beveiliging & sensoren",
-  categories: ["sensoren", "veiligheid"],
-  available: true,
-  datePublished: "2025-10-17",
 
-  related: [
-    "slim-huis-beveiligen",
-    "beginnen-met-smart-home",
-    "slimme-camera-uitleg",
-    "slimme-deurbel-uitleg",
-    "privacy-en-veiligheid-smart-home",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Wat zijn slimme sensoren?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Slimme sensoren meten beweging, temperatuur, contact of andere gebeurtenissen en sturen deze informatie automatisch naar je smart home systeem.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Waarvoor gebruik je slimme sensoren?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Slimme sensoren worden gebruikt voor beveiliging, automatiseringen, energiebesparing en extra comfort in huis.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Werken slimme sensoren op wifi?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sommige wel, maar de meeste slimme sensoren werken via Zigbee, Z-Wave of Thread omdat dit energiezuiniger en stabieler is.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="muted small" style={{ marginBottom: "0.75rem" }}>
-        Onderdeel van:{" "}
-        <Link href="/tips/slim-huis-beveiligen">
-          Slim huis beveiligen
-        </Link>{" "}
-        •{" "}
-        <Link href="/tips/beginnen-met-smart-home">
-          Beginnen met smart home
-        </Link>
-      </p>
-
-      <p className="section-intro">
-        Slimme sensoren maken een smart home écht slim. Ze zorgen ervoor dat
-        apparaten automatisch reageren op wat er gebeurt in huis. In dit
-        artikel lees je welke soorten sensoren er zijn en hoe je ze gebruikt.
-      </p>
-
-      <h2>Wat doen slimme sensoren?</h2>
-      <p>
-        Slimme sensoren meten gebeurtenissen en sturen die informatie door
-        naar je smart home systeem.
-      </p>
-
-      <ul>
-        <li>detecteren beweging of aanwezigheid</li>
-        <li>meten temperatuur en luchtvochtigheid</li>
-        <li>zien of een deur of raam open staat</li>
-        <li>signaleren trillingen of waterlekken</li>
-      </ul>
-
-      <h2>Veelgebruikte soorten slimme sensoren</h2>
-
-      <h3>Bewegings- & aanwezigheidssensoren</h3>
-      <p>
-        Deze sensoren detecteren beweging of aanwezigheid en worden vaak
-        gebruikt voor verlichting en beveiliging.
-      </p>
-
-      <ul>
-        <li>licht automatisch aan bij beweging</li>
-        <li>melding bij onverwachte beweging</li>
-        <li>energie besparen door licht automatisch uit</li>
-      </ul>
-
-      <h3>Deur- & raamsensoren</h3>
-      <p>
-        Contactsensoren laten weten of een deur of raam open of dicht is.
-      </p>
-
-      <ul>
-        <li>melding bij openen van deur of raam</li>
-        <li>alarm bij ongewenste toegang</li>
-        <li>verwarming uit bij open raam</li>
-      </ul>
-
-      <h3>Temperatuur- & luchtvochtigheidssensoren</h3>
-      <p>
-        Deze sensoren meten het binnenklimaat en helpen bij comfort en
-        energiebesparing.
-      </p>
-
-      <ul>
-        <li>slimme thermostaat aansturen</li>
-        <li>ventilatie automatisch inschakelen</li>
-        <li>schimmelvorming voorkomen</li>
-      </ul>
-
-      <h3>Waterlek- & trillingssensoren</h3>
-      <p>
-        Minder bekend, maar erg waardevol voor schadepreventie.
-      </p>
-
-      <ul>
-        <li>melding bij lekkage</li>
-        <li>detectie van trillingen of sabotage</li>
-        <li>extra beveiliging voor ramen en deuren</li>
-      </ul>
-
-      <h2>Wifi vs Zigbee sensoren</h2>
-      <p>
-        De meeste sensoren werken niet via wifi, maar via energiezuinige
-        protocollen zoals Zigbee.
-      </p>
-
-      <ul>
-        <li>langere batterijduur (vaak 1–2 jaar)</li>
-        <li>betere stabiliteit</li>
-        <li>snellere reacties</li>
-      </ul>
-
-      <p>
-        Hiervoor heb je meestal een hub nodig.{" "}
-        <Link href="/tips/wat-is-een-smart-home-hub">
-          Wat doet een smart home hub?
-        </Link>
-      </p>
-
-      <h2>Automatiseringen met sensoren</h2>
-      <ul>
-        <li>licht aan bij beweging na zonsondergang</li>
-        <li>verwarming lager als niemand thuis is</li>
-        <li>melding bij open raam tijdens regen</li>
-      </ul>
-
-      <h2>Conclusie</h2>
-      <p>
-        Slimme sensoren zijn de basis van een goed smart home. Ze zorgen voor
-        comfort, veiligheid en energiebesparing — zonder dat je er continu
-        over hoeft na te denken.
-      </p>
-    </>
-  ),
-},
-
-  // ✅ Verlichting
-  {
-  slug: "wat-is-slimme-verlichting",
-  title: "Wat is slimme verlichting? (uitleg + wifi vs Zigbee) – 2026",
-  seoTitle: "Wat is slimme verlichting? Wifi vs Zigbee",
-  description:
-    "Wat is slimme verlichting en hoe werkt het? Leer het verschil tussen wifi en Zigbee, wanneer je een hub nodig hebt en hoe je slim start met automatiseringen.",
-  image:
-    "/images/Tips%20%26%20uitleg/Wat%20is%20slimme%20verlichting.png",
-  category: "Slimme verlichting",
-  categories: ["verlichting", "basis"],
-  available: true,
-  datePublished: "2025-10-24",
-
-  related: [
-    "beginnen-met-slimme-verlichting",
-    "slimme-verlichting-werkt-niet-na-stroomuitval",
-    "slimme-lamp-werkt-niet-met-schakelaar",
-    "wat-is-een-smart-home-hub",
-    "energie-besparen-met-smart-home",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Wat is slimme verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Slimme verlichting is verlichting die je bedient via een app, schema’s, automatiseringen of spraak. Je kunt lampen op afstand aan- en uitzetten, dimmen, kleuren aanpassen en routines instellen.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Hoe werkt slimme verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Slimme verlichting werkt via wifi of via een hub/bridge (vaak Zigbee). Wifi-lampen verbinden direct met je router, terwijl Zigbee-lampen via een hub werken en meestal stabieler zijn.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Heb je een hub nodig voor slimme verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Niet altijd. Voor eenvoudige wifi-verlichting is geen hub nodig. Bij meerdere lampen, automatiseringen of het combineren van merken is een hub meestal aan te raden.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat is beter: wifi of Zigbee verlichting?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Wifi is makkelijk om mee te starten. Zigbee is vaak stabieler, schaalbaarder en beter geschikt voor grotere installaties en automatiseringen.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="muted small" style={{ marginBottom: "0.75rem" }}>
-        Onderdeel van:{" "}
-        <Link href="/tips/beginnen-met-slimme-verlichting">
-          Beginnen met slimme verlichting
-        </Link>{" "}
-        •{" "}
-        <Link href="/tips/slimme-verlichting-werkt-niet-na-stroomuitval">
-          Problemen na stroomuitval
-        </Link>
-      </p>
-
-      <p className="section-intro">
-        Slimme verlichting is verlichting die je niet alleen met een
-        wandschakelaar bedient, maar ook via een app, schema’s,
-        automatiseringen of spraak. Voor veel mensen is dit de eerste stap
-        richting een slim huis.
-      </p>
-
-      <h2>Wat maakt verlichting “slim”?</h2>
-      <p>
-        Slimme verlichting is verbonden met internet of een hub. Daardoor
-        kun je lampen automatisch laten reageren op tijd, beweging of andere
-        slimme apparaten.
-      </p>
-
-      <ul>
-        <li>aan- en uitzetten via een app</li>
-        <li>timers en schema’s instellen</li>
-        <li>dimmen of kleuren aanpassen</li>
-        <li>automatisch reageren op tijdstip of beweging</li>
-      </ul>
-
-      <h2>Hoe werkt slimme verlichting?</h2>
-      <p>
-        Er zijn twee veelgebruikte manieren waarop slimme verlichting werkt.
-      </p>
-
-      <h3>Wifi-verlichting</h3>
-      <p>
-        Wifi-lampen verbinden direct met je router. Ze zijn eenvoudig om mee
-        te beginnen, maar kunnen bij veel apparaten instabiel worden.
-      </p>
-
-      <p>
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
-          Zo verbeter je wifi voor smart home
-        </Link>.
-      </p>
-
-      <h3>Verlichting met hub (Zigbee)</h3>
-      <p>
-        Systemen zoals Philips Hue en Aqara werken via een hub of bridge.
-        Dit is meestal stabieler en beter geschikt voor automatiseringen.
-      </p>
-
-      <p>
-        <Link href="/blog/wat-is-zigbee">Wat is Zigbee?</Link>
-      </p>
-
-      <h2>Heb je altijd een hub nodig?</h2>
-      <p>
-        Nee. Voor eenvoudige toepassingen kun je zonder hub starten.
-        Voor uitbreidingen en automatiseringen is een hub vaak slimmer.
-      </p>
-
-      <p>
-        <Link href="/tips/wat-is-een-smart-home-hub">
-          Wat doet een smart home hub precies?
-        </Link>
-      </p>
-
-      <p>
-        <Link href="/tips/energie-besparen-met-smart-home">
-          Zo bespaar je energie met een smart home
-        </Link>.
-      </p>
-
-      <h2>Veelgemaakte beginnersfout</h2>
-      <p>
-        Slimme lampen hebben continu stroom nodig. Zet je ze uit via de
-        schakelaar, dan lijken ze offline.
-      </p>
-
-      <p>
-        <Link href="/tips/slimme-lamp-werkt-niet-met-schakelaar">
-          Daarom werken slimme lampen niet goed met een schakelaar
-        </Link>.
-      </p>
-
-      <h2>Conclusie</h2>
-      <p>
-        Slimme verlichting is een laagdrempelige manier om je huis slimmer
-        te maken. Wifi is ideaal om te starten, Zigbee met hub is beter voor
-        uitbreiden en automatiseren.
-      </p>
-
-      <p>
-        <Link href="/tips/beginnen-met-slimme-verlichting">
-          Volg het stappenplan voor slimme verlichting →
-        </Link>
-      </p>
-    </>
-  ),
-},
   {
   slug: "beginnen-met-slimme-verlichting",
   title: "Beginnen met slimme verlichting",
@@ -1255,7 +775,7 @@ export const tips = [
 
       <p>
         Zeker bij wifi-lampen is een stabiele 2.4 GHz verbinding cruciaal.{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je je wifi voor smart home
         </Link>.
       </p>
@@ -1279,225 +799,6 @@ export const tips = [
   ),
 },
 
-  // ✅ Starten
-  {
-  slug: "beginnen-met-smart-home",
-  title: "Beginnen met smart home – 5 stappen voor beginners (2026)",
-  description:
-    "Wil je beginnen met een smart home? Volg deze 5 duidelijke stappen en voorkom beginnersfouten. Inclusief tips over hubs, wifi, Zigbee en slimme verlichting.",
-  image:
-    "/images/tips/Beginnen%20met%20smart%20home%20in%205%20stappen.png",
-  category: "Beginnen",
-  categories: ["basis", "hub"],
-  available: true,
-  datePublished: "2025-11-10",
-
-  related: [
-    "beginnen-met-slimme-verlichting",
-    "wat-is-een-smart-home-hub",
-    "slim-huis-zonder-hub",
-    "wifi-verbeteren-voor-smart-home",
-    "energie-besparen-met-smart-home",
-    "merken-combineren-zonder-gedoe",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Hoe begin je met een smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Begin met één slim apparaat, zoals een slimme lamp of stekker. Kies daarna een ecosysteem, maak eenvoudige automatiseringen en breid pas uit als je weet wat je mist.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Heb je een hub nodig om te starten met smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Niet altijd. Met wifi-producten kun je zonder hub starten. Een hub wordt vooral handig als je meerdere merken wilt combineren of met sensoren werkt.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat is de makkelijkste start voor beginners?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Slimme verlichting is voor veel mensen de makkelijkste start. Het is eenvoudig te installeren en laat direct het voordeel van een smart home zien.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat kost een smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Je kunt al starten vanaf €10–€30 met één apparaat. Met meerdere producten zit je vaak rond €50–€150. Een uitgebreid systeem met hub en sensoren kost meestal €200 of meer.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Wat heb je nodig om te beginnen met smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Een wifi-router, een slimme lamp of stekker (bijv. Tapo L530E voor €12) en de bijbehorende app. Een hub is niet nodig om te starten.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      {/* ✅ Pillar links (zelfde patroon als je pagina’s) */}
-      <p className="muted small" style={{ marginBottom: "0.75rem" }}>
-        Populaire onderwerpen:{" "}
-        <Link href="/tips/beginnen-met-slimme-verlichting">
-          Slimme verlichting
-        </Link>{" "}
-        • <Link href="/tips/wat-is-een-smart-home-hub">Smart home hub</Link> •{" "}
-        <Link href="/blog/wat-is-zigbee">Zigbee uitleg</Link>
-      </p>
-
-      <p className="section-intro">
-        Een smart home hoeft niet ingewikkeld of duur te zijn. Toch lopen veel
-        beginners vast door verkeerde keuzes. In deze gids leer je stap voor
-        stap hoe je slim begint — zonder frustratie.
-      </p>
-
-      <h2>Stap 1: Begin klein</h2>
-      <p>
-        De grootste beginnersfout is alles tegelijk willen. Begin met één slim
-        apparaat en ontdek wat je écht handig vindt.
-      </p>
-
-      <ul>
-        <li>een slimme lamp</li>
-        <li>een slimme stekker</li>
-        <li>een eenvoudige sensor</li>
-      </ul>
-
-      <p>
-        Slimme verlichting is voor de meeste mensen de makkelijkste start.{" "}
-        <Link href="/tips/beginnen-met-slimme-verlichting">
-          Zo begin je met slimme verlichting
-        </Link>
-        .
-      </p>
-
-      <h2>Stap 2: Kies één ecosysteem</h2>
-      <p>
-        Elk smart home werkt met een app of platform. Door één ecosysteem te
-        kiezen, voorkom je dubbele apps en verwarring.
-      </p>
-
-      <ul>
-        <li>Philips Hue – sterk in verlichting</li>
-        <li>TP-Link Tapo – betaalbaar en werkt via wifi</li>
-        <li>Aqara – ideaal voor sensoren en automatiseringen</li>
-      </ul>
-
-      <p>
-        Twijfel je over een hub?{" "}
-        <Link href="/tips/slim-huis-zonder-hub">
-          Wanneer heb je wel of geen hub nodig?
-        </Link>
-      </p>
-
-      <h2>Stap 3: Denk na over automatiseringen</h2>
-      <p>Een smart home is pas écht slim als dingen automatisch gebeuren.</p>
-
-      <ul>
-        <li>licht automatisch aan bij zonsondergang</li>
-        <li>licht aan bij beweging</li>
-        <li>alles uit wanneer je het huis verlaat</li>
-      </ul>
-
-      <p>
-        Automatiseringen werken het beste als merken goed samenwerken.{" "}
-        <Link href="/tips/merken-combineren-zonder-gedoe">
-          Zo combineer je merken zonder gedoe
-        </Link>
-        .
-      </p>
-
-      <p>
-        Door automatiseringen slim in te zetten kun je niet alleen comfort
-        verhogen, maar ook energie besparen. Denk aan verwarming die automatisch
-        lager gaat of apparaten die vanzelf uitschakelen.{" "}
-        <Link href="/tips/energie-besparen-met-smart-home">
-          Zo bespaar je energie met een smart home
-        </Link>
-        .
-      </p>
-
-      <h2>Stap 4: Breid rustig uit</h2>
-      <p>Pas als je weet wat je mist, ga je uitbreiden.</p>
-
-      <ul>
-        <li>extra slimme lampen</li>
-        <li>bewegings- of contactsensoren</li>
-        <li>slimme stekkers voor bestaande apparaten</li>
-      </ul>
-
-      <h2>Stap 5: Maak het gebruiksvriendelijk</h2>
-      <p>
-        Een smart home moet je leven makkelijker maken — niet ingewikkelder.
-      </p>
-
-      <ul>
-        <li>gebruik vaste schema’s</li>
-        <li>maak duidelijke scènes (zoals ‘thuis’ en ‘weg’)</li>
-        <li>zorg dat fysieke schakelaars blijven werken</li>
-      </ul>
-
-      <h3>Let op: je wifi bepaalt je ervaring</h3>
-      <p>
-        Zeker bij wifi-producten is je netwerk cruciaal.{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
-          Zo verbeter je wifi voor smart home
-        </Link>
-        .
-      </p>
-
-      <h2>Wat kost een smart home?</h2>
-      <ul>
-        <li>startproduct: €10 – €30</li>
-        <li>meerdere apparaten: €50 – €150</li>
-        <li>uitgebreid systeem: €200+</li>
-      </ul>
-
-      <h2>Aanbevolen producten om te starten</h2>
-      <ul>
-        <li>
-          <Link href="/aanraders/beste-slimme-verlichting">
-            Philips Hue White Ambiance Starterkit
-          </Link>{" "}
-          – complete start met slimme verlichting
-        </li>
-        <li>
-          <Link href="/aanraders/beste-slimme-stekkers">
-            TP-Link Tapo P110 slimme stekker
-          </Link>{" "}
-          – goedkoop starten zonder hub
-        </li>
-      </ul>
-
-      <h2>Veelgestelde vragen</h2>
-      <div style={{ marginBottom: "1rem" }}>
-        <h3>Wat heb je nodig om te beginnen met smart home?</h3>
-        <p>Een wifi-router, een slimme lamp of stekker (bijv. Tapo L530E voor €12) en de bijbehorende app. Een hub is niet nodig om te starten.</p>
-      </div>
-
-      <h2>Conclusie</h2>
-      <p>
-        Door klein te beginnen en stap voor stap uit te breiden, bouw je een
-        smart home dat écht bij je past.
-      </p>
-    </>
-  ),
-},
   {
   slug: "merken-combineren-zonder-gedoe",
   title: "Slimme merken combineren in één smart home",
@@ -1560,7 +861,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Beginnen met smart home
         </Link>{" "}
         •{" "}
@@ -1677,7 +978,7 @@ export const tips = [
       </p>
 
       <p>
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Bekijk onze 5 stappen om met smart home te starten
         </Link>.
       </p>
@@ -1694,6 +995,7 @@ export const tips = [
   categories: ["basis", "hub"],
   available: true,
   datePublished: "2025-11-25",
+  dateModified: "2026-12-08",
 
   related: [
     "beginnen-met-smart-home",
@@ -1731,6 +1033,14 @@ export const tips = [
           text: "Een hub is handig als je meerdere merken wilt combineren, met sensoren wilt automatiseren of een stabieler systeem wilt dat lokaal werkt.",
         },
       },
+      {
+        "@type": "Question",
+        name: "Kan ik spraakopdrachten gebruiken zonder hub?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Ja. Wifi-apparaten werken vaak direct met Google Home of Amazon Alexa via hun eigen app. Je hoeft geen aparte hub in te stellen — alleen de app van het merk koppelen aan je spraakassistent.",
+        },
+      },
     ],
   },
 
@@ -1738,7 +1048,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van{" "}
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Beginnen met smart home
         </Link>{" "}
         •{" "}
@@ -1772,7 +1082,7 @@ export const tips = [
       <p>
         Omdat alles via wifi werkt, is een stabiel netwerk cruciaal. Heb je
         vaak offline apparaten of verbindingsproblemen?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home
         </Link>.
       </p>
@@ -1820,6 +1130,38 @@ export const tips = [
         </Link>.
       </p>
 
+      <h2>Zo stel je het stap voor stap in</h2>
+
+      <h3>Stap 1: Kies apparaten die zonder hub werken</h3>
+      <p>
+        Begin met apparaten die direct via wifi werken, zoals slimme
+        verlichting of slimme stekkers. Deze koppel je meestal direct aan de
+        app van het merk zonder extra hardware.
+      </p>
+
+      <h3>Stap 2: Koppel je eerste apparaat</h3>
+      <p>
+        Voeg een apparaat toe via de app en controleer of het goed werkt.
+        Begin klein zodat je het systeem leert begrijpen.
+      </p>
+
+      <h3>Stap 3: Voeg automatiseringen toe</h3>
+      <p>Veel apps bieden eenvoudige automatiseringen, zoals:</p>
+      <ul>
+        <li>lamp aan bij zonsondergang</li>
+        <li>stekker uit op vaste tijden</li>
+        <li>melding bij beweging</li>
+      </ul>
+
+      <h2>Alternatief: werken met Zigbee</h2>
+      <p>
+        Wil je een stabieler systeem zonder gelijk een volwaardige hub aan te
+        schaffen? Dan kun je kijken naar{" "}
+        <Link href="/blog/wat-is-zigbee">Zigbee</Link>, waarbij apparaten via
+        een (kleine) hub met elkaar communiceren en minder afhankelijk zijn
+        van je wifi-netwerk.
+      </p>
+
       <h2>Conclusie</h2>
       <p>
         Een slim huis zonder hub is een prima startpunt. Het is betaalbaar,
@@ -1827,7 +1169,7 @@ export const tips = [
       </p>
 
       <p>
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Beginnen met smart home in 5 stappen →
         </Link>
       </p>
@@ -1892,7 +1234,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/wat-is-slimme-verlichting">
+        <Link href="/blog/wat-is-slimme-verlichting">
           Slimme verlichting
         </Link>{" "}
         •{" "}
@@ -1963,7 +1305,7 @@ export const tips = [
       <h3>Gebruik je wifi-lampen?</h3>
       <p>
         Dan is je netwerk extra belangrijk.{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home
         </Link>{" "}
         of{" "}
@@ -1974,7 +1316,7 @@ export const tips = [
       </p>
 
       <p>
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Beginnen met smart home in 5 stappen →
         </Link>
       </p>
@@ -2041,7 +1383,7 @@ export const tips = [
           Slimme verlichting starten
         </Link>{" "}
         •{" "}
-        <Link href="/tips/wat-is-slimme-verlichting">
+        <Link href="/blog/wat-is-slimme-verlichting">
           Wat is slimme verlichting?
         </Link>
       </p>
@@ -2181,7 +1523,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Onderdeel van:{" "}
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Beginnen met smart home
         </Link>{" "}
         •{" "}
@@ -2288,155 +1630,9 @@ export const tips = [
       </p>
 
       <p>
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           Beginnen met smart home in 5 stappen →
         </Link>
-      </p>
-    </>
-  ),
-},
-  // ✅ Wifi / netwerk
- {
-  slug: "wifi-verbeteren-voor-smart-home",
-  title: "Wi-Fi verbeteren voor smart home: 10 tips",
-  description:
-    "Smart home valt offline of reageert traag? Verbeter je Wi-Fi met 10 praktische tips: 2.4GHz vs 5GHz, mesh, kanaalkeuze, router-instellingen en vaste IP’s.",
-  image:
-    "/images/Tips%20%26%20uitleg/Wi-Fi%20verbeteren%20voor%20smart%20home.png",
-  category: "Wifi & netwerk",
-  categories: ["wifi", "basis"],
-  available: true,
-  datePublished: "2026-01-08",
-
-  related: [
-    "wifi-bereik-verbeteren-zonder-nieuwe-router",
-    "2-4ghz-vs-5ghz-smart-home",
-    "smart-home-apparaat-koppelt-niet-wifi",
-    "beginnen-met-smart-home",
-    "energie-besparen-met-smart-home",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Waarom gaan smart home apparaten vaak offline?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Vaak komt dit door wifi-bereik, band steering (2.4/5 GHz), WPA3-only beveiliging of een router die te ver weg staat. Begin met 2.4 GHz, routerplaatsing en WPA2/mixed modus.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is 2.4 GHz beter dan 5 GHz voor smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Voor veel smart home apparaten wel: 2.4 GHz heeft meer bereik en gaat beter door muren. 5 GHz is sneller, maar heeft minder bereik en is beter voor telefoons, laptops en tv’s.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Helpt mesh wifi bij smart home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Ja, vooral bij dode hoeken. Mesh is meestal stabieler dan een losse wifi extender en geeft betere dekking door het hele huis.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="muted small" style={{ marginBottom: "0.75rem" }}>
-        Gerelateerd:{" "}
-        <Link href="/tips/smart-home-apparaat-koppelt-niet-wifi">
-          Apparaat koppelt niet met Wi-Fi
-        </Link>{" "}
-        •{" "}
-        <Link href="/tips/2-4ghz-vs-5ghz-smart-home">
-          2.4 vs 5 GHz
-        </Link>{" "}
-        •{" "}
-        <Link href="/tips/beginnen-met-smart-home">
-          Beginnen met smart home
-        </Link>
-      </p>
-
-      <p className="section-intro">
-        Lampen die offline gaan, camera’s die haperen of apps die blijven
-        laden? In veel gevallen is je Wi-Fi de echte boosdoener.
-        Met deze gids maak je jouw netwerk smart-home-proof.
-      </p>
-
-      <h2>10 tips om je Wi-Fi smart-home-proof te maken</h2>
-
-      <h3>1) Zet smart home apparaten zoveel mogelijk op 2.4 GHz</h3>
-      <p>
-        2.4 GHz reikt verder en gaat beter door muren.
-        Gebruik 5 GHz vooral voor telefoons, laptops en tv’s.
-      </p>
-
-      <h3>2) Plaats je router slimmer</h3>
-      <p>
-        Zet je router centraal, vrij en op hoogte.
-        Vermijd kasten, metaal en plekken achter de tv.
-      </p>
-
-      <h3>3) Split 2.4 GHz en 5 GHz bij problemen</h3>
-      <p>
-        Sommige IoT-apparaten raken in de war van één gecombineerde SSID.
-        Maak desnoods twee netwerken: …-2G en …-5G.
-      </p>
-
-      <h3>4) Gebruik WPA2 of WPA2/WPA3 mixed</h3>
-      <p>
-        Veel smart home apparatuur ondersteunt geen WPA3-only.
-      </p>
-
-      <h3>5) Kies een vast 2.4 GHz kanaal (1, 6 of 11)</h3>
-      <p>
-        Dit voorkomt overlap en instabiliteit.
-      </p>
-
-      <h3>6) Schakel agressieve optimalisaties uit</h3>
-      <p>
-        Denk aan Band Steering, Airtime Fairness, 802.11r fast roaming of AX-only.
-        Test of uitschakelen stabiliteit verbetert.
-      </p>
-
-      <h3>7) Geef hubs en camera’s een vast IP</h3>
-      <p>
-        DHCP-reservering voorkomt verbindingsproblemen en maakt troubleshooting makkelijker.
-      </p>
-
-      <h3>8) Overweeg mesh bij dode hoeken</h3>
-      <p>
-        Mesh is meestal stabieler dan een losse extender.
-      </p>
-
-      <h3>9) Gebruik kabel waar mogelijk</h3>
-      <p>
-        Bekabel hubs en vaste apparaten om Wi-Fi belasting te verlagen.
-      </p>
-
-      <h3>10) Maak eventueel een apart IoT-netwerk</h3>
-      <p>
-        Dat geeft overzicht en vaak extra stabiliteit.
-      </p>
-
-      <p>
-        <Link href="/tips/energie-besparen-met-smart-home">
-          Zo bespaar je energie met een smart home
-        </Link>.
-      </p>
-
-      <h2>Conclusie</h2>
-      <p>
-        In de meeste gevallen los je smart home Wi-Fi problemen op met:
-        beter bereik, 2.4 GHz correct instellen en juiste beveiliging.
-        Mesh of extra access points zijn de volgende stap als dat nodig is.
       </p>
     </>
   ),
@@ -2552,7 +1748,7 @@ export const tips = [
 
       <p>
         Wil je je wifi stabieler maken?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Bekijk de 10 Wi-Fi tips →
         </Link>
       </p>
@@ -2614,7 +1810,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Gerelateerd:{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Wi-Fi verbeteren
         </Link>{" "}
         •{" "}
@@ -2678,7 +1874,7 @@ export const tips = [
 
       <p>
         Wil je je netwerk structureel stabieler maken?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Bekijk de 10 Wi-Fi tips →
         </Link>
       </p>
@@ -2740,7 +1936,7 @@ export const tips = [
     <>
       <p className="muted small" style={{ marginBottom: "0.75rem" }}>
         Gerelateerd:{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">Wi-Fi verbeteren</Link>{" "}
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">Wi-Fi verbeteren</Link>{" "}
         • <Link href="/tips/2-4ghz-vs-5ghz-smart-home">2.4 vs 5 GHz</Link> •{" "}
         <Link href="/tips/smart-home-apparaat-koppelt-niet-wifi">
           Koppelt niet met Wi-Fi
@@ -2807,7 +2003,7 @@ export const tips = [
 
       <p>
         Wil je je hele netwerk smart-home-proof maken?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Bekijk de 10 Wi-Fi tips →
         </Link>
       </p>

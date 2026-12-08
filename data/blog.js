@@ -121,7 +121,7 @@ export const blogPosts = [
 
       <p>
         Start je net? Bekijk dan ook{" "}
-        <Link href="/tips/beginnen-met-smart-home">
+        <Link href="/how-to/beginnen-met-smart-home">
           beginnen met smart home in 5 stappen
         </Link>
         .
@@ -355,7 +355,7 @@ export const blogPosts = [
 
       <p>
         Voor een bredere keuze tussen slimme protocollen en hubs, bekijk ook
-        <Link href="/blog/beste-smart-home-hub">
+        <Link href="/aanraders/beste-smart-home-hub">
           de smart home hub-vergelijking
         </Link>{" "}
         en
@@ -785,119 +785,6 @@ export const blogPosts = [
   ),
 },
   {
-  slug: "beste-smart-home-hub",
-  title: "Smart home hub kiezen: waar moet je op letten?",
-  seoTitle: "Smart home hub kiezen: Homey of SmartThings?",
-  description:
-    "Welke smart home hub past bij jou? Lees waar je op moet letten bij Homey, Home Assistant en SmartThings: gemak, controle, lokaal werken en uitbreiden.",
-  image: "/images/blog/beste-smart-home-hub.png",
-  category: "Hubs",
-  available: true,
-  datePublished: "2025-10-25",
-
-  related: [
-    "home-assistant-vs-homey",
-    "zigbee-vs-zwave-vs-matter-vs-wifi",
-    "aqara-vs-tapo"
-  ],
-
-  content: (
-    <>
-      <p className="section-intro">
-        Wil je meerdere smart home merken combineren en betrouwbare
-        automatiseringen bouwen? Dan is een smart home hub vaak de juiste
-        keuze. In deze gids leggen we uit waar je op moet letten, zodat je
-        weet welk type hub bij jou past.
-      </p>
-
-      <h2>Wat doet een smart home hub?</h2>
-      <p>
-        Een smart home hub brengt al je slimme apparaten samen in één
-        systeem. In plaats van losse apps per merk, krijg je één centrale
-        plek voor bediening en automatiseringen.
-      </p>
-
-      <p>
-        Meer uitleg nodig?{" "}
-        <Link href="/tips/wat-is-een-smart-home-hub">
-          Wat is een smart home hub?
-        </Link>
-      </p>
-
-      <h2>Wanneer heb je een hub nodig?</h2>
-      <ul>
-        <li>Je meerdere merken wilt combineren (Hue, Aqara, Tapo)</li>
-        <li>Je werkt met Zigbee, Z-Wave of Matter</li>
-        <li>Je stabiele automatiseringen wilt</li>
-        <li>Je minder afhankelijk wilt zijn van cloud/apps</li>
-      </ul>
-
-      <h2>Waar moet je op letten bij het kiezen?</h2>
-      <ul>
-        <li>
-          <strong>Gebruiksgemak:</strong> hoe snel ben je klaar?
-        </li>
-        <li>
-          <strong>Flexibiliteit:</strong> hoeveel wil je aanpassen?
-        </li>
-        <li>
-          <strong>Lokaal werken:</strong> blijft alles werken zonder internet?
-        </li>
-        <li>
-          <strong>Ondersteuning:</strong> Zigbee, Z-Wave, Matter, Wi-Fi
-        </li>
-      </ul>
-
-      <p>
-        Wil je deze keuze nog beter onderbouwen? Lees dan ook
-        <Link href="/blog/wat-is-matter">Wat is Matter?</Link> en
-        <Link href="/blog/zigbee-vs-zwave-vs-matter-vs-wifi">
-          Zigbee vs Z-Wave vs Matter vs Wi-Fi
-        </Link>
-        .
-      </p>
-
-      <h2>Globaal verschil tussen de bekendste hubs</h2>
-      <ul>
-        <li>
-          <strong>Homey:</strong> gebruiksvriendelijk, alles-in-één
-        </li>
-        <li>
-          <strong>Home Assistant:</strong> maximale controle, technisch
-        </li>
-        <li>
-          <strong>SmartThings:</strong> vooral interessant binnen Samsung
-        </li>
-      </ul>
-
-      <p>
-        Wil je precies weten wat de verschillen zijn? Bekijk ook{" "}
-        <Link href="/blog/home-assistant-vs-homey">
-          Home Assistant vs Homey
-        </Link>
-        .
-      </p>
-
-      <h2>Klaar om te kiezen?</h2>
-      <p>
-        We hebben onze aanraders per type gebruiker overzichtelijk voor je
-        op een rij gezet — zonder verkooppraat.
-      </p>
-
-      <div className="blogCtaBox">
-        <h3>👉 Bekijk onze koopgids: beste smart home hub</h3>
-        <p className="muted">
-          Inclusief onze aanraders voor beginners, power users en
-          Samsung-gebruikers.
-        </p>
-        <Link href="/aanraders/beste-smart-home-hub">
-          Naar de koopgids →
-        </Link>
-      </div>
-    </>
-  ),
-},
-  {
   slug: "home-assistant-vs-homey",
   title: "Home Assistant vs Homey: wat is beter?",
   description:
@@ -965,7 +852,7 @@ export const blogPosts = [
       <p className="section-intro">
         Dit is één van de meest gezochte smart-home-vragen. Zie deze pagina als
         de <strong>verdieping</strong> onder de keuze-gids{" "}
-        <Link href="/blog/beste-smart-home-hub">
+        <Link href="/aanraders/beste-smart-home-hub">
           beste smart home hub
         </Link>.
       </p>
@@ -1097,7 +984,7 @@ export const blogPosts = [
         Zie Homey als de beste keuze voor de meeste mensen. Home Assistant is
         ideaal als je graag diep in je smart home duikt. Twijfel je nog?
         Begin bij de{" "}
-        <Link href="/blog/beste-smart-home-hub">
+        <Link href="/aanraders/beste-smart-home-hub">
           beste smart home hub-vergelijking
         </Link>.
       </p>
@@ -1274,6 +1161,7 @@ export const blogPosts = [
   category: "Smart Home",
   available: true,
   datePublished: "2024-11-05",
+  dateModified: "2026-12-08",
 
   related: [
     "wat-is-zigbee",
@@ -1492,6 +1380,17 @@ export const blogPosts = [
         .
       </p>
 
+      <h2>Veelgemaakte beginnersfout</h2>
+      <p>
+        Slimme lampen hebben continu stroom nodig. Zet je ze uit via de
+        wandschakelaar, dan lijken ze offline en reageren ze niet meer op de
+        app.{" "}
+        <Link href="/tips/slimme-lamp-werkt-niet-met-schakelaar">
+          Daarom werken slimme lampen niet goed met een schakelaar
+        </Link>
+        .
+      </p>
+
       <h2>Veelgestelde vragen over slimme verlichting</h2>
       <div className="faq-list">
         <div style={{ marginBottom: "1.25rem" }}>
@@ -1667,7 +1566,7 @@ export const blogPosts = [
 
       <p>
         Heb je wifi-problemen?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home →
         </Link>
       </p>
@@ -1802,7 +1701,7 @@ export const blogPosts = [
 
       <p>
         Heb je bereikproblemen?{" "}
-        <Link href="/tips/wifi-verbeteren-voor-smart-home">
+        <Link href="/how-to/wifi-verbeteren-voor-smart-home">
           Zo verbeter je wifi voor smart home →
         </Link>
       </p>
@@ -2292,6 +2191,7 @@ export const blogPosts = [
   category: "Smart Home",
   available: true,
   datePublished: "2025-03-11",
+  dateModified: "2026-12-08",
 
   related: [
     "beste-smart-home-hub",
@@ -2372,7 +2272,9 @@ export const blogPosts = [
 
       <p>
         Veel sensoren werken via <strong>Zigbee</strong>,{" "}
-        <strong>Z-Wave</strong> of <strong>Matter/Thread</strong>.
+        <strong>Z-Wave</strong> of <strong>Matter/Thread</strong> in plaats
+        van wifi, omdat dit energiezuiniger is. Zigbee-sensoren gaan daardoor
+        vaak 1 tot 2 jaar mee op een batterij.
       </p>
 
       <p>
@@ -2405,6 +2307,12 @@ export const blogPosts = [
       <p>
         Waarschuwen direct bij lekkage. Vooral handig bij wasmachines,
         vaatwassers en cv-installaties.
+      </p>
+
+      <h3>5. Trillingssensoren</h3>
+      <p>
+        Minder bekend, maar waardevol voor schadepreventie: ze detecteren
+        trillingen of sabotage, bijvoorbeeld bij een raam of pakketkastje.
       </p>
 
       <h2>Heb je een hub nodig?</h2>
@@ -2445,168 +2353,6 @@ export const blogPosts = [
           Naar de koopgids →
         </Link>
       </div>
-    </>
-  ),
-},
-
-// ✅ NIEUW: Beste slimme thermostaat
-{
-  slug: "beste-slimme-thermostaat",
-  title: "Beste slimme thermostaat 2026: Tado, Netatmo of Nest?",
-  seoTitle: "Beste slimme thermostaat: Tado vs Netatmo",
-  description:
-    "Vergelijk de beste slimme thermostaten van 2026. Tado, Netatmo, Nest en Honeywell — welke past bij jouw huis en verwarmingssysteem?",
-  image: "/images/blog/beste-slimme-thermostaat.png",
-  category: "Vergelijking",
-  available: true,
-  datePublished: "2025-07-01",
-
-  related: [
-    "home-assistant-vs-homey",
-    "beste-smart-home-hub",
-    "wat-zijn-slimme-sensoren",
-  ],
-
-  faqSchema: {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Wat is de beste slimme thermostaat?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Tado is populair door de geofencing en energiebesparing. Netatmo heeft een mooie uitstraling en werkt goed zonder abonnement. Nest is ideaal als je al Google-producten gebruikt. De beste keuze hangt af van jouw verwarmingssysteem en smart home platform.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Werkt een slimme thermostaat met mijn cv-ketel?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "De meeste slimme thermostaten werken met gangbare cv-ketels via OpenTherm of een aan/uit-verbinding. Controleer altijd de compatibiliteitslijst van de fabrikant voor jouw ketel.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Bespaar je echt energie met een slimme thermostaat?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Ja, gemiddeld 15–25% op je stookkosten. Functies zoals geofencing, aanwezigheidsdetectie en leergedrag zorgen ervoor dat je huis alleen warm is als dat nodig is.",
-        },
-      },
-    ],
-  },
-
-  content: (
-    <>
-      <p className="section-intro">
-        Een slimme thermostaat is een van de meest renderende smart home
-        investeringen. Je bespaart energie, hebt altijd controle via je
-        telefoon en je huis is warm als je thuiskomt. Maar welke kies je?
-      </p>
-
-      <h2>De populairste slimme thermostaten vergeleken</h2>
-      <p>
-        In Nederland zijn Tado, Netatmo, Nest en Honeywell Evohome de
-        bekendste opties. Ze werken allemaal via een app maar hebben
-        duidelijke verschillen.
-      </p>
-
-      <h3>Tado</h3>
-      <p>
-        Tado is een van de populairste keuzes in Nederland. De thermostaat
-        leert wanneer je thuis bent via geofencing en past de temperatuur
-        automatisch aan.
-      </p>
-      <ul>
-        <li><strong>Sterk:</strong> geofencing, energiebesparingsmodus, kamerregeling</li>
-        <li><strong>AI Assist:</strong> slimme planning op basis van weersvoorspelling en aanwezigheid</li>
-        <li><strong>Zwak:</strong> AI Assist en sommige andere functies vereisen een betaald abonnement</li>
-        <li><strong>Compatibel met:</strong> Alexa, Google Home, Apple HomeKit, Homey</li>
-      </ul>
-      <p>
-        <strong>Update 2025:</strong> Tado heeft Auto-Assist hernoemd naar <strong>AI Assist</strong> voor Tado X gebruikers. Prijs ongewijzigd: €29,99/jaar. Oudere Tado V3+ houdt Auto-Assist.
-      </p>
-
-      <h3>Netatmo</h3>
-      <p>
-        Netatmo heeft een strak design en werkt zonder verplicht abonnement.
-        Ideaal als je alles lokaal wilt beheren.
-      </p>
-      <ul>
-        <li><strong>Sterk:</strong> geen abonnement, Apple HomeKit, mooi design</li>
-        <li><strong>Zwak:</strong> minder geavanceerde geofencing dan Tado</li>
-        <li><strong>Compatibel met:</strong> Apple HomeKit, Alexa, Google Home</li>
-      </ul>
-
-      <h3>Google Nest Thermostat</h3>
-      <p>
-        Nest is de keuze als je al diep in het Google-ecosysteem zit. De
-        thermostaat leert je schema en werkt naadloos met Google Home.
-      </p>
-      <ul>
-        <li><strong>Sterk:</strong> leergedrag, Google Home integratie, strak design</li>
-        <li><strong>Zwak:</strong> minder geschikt buiten Google-ecosysteem</li>
-        <li><strong>Compatibel met:</strong> Google Home, beperkte andere platforms</li>
-      </ul>
-
-      <h3>Honeywell Evohome</h3>
-      <p>
-        Evohome is de keuze voor wie per kamer de temperatuur wil regelen.
-        Ideaal voor grotere woningen met meerdere zones.
-      </p>
-      <ul>
-        <li><strong>Sterk:</strong> volledige kamerregeling, OpenTherm ondersteuning</li>
-        <li><strong>Zwak:</strong> duurder, complexer te installeren</li>
-        <li><strong>Compatibel met:</strong> Alexa, Google Home, IFTTT</li>
-      </ul>
-
-      <h2>Welke thermostaat past bij jou?</h2>
-
-      <h3>Kies Tado als:</h3>
-      <ul>
-        <li>je maximaal wilt besparen op je energierekening</li>
-        <li>geofencing belangrijk voor je is</li>
-        <li>je werkt met Homey of Home Assistant</li>
-      </ul>
-
-      <h3>Kies Netatmo als:</h3>
-      <ul>
-        <li>je geen abonnement wilt betalen</li>
-        <li>je Apple HomeKit gebruikt</li>
-        <li>design voor jou belangrijk is</li>
-      </ul>
-
-      <h3>Kies Nest als:</h3>
-      <ul>
-        <li>je al Google Home producten hebt</li>
-        <li>je het leergedrag waardeert</li>
-      </ul>
-
-      <h2>Werkt het met mijn cv-ketel?</h2>
-      <p>
-        De meeste slimme thermostaten werken via <strong>OpenTherm</strong>{" "}
-        of een aan/uit aansluiting. OpenTherm is efficiënter omdat de ketel
-        modulerend werkt in plaats van aan/uit schakelen. Controleer altijd
-        de compatibiliteitslijst.
-      </p>
-
-      <p>
-        Lees ook:{" "}
-        <Link href="/blog/home-assistant-vs-homey">
-          Home Assistant vs Homey
-        </Link>{" "}
-        als je je thermostaat wilt koppelen aan een slim hub-systeem.
-      </p>
-
-      <h2>Conclusie</h2>
-      <p>
-        Voor de meeste Nederlandse huishoudens is <strong>Tado</strong> de
-        beste keuze door geofencing en brede compatibiliteit. Wil je geen
-        abonnement? Dan is <strong>Netatmo</strong> een uitstekend
-        alternatief.
-      </p>
     </>
   ),
 },
@@ -3121,7 +2867,7 @@ export const blogPosts = [
       </ul>
       <p>
         Bekijk onze vergelijking:{" "}
-        <Link href="/blog/beste-slimme-thermostaat">
+        <Link href="/aanraders/beste-slimme-thermostaat">
           beste slimme thermostaat 2026
         </Link>
         .
@@ -5400,7 +5146,7 @@ export const blogPosts = [
       </ul>
       <p>
         Lees ook onze gids over{" "}
-        <Link href="/tips/slim-huis-beveiligen">
+        <Link href="/how-to/slim-huis-beveiligen">
           hoe je je huis beveiligt met smart home
         </Link>
         .

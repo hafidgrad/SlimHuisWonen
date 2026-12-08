@@ -278,6 +278,47 @@ const nextConfig = {
         destination: "/aanraders/beste-slimme-radiatorkraan",
         permanent: true,
       },
+      // Stap 6 SEO-opschoning: dubbele onderwerpen samengevoegd
+      {
+        source: "/tips/beginnen-met-smart-home",
+        destination: "/how-to/beginnen-met-smart-home",
+        permanent: true,
+      },
+      {
+        source: "/tips/slim-huis-beveiligen",
+        destination: "/how-to/slim-huis-beveiligen",
+        permanent: true,
+      },
+      {
+        source: "/tips/wifi-verbeteren-voor-smart-home",
+        destination: "/how-to/wifi-verbeteren-voor-smart-home",
+        permanent: true,
+      },
+      {
+        source: "/tips/wat-is-slimme-verlichting",
+        destination: "/blog/wat-is-slimme-verlichting",
+        permanent: true,
+      },
+      {
+        source: "/blog/beste-smart-home-hub",
+        destination: "/aanraders/beste-smart-home-hub",
+        permanent: true,
+      },
+      {
+        source: "/blog/beste-slimme-thermostaat",
+        destination: "/aanraders/beste-slimme-thermostaat",
+        permanent: true,
+      },
+      {
+        source: "/tips/slimme-sensoren-uitleg",
+        destination: "/blog/wat-zijn-slimme-sensoren",
+        permanent: true,
+      },
+      {
+        source: "/how-to/smart-home-zonder-hub-instellen",
+        destination: "/tips/slim-huis-zonder-hub",
+        permanent: true,
+      },
       // Product-pagina redirects: thin template (~100-150 woorden) → aanraders
       ...PRODUCT_REDIRECTS,
     ];

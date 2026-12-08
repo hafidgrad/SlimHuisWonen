@@ -136,7 +136,7 @@ export default function BlogOverviewPage() {
 
           <p className="muted small">
             Tip: wil je starten met smart home?{" "}
-            <Link href="/tips/beginnen-met-smart-home">
+            <Link href="/how-to/beginnen-met-smart-home">
               Beginnen met smart home in 5 stappen
             </Link>
             .

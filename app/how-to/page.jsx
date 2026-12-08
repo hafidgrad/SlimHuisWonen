@@ -39,7 +39,6 @@ const CATEGORIES = [
     key: "problemen",
     slugs: [
       "slimme-verlichting-koppelen-lukt-niet",
-      "smart-home-zonder-hub-instellen",
       "slimme-stekker-instellen",
       "hoe-stel-je-een-slimme-stekker-in-met-schema",
     ],

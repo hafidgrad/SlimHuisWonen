@@ -11,7 +11,7 @@ export const howto = [
       "Stap-voor-stap uitleg om zonder fouten te beginnen met een smart home. Praktisch, duidelijk en zonder technisch gedoe. Klaar in een middag.",
     image: "/images/how-to/beginnen-met-smart-home.png",
     available: true,
-    dateModified: "2026-04-19",
+    dateModified: "2026-12-08",
     kortAntwoord:
       "Kies één doel — verlichting, gemak of veiligheid — en start met één wifi-apparaat dat geen hub nodig heeft. De meest gemaakte fout is te veel tegelijk kopen. Begin klein, leer hoe het werkt en voeg daarna stap voor stap meer toe.",
     relatedProductSlugs: [
@@ -110,6 +110,22 @@ export const howto = [
 
         <p>Heb je een groter huis? Dan kan een mesh-systeem uitkomst bieden.</p>
 
+        <h2>Maak het gebruiksvriendelijk</h2>
+
+        <p>
+          Een smart home moet je leven makkelijker maken — niet ingewikkelder.
+          Gebruik vaste schema's, maak duidelijke scènes (zoals "thuis" en
+          "weg") en zorg dat fysieke schakelaars altijd blijven werken.
+        </p>
+
+        <h2>Wat kost een smart home?</h2>
+
+        <ul>
+          <li>startproduct: €10 – €30</li>
+          <li>meerdere apparaten: €50 – €150</li>
+          <li>uitgebreid systeem: €200+</li>
+        </ul>
+
         <h2>Conclusie</h2>
 
         <p>
@@ -122,6 +138,11 @@ export const howto = [
     ),
 
     faq: [
+      {
+        question: "Wat kost een smart home?",
+        answer:
+          "Je kunt al starten vanaf €10–€30 met één apparaat. Met meerdere producten zit je vaak rond €50–€150. Een uitgebreid systeem met hub en sensoren kost meestal €200 of meer.",
+      },
       {
         question: "Wat heb je minimaal nodig om te beginnen met een smart home?",
         answer:
@@ -296,7 +317,7 @@ export const howto = [
   image: "/images/how-to/wifi-verbeteren-voor-smart-home.png",
   relatedProductSlugs: ["tp-link-deco-xe75", "tp-link-deco-xe75-2pack", "google-nest-wifi-pro"],
   available: true,
-  dateModified: "2026-04-19",
+  dateModified: "2026-12-08",
   kortAntwoord:
     "Zet je router centraal in huis, controleer of 2.4 GHz is ingeschakeld en schakel smart home apparaten van 5 GHz over naar 2.4 GHz. In een groter huis of bij veel apparaten geeft een mesh-systeem de meeste verbetering.",
 
@@ -379,6 +400,47 @@ export const howto = [
         <li>Alleen 5GHz gebruiken</li>
         <li>Geen firmware-updates uitvoeren</li>
         <li>Te veel apparaten op een zwak netwerk aansluiten</li>
+      </ul>
+
+      <h2>Geavanceerde tips bij hardnekkige problemen</h2>
+
+      <p>
+        Lost het bovenstaande niets op? Dan helpen deze technischere
+        instellingen vaak wel:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Splits 2.4GHz en 5GHz in twee netwerken.</strong> Sommige
+          IoT-apparaten raken in de war van één gecombineerde SSID. Maak
+          desnoods twee losse netwerken: ...-2G en ...-5G.
+        </li>
+        <li>
+          <strong>Gebruik WPA2 of WPA2/WPA3 mixed.</strong> Veel smart home
+          apparatuur ondersteunt geen WPA3-only beveiliging.
+        </li>
+        <li>
+          <strong>Kies een vast 2.4GHz kanaal (1, 6 of 11).</strong> Dit
+          voorkomt overlap met buurnetwerken en instabiliteit.
+        </li>
+        <li>
+          <strong>Schakel agressieve router-optimalisaties uit.</strong> Denk
+          aan Band Steering, Airtime Fairness, 802.11r fast roaming of
+          AX-only. Test of uitschakelen de stabiliteit verbetert.
+        </li>
+        <li>
+          <strong>Geef hubs en camera's een vast IP.</strong> Een
+          DHCP-reservering voorkomt verbindingsproblemen en maakt
+          troubleshooting makkelijker.
+        </li>
+        <li>
+          <strong>Gebruik kabel waar mogelijk.</strong> Bekabel hubs en vaste
+          apparaten om de wifi-belasting te verlagen.
+        </li>
+        <li>
+          <strong>Maak eventueel een apart IoT-netwerk.</strong> Dat geeft
+          overzicht en vaak extra stabiliteit.
+        </li>
       </ul>
 
       <h2>Conclusie</h2>
@@ -560,7 +622,7 @@ export const howto = [
   relatedProductSlugs: ["eufy-indoor-cam", "ring-video-deurbel", "aqara-rookmelder"],
   image: "/images/how-to/slim-huis-beveiligen.png",
   available: true,
-  dateModified: "2026-04-19",
+  dateModified: "2026-12-08",
   kortAntwoord:
     "Gebruik unieke wachtwoorden voor alle accounts, houd firmware up-to-date en kies betrouwbare merken. Een apart wifi-netwerk voor smart home apparaten verkleint het risico als er ooit één apparaat gecompromitteerd wordt.",
 
@@ -576,6 +638,20 @@ export const howto = [
         In deze handleiding lees je hoe je je slimme huis veilig en
         betrouwbaar houdt.
       </p>
+
+      <h2>Wat valt onder slimme huisbeveiliging?</h2>
+
+      <p>
+        Naast de cyberbeveiliging van je apparaten zelf, bestaat slimme
+        huisbeveiliging ook uit onderdelen die je huis fysiek veiliger maken:
+      </p>
+
+      <ul>
+        <li>slimme camera's (binnen en buiten)</li>
+        <li>slimme videodeurbellen</li>
+        <li>bewegings-, deur- en raamsensoren</li>
+        <li>meldingen en automatiseringen</li>
+      </ul>
 
       <h2>Stap 1: Gebruik sterke wachtwoorden</h2>
 
@@ -634,6 +710,14 @@ export const howto = [
         voor een veilige basis.
       </p>
 
+      <h2>Privacy & wetgeving</h2>
+
+      <p>
+        Bij slimme beveiliging met camera's en sensoren hoort ook
+        verantwoordelijkheid. Let op zichtlijnen richting de openbare weg of
+        buren, stel privacyzones in en meld bezoekers dat er camera's hangen.
+      </p>
+
       <h2>Conclusie</h2>
 
       <p>
@@ -668,6 +752,16 @@ export const howto = [
       question: "Is een VPN nodig voor een smart home?",
       answer:
         "Voor de meeste thuisgebruikers niet noodzakelijk. Sterke wachtwoorden en firmware-updates zijn effectiever. Een VPN is nuttig als je via externe toegang je thuisnetwerk wilt bereiken.",
+    },
+    {
+      question: "Heb je een abonnement nodig voor slimme beveiliging?",
+      answer:
+        "Niet altijd. Sommige merken werken zonder abonnement, maar functies zoals cloudopslag of gezichtsherkenning vereisen vaak wel een abonnement.",
+    },
+    {
+      question: "Is slimme beveiliging privacygevoelig?",
+      answer:
+        "Dat kan. Het is belangrijk om zichtlijnen en privacyzones goed in te stellen, meldingen te beperken en rekening te houden met buren en bezoekers.",
     },
   ],
 },
@@ -1163,160 +1257,6 @@ export const howto = [
       question: "Heb ik altijd een hub nodig voor een bewegingssensor?",
       answer:
         "Nee. Wifi-sensoren zoals de Tapo T100 werken direct via de app zonder hub. Zigbee-sensoren hebben wel een hub nodig voor gebruik in automatiseringen.",
-    },
-  ],
-},
-{
-  slug: "smart-home-zonder-hub-instellen",
-  title: "Smart home zonder hub instellen: zo werkt het stap voor stap",
-  seoTitle: "Smart home zonder hub instellen",
-  categories: ["basis", "wifi"],
-  shortAnswer:
-    "Wifi-apparaten zoals Tapo-lampen en slimme stekkers werken direct via de app zonder hub. Koppel ze aan je 2.4 GHz netwerk en stel schema's en automatiseringen in via de fabrieksapp.",
-  description:
-    "Wil je een smart home zonder hub instellen? Ontdek hoe je slimme apparaten via wifi koppelt en automatiseringen maakt zonder bridge.",
-  image: "/images/how-to/smart-home-zonder-hub-instellen.png",
-  available: true,
-  dateModified: "2026-04-19",
-  kortAntwoord:
-    "Kies wifi-apparaten die direct via een app werken — zoals Tapo of Govee — en koppel ze via 2.4 GHz. Eenvoudige automatiseringen zoals tijdschema's zijn mogelijk via de app. Voor meerdere merken combineren of geavanceerde flows is een hub later de logische stap.",
-  relatedProductSlugs: ["tapo-l530e", "tapo-p115", "tapo-c200"],
-
-  content: (
-    <>
-      <p>
-        Een <strong>smart home zonder hub instellen</strong> is voor veel mensen
-        de makkelijkste manier om te beginnen. Je gebruikt slimme apparaten die
-        direct via wifi werken en bedient alles via een app op je telefoon.
-      </p>
-
-      <p>
-        Dit is ideaal als je klein wilt starten zonder meteen een compleet
-        systeem op te bouwen.
-      </p>
-
-      <p>
-        Twijfel je of dit de juiste keuze is? Lees dan ook{" "}
-        <a href="/tips/slim-huis-zonder-hub">
-          smart home zonder hub: kan dat en is het slim?
-        </a>
-        .
-      </p>
-
-      <h2>Stap 1: Kies apparaten die zonder hub werken</h2>
-
-      <p>
-        Begin met apparaten die direct via wifi werken, zoals{" "}
-        <a href="/blog/wat-is-slimme-verlichting">
-          slimme verlichting
-        </a>{" "}
-        of slimme stekkers.
-      </p>
-
-      <p>
-        Deze kun je meestal direct koppelen aan de app van het merk zonder extra
-        hardware.
-      </p>
-
-      <h2>Stap 2: Zorg voor stabiele wifi</h2>
-
-      <p>
-        Een goede wifi verbinding is essentieel. De meeste smart home apparaten
-        werken op 2.4 GHz.
-      </p>
-
-      <p>
-        Heb je problemen met bereik of verbinding? Bekijk dan{" "}
-        <a href="/how-to/wifi-verbeteren-voor-smart-home">
-          hoe je je wifi verbetert voor je smart home
-        </a>
-        .
-      </p>
-
-      <h2>Stap 3: Koppel je eerste apparaat</h2>
-
-      <p>
-        Voeg een apparaat toe via de app en controleer of het goed werkt.
-        Begin klein zodat je het systeem leert begrijpen.
-      </p>
-
-      <h2>Stap 4: Voeg automatiseringen toe</h2>
-
-      <p>
-        Veel apps bieden eenvoudige automatiseringen, zoals:
-      </p>
-
-      <ul>
-        <li>Lamp aan bij zonsondergang</li>
-        <li>Stekker uit op vaste tijden</li>
-        <li>Melding bij beweging</li>
-      </ul>
-
-      <h2>Stap 5: Begrijp de beperkingen</h2>
-
-      <p>
-        Een smart home zonder hub werkt prima, maar heeft ook nadelen:
-      </p>
-
-      <ul>
-        <li>Meerdere apps nodig</li>
-        <li>Minder geavanceerde automatiseringen</li>
-        <li>Moeilijker combineren van merken</li>
-      </ul>
-
-      <h2>Wanneer is een hub beter?</h2>
-
-      <p>
-        Wil je later uitbreiden met sensoren en automatiseringen? Dan is een
-        hub vaak een betere keuze.
-      </p>
-
-      <p>
-        Bekijk bijvoorbeeld onze{" "}
-        <a href="/aanraders/beste-smart-home-hub">
-          beste smart home hubs
-        </a>
-        .
-      </p>
-
-      <h2>Alternatief: werken met Zigbee</h2>
-
-      <p>
-        Wil je een stabieler systeem? Dan kun je kijken naar{" "}
-        <a href="/blog/wat-is-zigbee">Zigbee</a>, waarbij apparaten via een hub
-        met elkaar communiceren.
-      </p>
-
-      <h2>Conclusie</h2>
-
-      <p>
-        Een smart home zonder hub is ideaal om te beginnen. Je kunt snel en
-        goedkoop starten. Maar wil je meer automatisering en stabiliteit, dan
-        is een hub vaak de volgende stap.
-      </p>
-    </>
-  ),
-
-  faq: [
-    {
-      question: "Welke apparaten werken zonder hub?",
-      answer:
-        "Wifi-apparaten van TP-Link Tapo, Govee en Eufy werken zonder extra hub. Je koppelt ze direct via de app van het merk op je 2.4 GHz wifi-netwerk.",
-    },
-    {
-      question: "Kan ik spraakopdrachten gebruiken zonder hub?",
-      answer:
-        "Ja. Wifi-apparaten werken vaak direct met Google Home of Amazon Alexa via hun eigen app. Je hoeft geen aparte hub in te stellen — alleen de app van het merk koppelen aan je spraakassistent.",
-    },
-    {
-      question: "Wanneer heb je toch een hub nodig?",
-      answer:
-        "Als je Zigbee-apparaten wilt gebruiken, merken wilt combineren of geavanceerde automatiseringen wilt maken die meerdere apparaten aansturen. Dan is Homey of Home Assistant de logische stap.",
-    },
-    {
-      question: "Is een smart home zonder hub minder stabiel?",
-      answer:
-        "Niet per se. Wifi-apparaten kunnen heel stabiel zijn bij een goede verbinding. Ze zijn alleen meer afhankelijk van je internetverbinding — als internet uitvalt, werken automatiseringen niet meer.",
     },
   ],
 },

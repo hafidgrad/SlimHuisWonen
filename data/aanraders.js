@@ -1169,10 +1169,9 @@ relatedGuides: [
   available: true,
   datePublished: "2026-01-18",
 
-  dateModified: "2026-01-18",
+  dateModified: "2026-12-08",
 
   relatedBlogs: [
-    "beste-slimme-thermostaat",
     "smart-home-energiebesparing",
     "home-assistant-vs-homey",
   ],
@@ -1189,6 +1188,9 @@ relatedGuides: [
     "Voor wie een slimme thermostaat zoekt zonder ingewikkelde installatie",
     "Voor wie zijn thermostaat wil koppelen aan Homey of Home Assistant",
   ],
+
+  buyingAdviceIntro:
+    "Wil je per kamer apart kunnen regelen in een groter huis met meerdere zones? Dan is ook Honeywell Evohome het overwegen waard — duurder en complexer om te installeren dan Tado of Netatmo, maar wel de meest complete kamerregeling.",
 
   whatToLookFor: [
     "Compatibiliteit met je cv-ketel (OpenTherm of aan/uit)",
