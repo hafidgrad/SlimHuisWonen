@@ -8,6 +8,7 @@ export const tips = [
  {
   slug: "privacy-en-veiligheid-smart-home",
   title: "Privacy & veiligheid in je smart home – zo bescherm je je huis",
+  seoTitle: "Privacy & veiligheid in je smart home",
   description:
     "Praktische tips om je smart home veiliger te maken. Zo bescherm je slimme apparaten, camera’s en deurbellen tegen hackers.",
   image: "/images/tips/privacy-en-veiligheid-smart-home.png",
@@ -458,6 +459,7 @@ export const tips = [
   {
   slug: "slimme-camera-uitleg",
   title: "Slimme camera’s uitgelegd – waar moet je op letten? (2026)",
+  seoTitle: "Slimme camera’s uitgelegd: waar op letten?",
   description:
     "Alles wat je moet weten over slimme camera’s voor binnen en buiten. Uitleg, privacytips, opslagmogelijkheden en waar je op moet letten.",
   image: "/images/tips/slimme-camera-uitleg.png",
@@ -776,6 +778,7 @@ export const tips = [
   {
   slug: "slimme-sensoren-uitleg",
   title: "Slimme sensoren uitgelegd: soorten, toepassingen & tips – 2026",
+  seoTitle: "Slimme sensoren uitgelegd: soorten & tips",
   description:
     "Wat zijn slimme sensoren en wat kun je ermee? Uitleg over bewegings-, deur-, temperatuur- en andere sensoren voor beveiliging, comfort en energiebesparing.",
   image: "/images/tips/slimme-sensoren-uitleg.png",
@@ -943,6 +946,7 @@ export const tips = [
   {
   slug: "wat-is-slimme-verlichting",
   title: "Wat is slimme verlichting? (uitleg + wifi vs Zigbee) – 2026",
+  seoTitle: "Wat is slimme verlichting? Wifi vs Zigbee",
   description:
     "Wat is slimme verlichting en hoe werkt het? Leer het verschil tussen wifi en Zigbee, wanneer je een hub nodig hebt en hoe je slim start met automatiseringen.",
   image:
@@ -1836,6 +1840,7 @@ export const tips = [
   slug: "slimme-verlichting-werkt-niet-na-stroomuitval",
   title:
     "Slimme verlichting werkt niet na stroomuitval? Oplossing in 5 stappen – 2026",
+  seoTitle: "Slimme verlichting na stroomuitval repareren",
   description:
     "Werkt je slimme verlichting niet meer na stroomuitval? Lampen offline of automatiseringen weg? Volg deze 5 stappen om het direct op te lossen en problemen te voorkomen.",
   image:
@@ -1980,6 +1985,7 @@ export const tips = [
   slug: "slimme-lamp-werkt-niet-met-schakelaar",
   title:
     "Slimme lamp werkt niet met schakelaar? Dit is waarom (+ oplossingen) – 2026",
+  seoTitle: "Slimme lamp werkt niet met schakelaar",
   description:
     "Werkt je slimme lamp niet meer na gebruik van de wandschakelaar? Dat is normaal. Slimme lampen hebben continu stroom nodig. Dit zijn de beste oplossingen.",
   image:
@@ -2556,6 +2562,7 @@ export const tips = [
   {
   slug: "smart-home-apparaat-koppelt-niet-wifi",
   title: "Smart home apparaat koppelt niet met Wi-Fi? (snelle oplossingen)",
+  seoTitle: "Smart home apparaat koppelt niet met wifi",
   description:
     "Koppelen lukt niet? Check 2.4 GHz, WPA3-only, SSID, AP isolation en router-instellingen. Dit stappenplan lost Wi-Fi koppelproblemen meestal direct op.",
   image:

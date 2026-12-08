@@ -27,13 +27,13 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: guide.title,
+    title: guide.seoTitle || guide.title,
     description: guide.description,
     alternates: {
       canonical: `https://www.slimhuiswonen.nl/aanraders/${guide.slug}`,
     },
     openGraph: {
-      title: guide.title,
+      title: guide.seoTitle || guide.title,
       description: guide.description,
       url: `https://www.slimhuiswonen.nl/aanraders/${guide.slug}`,
       images: [

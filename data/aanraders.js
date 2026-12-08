@@ -2075,6 +2075,7 @@ relatedGuides: [
 {
   slug: "goedkoopste-smart-home-beginners",
   title: "Goedkoop smart home beginnen: starterset onder €50 (2026)",
+  seoTitle: "Goedkoop smart home beginnen vanaf €50",
   description:
     "Wil je beginnen met smart home maar heb je een beperkt budget? Ontdek hoe je voor minder dan €50 al een functioneel slim huis hebt.",
   image: "/images/blog/slimme-lampen-zonder-hub.png",

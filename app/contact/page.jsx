@@ -30,6 +30,12 @@ export default function ContactPage() {
         <div className="container article">
           <h1>Contact</h1>
           <p className="section-intro">
+            Ik ben Hafid, oprichter van SlimHuisWonen.nl. Ik test en gebruik
+            zelf de producten waarover ik schrijf, en help je graag met
+            vragen over slimme verlichting, hubs of andere smart home
+            producten. Ik reageer meestal binnen 1–2 werkdagen.
+          </p>
+          <p className="section-intro">
             Heb je een vraag, tip of samenwerking in gedachten? Stuur me een bericht via het formulier of mail naar <strong>info@slimhuiswonen.nl</strong>.
           </p>
 
