@@ -260,12 +260,6 @@ export default function HomePage() {
                     </Link>
                   </div>
 
-                  <a href="#koopgidsen" className="scroll-indicator">
-                    Ontdek meer <span className="scroll-arrow">↓</span>
-                  </a>
-                </div>
-
-                <div className="hero-banner-right">
                   <div className="hero-quote">
                     <p className="hero-quote__heading">
                       Welke lamp past bij jouw huis?
@@ -275,6 +269,10 @@ export default function HomePage() {
                       technisch jargon.
                     </p>
                   </div>
+
+                  <a href="#koopgidsen" className="scroll-indicator">
+                    Ontdek meer <span className="scroll-arrow">↓</span>
+                  </a>
                 </div>
               </div>
             </div>

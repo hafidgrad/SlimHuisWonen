@@ -405,7 +405,7 @@ code {
   width: 100%;
   min-height: 600px;
   background-color: #0b1220;
-  background-image: url("/images/hero-smarthome.png"); /* pas naam aan */
+  background-image: url("/images/hero-smarthome-verbeterd.png");
   background-repeat: no-repeat;
   background-position: right center;
   background-size: contain; /* GEEN crop meer */
@@ -477,24 +477,21 @@ code {
 .hero-banner-left {
   flex: 0 0 auto;
   max-width: 520px;
-}
-
-.hero-banner-right {
-  flex: 1;
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  padding-left: 1rem;
-  margin-top: -6rem;
+  /* Schuift tekst tot ~5cm (192px) naar links, weg van de afbeelding.
+     Schaalt mee met de ruimte die de gecentreerde .container al overlaat,
+     zodat de tekst nooit buiten beeld valt op smallere breedtes. */
+  margin-left: min(0px, max(-192px, calc((1100px - 100vw) / 2)));
 }
 
 .hero-quote {
-  max-width: 300px;
+  max-width: 420px;
   background: rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 16px;
-  padding: 1.5rem 1.75rem;
+  padding: 1.25rem 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .hero-quote__heading {
@@ -513,10 +510,6 @@ code {
 }
 
 @media (max-width: 900px) {
-  .hero-banner-right {
-    display: none;
-  }
-
   .hero-banner-left {
     max-width: 100%;
   }
